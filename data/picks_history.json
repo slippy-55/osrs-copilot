@@ -904,6 +904,80 @@
      "low_then": 741
     }
    ]
+  },
+  {
+   "date": "2026-11-29T11:34+00:00",
+   "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
+   "idea": "i50",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bucket of sand",
+     "id": 1783,
+     "limit": 13000,
+     "high_then": 10,
+     "low_then": 9
+    },
+    {
+     "name": "Ironwood logs",
+     "id": 32907,
+     "limit": 12000,
+     "high_then": 109,
+     "low_then": 105
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29T11:34+00:00",
+   "title": "Omnivorous Clams cast bind, snare and entangle",
+   "idea": "i51",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 168,
+     "low_then": 163
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29T11:34+00:00",
+   "title": "Underwater hardwood patch lifts hardwood seed demand",
+   "idea": "i52",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Mahogany seed",
+     "id": 21488,
+     "limit": 200,
+     "high_then": 100,
+     "low_then": 95
+    },
+    {
+     "name": "Teak seed",
+     "id": 21486,
+     "limit": 200,
+     "high_then": 37,
+     "low_then": 23
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29T11:34+00:00",
+   "title": "Underwater abyssal demons might add whip supply",
+   "idea": "i53",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Abyssal whip",
+     "id": 4151,
+     "limit": 70,
+     "high_then": 645917,
+     "low_then": 638195
+    }
+   ]
   }
  ]
 }
