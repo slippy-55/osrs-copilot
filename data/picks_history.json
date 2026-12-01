@@ -993,6 +993,21 @@
      "low_then": 67
     }
    ]
+  },
+  {
+   "date": "2026-12-01T16:28+00:00",
+   "title": "Gemstone Dragon drops may add uncut gem supply",
+   "idea": "i55",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut diamond",
+     "id": 1617,
+     "limit": 10000,
+     "high_then": 2343,
+     "low_then": 2286
+    }
+   ]
   }
  ]
 }

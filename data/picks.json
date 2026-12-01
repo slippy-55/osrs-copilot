@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:08+00:00",
+ "generated": "2026-12-01T16:28+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -7,7 +7,7 @@
    "title": "Graveyard marks flood amylase and stamina",
    "trigger": "The Graveyard master quest unlocks a 65+ Agility course. Jagex says it will be the best Marks of Grace source.",
    "release": "November 2026 (exact day not confirmed)",
-   "evidence": "Graveyard live 25 Nov (https://oldschool.runescape.wiki/w/Update:The_Graveyard_-_Quest_Month_Week_IV). Graceful is now a one-time unlock, so duplicates cost GP, not Marks. Sunken treasure trades to Volf for Marks (https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un).",
+   "evidence": "Graveyard live 25 Nov; Prison of Ræun high intensity gives 30+ Marks/hr; 10 Marks buy 100 amylase crystals; duplicate Graceful pieces refunded (https://oldschool.runescape.wiki/w/The_Graveyard, https://oldschool.runescape.wiki/w/Mark_of_Grace, https://mypvm.com/blog/osrs-graveyard-quest-agility-course-2026)",
    "mechanism": "More marks per hour means more amylase packs, since 10 marks buy 100 crystals. That adds amylase supply and lowers Stamina potion costs. The effect is gradual.",
    "direction": "down",
    "substitutes": "Existing rooftop courses already supply marks. Jagex says Ardougne beats the Graveyard's low-intensity option.",
@@ -36,11 +36,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-19",
-     "verdict": "update",
-     "reason": "Quest Month week 3 is live, and The Graveyard is reported as closing Quest Month next week, so the release is now imminent. Marks thesis still needs the rewards and Graceful poll outcome."
-    },
     {
      "date": "2026-11-20",
      "verdict": "keep",
@@ -95,10 +90,15 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Graveyard is live and the Graceful one-time unlock still applies. No new Marks/hr or Amylase/Stamina volume data yet, so the thesis stands."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "update",
+     "reason": "The Graveyard is now live (25 Nov). The Prison of Ræun course is confirmed as the top Marks of Grace source, and Marks convert to amylase crystals, so the supply thesis is stronger."
     }
    ],
    "recheck_when": "First-week Marks/hr reports, Amylase crystal and Stamina potion volume, and any Sunken treasure rate data",
-   "last_reviewed": "2026-11-30"
+   "last_reviewed": "2026-12-01"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -130,11 +130,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving poll closed 16 Nov, but the wiki and roadmap disagree on whether farming patches passed. Still unconfirmed, so it stays on Watch."
-    },
     {
      "date": "2026-11-20",
      "verdict": "keep",
@@ -189,10 +184,15 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Deep Sea Diving is still poll-stage, not live. The Wiki lists early 2027, but Jagex has not confirmed a date. Patch lists are unchanged."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Underwater farming patches are still slated for early 2027 with no release date."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-11-30"
+   "last_reviewed": "2026-12-01"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -227,13 +227,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving remains poll-stage. Mining rates and jewellery output are still unannounced, so the bar and jewellery supply thesis is unchanged."
-    },
     {
      "date": "2026-11-20",
      "verdict": "keep",
@@ -288,6 +283,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Jewellery production is still poll-stage, with release listed for early 2027 and no mining or XP rates published. Gold supply thesis unchanged."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Underwater jewellery is still pending the Deep Sea Diving release blog, with no mining rates announced."
     }
    ]
   },
@@ -324,13 +324,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still poll-stage content. The supply thesis holds until the poll result is confirmed."
-    },
     {
      "date": "2026-11-20",
      "verdict": "keep",
@@ -385,6 +380,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Blog still confirms precious gem rocks at 65 Mining yielding sapphires, emeralds, rubies and diamonds. Respawn and yield remain unpublished."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Precious gem rock yields and respawns are still unannounced; release remains early 2027."
     }
    ]
   },
@@ -421,7 +421,7 @@
    "id": "i43",
    "status": "open",
    "first_seen": "2026-11-22",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-22",
@@ -467,6 +467,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Mining and Smithing Reforged is still listed for Summer 2027 with no design details. Ore and bar repricing remains speculative."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Mining and Smithing Reforged remains a Summer 2027 item with no design details."
     }
    ]
   },
@@ -496,7 +501,7 @@
    "id": "i44",
    "status": "open",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-23",
@@ -537,6 +542,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Fairytale III is still listed for Summer 2027 with its runecrafting method unannounced. Essence demand remains unconfirmed."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Fairytale III is still a Summer 2027 item and the runecrafting method inputs are unrevealed."
     }
    ]
   },
@@ -566,7 +576,7 @@
    "id": "i47",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-26",
@@ -592,6 +602,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Gazette still says Mokhaiotl Cloth will become tradeable with no date. Watch until a release date appears."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information found this scan. Mokhaiotl Cloth tradeability still lacks a confirmed date."
     }
    ]
   },
@@ -621,7 +636,7 @@
    "id": "i48",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-26",
@@ -647,6 +662,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Menaphos and the true Soul Altar remain poll-passed for 2027 with soul rune crafting at 90 Runecraft. Craft inputs and rates are still unpublished."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Menaphos soul rune route still awaits its release blog with craft inputs and rates."
     }
    ]
   },
@@ -676,7 +696,7 @@
    "id": "i49",
    "status": "open",
    "first_seen": "2026-11-28",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-28",
@@ -692,6 +712,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Abyssal Gland is still only a poll-stage deep sea reward. The redwood demand link is weak but not disproved, so keep it low on the list."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. The Abyssal gland drop is still unreleased, so the lantern-substitution effect remains unconfirmed."
     }
    ]
   },
@@ -699,7 +724,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Unconfirmed: sand and log volumes per player. Blog says Robust Flask v6 needs 80 Crafting, 20 buckets of sand and a Luminous Mineral Cluster, igniting Ironwood-or-higher logs. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog",
+   "evidence": "Gasworks: low-intensity post-quest activity needing 46 Crafting and 46 Firemaking, using buckets of sand. Robust Flask v6 is in the poll. Poll expected early Dec (https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog, https://mmohuts.com/news/old-school-runescapes-chosen-commander-poll-adds-350-quest-point-slayer-block-question)",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -728,7 +753,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-29",
@@ -739,6 +764,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "The Chosen Commander poll blog confirms Gasworks and Robust Flask v6 need sand and high-tier logs. Quest is listed for early 2027, so volume remains unknown."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "update",
+     "reason": "The Chosen Commander Gasworks and Robust Flask v6 are now confirmed in Jagex's Nov 19 and Nov 27 blogs. The poll is still pending, so confidence stays low."
     }
    ]
   },
@@ -775,7 +805,7 @@
    "id": "i52",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-29",
@@ -786,6 +816,11 @@
      "date": "2026-11-30",
      "verdict": "keep",
      "reason": "Underwater hardwood patch is still poll-stage with no species or date confirmed. Watch only."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. The underwater hardwood patch is still unscheduled and hardwood types are unannounced."
     }
    ]
   },
@@ -815,10 +850,50 @@
    "id": "i54",
    "status": "open",
    "first_seen": "2026-11-30",
-   "last_reviewed": "2026-11-30",
+   "last_reviewed": "2026-12-01",
    "history": [
     {
      "date": "2026-11-30",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "The crossbow is confirmed as a Chosen Commander reward. The Runite bolt compatibility claim was not re-verified this scan, so confidence stays low."
+    }
+   ]
+  },
+  {
+   "title": "Gemstone Dragon drops may add uncut gem supply",
+   "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Unconfirmed: whether Gemstone Dragons or the Diamond Dragon drop uncut gems and at what rates. Jagex has announced at least five bosses including the Diamond Dragon (https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut diamond",
+     "id": 1617,
+     "limit": 10000,
+     "high_then": 2343,
+     "low_then": 2286
+    }
+   ],
+   "substitutes": "Mining gem rocks and existing gem drops",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
+   "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
+   "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
+   "recheck_when": "Dungeons of Gielinor boss blog and drop table reveal",
+   "id": "i55",
+   "status": "open",
+   "first_seen": "2026-12-01",
+   "last_reviewed": "2026-12-01",
+   "history": [
+    {
+     "date": "2026-12-01",
      "verdict": "new",
      "reason": "First raised"
     }
