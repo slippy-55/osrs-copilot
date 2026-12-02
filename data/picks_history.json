@@ -1008,6 +1008,21 @@
      "low_then": 2286
     }
    ]
+  },
+  {
+   "date": "2026-12-02T14:03+00:00",
+   "title": "Campfire sites cut Stamina potion demand",
+   "idea": "i56",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 3230,
+     "low_then": 3176
+    }
+   ]
   }
  ]
 }

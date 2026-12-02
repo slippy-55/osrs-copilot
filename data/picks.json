@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:28+00:00",
+ "generated": "2026-12-02T14:03+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -36,11 +36,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-20",
-     "verdict": "keep",
-     "reason": "Wiki and Jagex rewards material say The Graveyard adds a 65-80 Agility course with top Marks of Grace rates. Roadmap-linked reporting points to a Nov 25 launch, so the sell-into-release thesis still holds."
-    },
     {
      "date": "2026-11-21",
      "verdict": "update",
@@ -95,10 +90,15 @@
      "date": "2026-12-01",
      "verdict": "update",
      "reason": "The Graveyard is now live (25 Nov). The Prison of Ræun course is confirmed as the top Marks of Grace source, and Marks convert to amylase crystals, so the supply thesis is stronger."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "Jagex confirmed 30+ Marks of Grace per hour at high intensity and refunded duplicate Graceful Marks. Marks remain an amylase source for Ironmen, so the supply thesis still holds."
     }
    ],
    "recheck_when": "First-week Marks/hr reports, Amylase crystal and Stamina potion volume, and any Sunken treasure rate data",
-   "last_reviewed": "2026-12-01"
+   "last_reviewed": "2026-12-02"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -130,11 +130,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-20",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving poll ran Nov 9-16 and roadmap lists it as passed. Seed yields and farming patch rewards are still unannounced, so the thesis stays on Watch."
-    },
     {
      "date": "2026-11-21",
      "verdict": "keep",
@@ -189,10 +184,15 @@
      "date": "2026-12-01",
      "verdict": "keep",
      "reason": "No new information. Underwater farming patches are still slated for early 2027 with no release date."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches are still confirmed. The poll has passed, but the release is still early 2027 with no date."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-01"
+   "last_reviewed": "2026-12-02"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -227,13 +227,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-01",
+   "last_reviewed": "2026-12-02",
    "history": [
-    {
-     "date": "2026-11-20",
-     "verdict": "keep",
-     "reason": "Roadmap shows the Deep Sea Diving poll passed, and wiki/Jagex material confirms the jewellery sites and smelted-jewellery banking. Supply effect still needs output rates."
-    },
     {
      "date": "2026-11-21",
      "verdict": "keep",
@@ -288,6 +283,11 @@
      "date": "2026-12-01",
      "verdict": "keep",
      "reason": "No new information. Underwater jewellery is still pending the Deep Sea Diving release blog, with no mining rates announced."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "Gold rocks and the jewellery courier are confirmed. Smelting rates and release date are still unannounced, so the bar-supply effect stays speculative."
     }
    ]
   },
@@ -324,13 +324,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-01",
+   "last_reviewed": "2026-12-02",
    "history": [
-    {
-     "date": "2026-11-20",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving proposal confirms precious gem rocks at 65 Mining yielding uncut sapphires and diamonds. Poll reported passed; rates still unknown."
-    },
     {
      "date": "2026-11-21",
      "verdict": "keep",
@@ -385,9 +380,458 @@
      "date": "2026-12-01",
      "verdict": "keep",
      "reason": "No new information. Precious gem rock yields and respawns are still unannounced; release remains early 2027."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are still confirmed to yield uncut sapphires, emeralds, rubies and diamonds. Release is still early 2027."
     }
    ]
   },
+  {
+   "title": "Fairytale III new runecrafting method may draw on essence (Watch)",
+   "trigger": "Fairytale III release and its runecrafting method details",
+   "release": "Summer 2027 roadmap target",
+   "evidence": "Unconfirmed: the runecrafting method's inputs and rates. Wiki lists Fairytale III for Summer 2027 with a new runecrafting method, a new boss and fairy ring upgrades (https://oldschool.runescape.wiki/w/Upcoming_updates).",
+   "mechanism": "If the new method consumes pure or essence, extra demand lifts essence prices. Runes it produces could also add supply.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Pure essence",
+     "id": 7936,
+     "limit": 30000,
+     "high_then": 2,
+     "low_then": 1
+    }
+   ],
+   "substitutes": "Existing Runecraft methods and other essence types, such as rune essence, which can also be used.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Fairytale III blog naming the inputs. Only act if the method consumes pure essence at scale.",
+   "exit_plan": "Drop the idea if the method uses no essence or only a one-off input.",
+   "what_would_kill_it": "Method uses other inputs or the release slips past 2027.",
+   "recheck_when": "Fairytale III release blog with Runecraft method inputs and XP rates",
+   "id": "i44",
+   "status": "open",
+   "first_seen": "2026-11-23",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-23",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-24",
+     "verdict": "keep",
+     "reason": "Fairytale III still lacks published runecrafting inputs or rates. Kept as a low-confidence watch until the release blog."
+    },
+    {
+     "date": "2026-11-25",
+     "verdict": "update",
+     "reason": "The Wiki now dates Fairytale III to Summer 2027. The new runecrafting method is described only as relaxed and built around the Nexus, so its essence inputs are still unconfirmed."
+    },
+    {
+     "date": "2026-11-26",
+     "verdict": "keep",
+     "reason": "Fairytale III is confirmed for Summer 2027 with a new runecrafting method, but its inputs are unrevealed. Keep as Watch."
+    },
+    {
+     "date": "2026-11-27",
+     "verdict": "keep",
+     "reason": "Fairytale III is still listed for Summer 2027 with a new runecrafting method. The method's inputs and rates remain unannounced, so the essence link is unconfirmed."
+    },
+    {
+     "date": "2026-11-28",
+     "verdict": "keep",
+     "reason": "Fairytale III is still a Summer 2027 roadmap item. Runecraft method inputs are unannounced, so the Pure essence link is unconfirmed."
+    },
+    {
+     "date": "2026-11-29",
+     "verdict": "keep",
+     "reason": "Fairytale III is Summer 2027. The runecrafting method hasn't been detailed."
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "Fairytale III is still listed for Summer 2027 with its runecrafting method unannounced. Essence demand remains unconfirmed."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Fairytale III is still a Summer 2027 item and the runecrafting method inputs are unrevealed."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "Fairytale III is still scheduled for Summer 2027 with a new runecrafting method. Inputs and rates are unannounced, so the pure essence link remains unconfirmed."
+    }
+   ]
+  },
+  {
+   "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
+   "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
+   "release": "No delivery date given",
+   "evidence": "Gazette Nov 2026 says Mokhaiotl Cloth will be made tradeable, no clear date (https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1). Cloth is currently untradeable (https://oldschool.runescape.wiki/w/Mokhaiotl_cloth)",
+   "mechanism": "Buyable cloth lets crafters skip Doom of Mokhaiotl grinds, so gauntlet crafting cost and stockpile sales should pull gauntlet prices down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Confliction gauntlets",
+     "id": 31106,
+     "limit": null,
+     "high_then": 59381000,
+     "low_then": 57500011
+    }
+   ],
+   "substitutes": "Other 85+ Magic gear, plus the Doom grind itself as a fallback if cloth stays scarce.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch for a delivery date. Only act once cloth is tradeable and its price is visible on the Grand Exchange.",
+   "exit_plan": "Sell any gauntlets held once cloth price settles and the crafting-cost gap closes.",
+   "what_would_kill_it": "Cloth stays scarce after release, or the cloth price is set high enough that crafting no longer undercuts buying gauntlets.",
+   "recheck_when": "Jagex blog or Gazette giving the Mokhaiotl Cloth tradeable release date",
+   "id": "i47",
+   "status": "open",
+   "first_seen": "2026-11-26",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-27",
+     "verdict": "keep",
+     "reason": "The Gazette says Mokhaiotl Cloth will become tradeable with no date. Confliction gauntlet pricing still depends on that date, so it stays a watch."
+    },
+    {
+     "date": "2026-11-28",
+     "verdict": "keep",
+     "reason": "No new information on the Mokhaiotl Cloth tradeable date. Still awaiting a Jagex or Gazette date."
+    },
+    {
+     "date": "2026-11-29",
+     "verdict": "keep",
+     "reason": "Gazette says the cloth will become tradeable, but there's no date."
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "Gazette still says Mokhaiotl Cloth will become tradeable with no date. Watch until a release date appears."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information found this scan. Mokhaiotl Cloth tradeability still lacks a confirmed date."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "The November Gazette confirms Mokhaiotl cloth will become tradeable, like the Araxyte Fang, with no delivery date. The gauntlet route is unchanged."
+    }
+   ]
+  },
+  {
+   "title": "Menaphos Soul Altar adds a 90 Runecraft soul rune route",
+   "trigger": "Menaphos release with the true Soul Altar",
+   "release": "Spring 2027 per the wiki schedule (poll passed)",
+   "evidence": "Unconfirmed: soul rune inputs and rates. Menaphos is slated for Spring 2027 with a true Soul Altar allowing 90 Runecraft soul rune crafting (https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "mechanism": "A new high-level crafting route adds soul rune supply, so prices should ease once players can craft them at scale.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Soul rune",
+     "id": 566,
+     "limit": 25000,
+     "high_then": 292,
+     "low_then": 284
+    }
+   ],
+   "substitutes": "Existing soul rune sources remain; the craft's input cost sets a price floor.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the Menaphos release blog for craft inputs and rates. Act only once input costs and yields are published.",
+   "exit_plan": "Sell any held soul runes if the new route's crafting cost undercuts the market price.",
+   "what_would_kill_it": "The craft needs scarce inputs, or demand rises as fast as the new supply.",
+   "recheck_when": "Menaphos release blog with Soul Altar craft inputs and rates",
+   "id": "i48",
+   "status": "open",
+   "first_seen": "2026-11-26",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-27",
+     "verdict": "keep",
+     "reason": "Menaphos is still listed for Spring 2027, with the true Soul Altar and 90 Runecraft soul rune crafting. Craft inputs and rates are still unannounced."
+    },
+    {
+     "date": "2026-11-28",
+     "verdict": "keep",
+     "reason": "Menaphos is still a Spring 2027 roadmap item. Soul Altar craft inputs and rates are unannounced."
+    },
+    {
+     "date": "2026-11-29",
+     "verdict": "keep",
+     "reason": "Menaphos is Spring 2027. Soul Altar inputs aren't announced."
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "Menaphos and the true Soul Altar remain poll-passed for 2027 with soul rune crafting at 90 Runecraft. Craft inputs and rates are still unpublished."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. Menaphos soul rune route still awaits its release blog with craft inputs and rates."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "update",
+     "reason": "Menaphos is slated for Spring 2027 with the true Soul Altar, but soul rune inputs and rates are still unannounced."
+    }
+   ]
+  },
+  {
+   "title": "Abyssal gland may cut Redwood log demand",
+   "trigger": "Abyssal gland gives a permanent alternative to the Abyssal Lantern for essence pouch durability",
+   "release": "Early 2027 (wiki schedule, not confirmed by Jagex)",
+   "evidence": "Lantern lit with redwood logs stops pouch decay but needs 90 Firemaking. https://oldschool.runescape.wiki/w/Essence_pouch . Jagex blog calls the gland a lower-variance alternative to the lantern. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
+   "mechanism": "Players who would have burned redwood logs in the lantern may use the gland instead, slightly reducing redwood log demand.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Redwood logs",
+     "id": 19669,
+     "limit": 12000,
+     "high_then": 749,
+     "low_then": 741
+    }
+   ],
+   "substitutes": "Astral Contact spell and pouch repairs remain alternatives",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "No trade yet. Revisit once the Abyssal gland is released and lantern use data is visible.",
+   "exit_plan": "Drop if redwood demand from lanterns is too small to move the price.",
+   "what_would_kill_it": "Gland not released, or redwood logs driven by other demand.",
+   "recheck_when": "Deep Sea Diving release-date blog and Abyssal gland drop confirmation",
+   "id": "i49",
+   "status": "open",
+   "first_seen": "2026-11-28",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-29",
+     "verdict": "keep",
+     "reason": "The gland is untradeable and Jagex frames it as a lower-variance alternative to the lantern. The Slayer requirement was cut to 73. Effect on redwood is still speculative."
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "Abyssal Gland is still only a poll-stage deep sea reward. The redwood demand link is weak but not disproved, so keep it low on the list."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information. The Abyssal gland drop is still unreleased, so the lantern-substitution effect remains unconfirmed."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "The Abyssal gland's permanent 3x pouch durability is confirmed, which could reduce lantern-based redwood demand. Lantern mechanics are still unverified in today's sources."
+    }
+   ]
+  },
+  {
+   "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
+   "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
+   "release": "Early 2027, if the poll passes",
+   "evidence": "Gasworks would need 46 Crafting and 46 Firemaking, using buckets of sand and higher-tier logs (https://mmohuts.com/news/old-school-runescape-polls-chosen-commander-follow-ups-gasworks-and-campfires). Poll timing conflicts across sources.",
+   "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bucket of sand",
+     "id": 1783,
+     "limit": 13000,
+     "high_then": 10,
+     "low_then": 9
+    },
+    {
+     "name": "Ironwood logs",
+     "id": 32907,
+     "limit": 12000,
+     "high_then": 109,
+     "low_then": 105
+    }
+   ],
+   "substitutes": "Sand comes from free daily deliveries and ordinary glassblowing. Rosewood logs also satisfy the log requirement.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for poll results and consumption rates. Don't buy before the Gasworks passes. Consider logs only if per-player use is large.",
+   "exit_plan": "Sell into the first-week spike after launch.",
+   "what_would_kill_it": "Poll fails, or the flask needs only one-off materials.",
+   "recheck_when": "Chosen Commander poll results and the release blog",
+   "id": "i50",
+   "status": "open",
+   "first_seen": "2026-11-29",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "The Chosen Commander poll blog confirms Gasworks and Robust Flask v6 need sand and high-tier logs. Quest is listed for early 2027, so volume remains unknown."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "update",
+     "reason": "The Chosen Commander Gasworks and Robust Flask v6 are now confirmed in Jagex's Nov 19 and Nov 27 blogs. The poll is still pending, so confidence stays low."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "update",
+     "reason": "Gasworks details are now clearer: 46 Crafting and Firemaking low-intensity or 80 Crafting variant, buckets of sand, and higher-tier logs. Poll timing conflicts between sources."
+    }
+   ]
+  },
+  {
+   "title": "Runite bolts gain a new ranged weapon outlet with Zanik's Modified Crossbow",
+   "trigger": "Blog confirming Zanik's crossbow fires bolts up to and including Runite bolts",
+   "release": "The Chosen Commander, early 2027 per Wiki",
+   "evidence": "Unconfirmed: whether the Zanik's Modified Crossbow fires Runite bolts. The crossbow reward is confirmed, but the quest has no release date (https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog)",
+   "mechanism": "A new 61 Ranged crossbow with rune statline gives Runite bolts another use case, adding demand for them; the crossbow is a quest reward, so supply of the weapon itself is limited.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Runite bolts",
+     "id": 9144,
+     "limit": 11000,
+     "high_then": 69,
+     "low_then": 67
+    }
+   ],
+   "substitutes": "Rune crossbow and other crossbows already accept Runite bolts, so the uplift should be modest.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Do not buy yet. Revisit once The Chosen Commander release date is confirmed. Buy only if Runite bolt volume rises before release.",
+   "exit_plan": "Exit if Runite bolt price has already moved 10% or more on the poll news without follow-through.",
+   "what_would_kill_it": "Runite bolts are already heavily supplied and the crossbow sees little use; the quest is delayed past early 2027.",
+   "recheck_when": "The Chosen Commander release blog or quest date announcement",
+   "id": "i54",
+   "status": "open",
+   "first_seen": "2026-11-30",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "The crossbow is confirmed as a Chosen Commander reward. The Runite bolt compatibility claim was not re-verified this scan, so confidence stays low."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "update",
+     "reason": "The quest and Zanik's Modified Crossbow are confirmed, but no release date exists. I could not verify the Runite bolt tier claim in today's sources."
+    }
+   ]
+  },
+  {
+   "title": "Gemstone Dragon drops may add uncut gem supply",
+   "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Unconfirmed: whether Gemstone Dragons or the Diamond Dragon drop uncut gems and at what rates. Jagex has announced at least five bosses including the Diamond Dragon (https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut diamond",
+     "id": 1617,
+     "limit": 10000,
+     "high_then": 2343,
+     "low_then": 2286
+    }
+   ],
+   "substitutes": "Mining gem rocks and existing gem drops",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
+   "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
+   "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
+   "recheck_when": "Dungeons of Gielinor boss blog and drop table reveal",
+   "id": "i55",
+   "status": "open",
+   "first_seen": "2026-12-01",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "The Diamond Dragon is confirmed as a Dungeons of Gielinor boss, but no drop table has been revealed, so uncut gem supply is still unconfirmed."
+    }
+   ]
+  },
+  {
+   "title": "Campfire sites cut Stamina potion demand",
+   "trigger": "Chosen Commander post-quest poll proposing campfire sites for Run Energy recovery",
+   "release": "Unannounced; Chosen Commander poll pending, quest release undated",
+   "evidence": "Unconfirmed: campfire rates and how much they replace stamina use. Jagex proposes campfire sites meant to help Run Energy recovery (https://mmohuts.com/news/old-school-runescape-polls-chosen-commander-follow-ups-gasworks-and-campfires)",
+   "mechanism": "Free run energy recovery at campfires reduces the need to drink stamina potions, lowering their demand and price.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 3230,
+     "low_then": 3176
+    }
+   ],
+   "substitutes": "Energy restore potions and Graveyard-style rewards; players can still buy stamina potions for combat.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the poll result and release blog for campfire placement and recovery rates before trading.",
+   "exit_plan": "Drop the idea if the poll rejects campfires or if recovery is too slow to matter.",
+   "what_would_kill_it": "Campfires being rejected or recovering too little run energy to matter.",
+   "recheck_when": "Chosen Commander poll results and release blog",
+   "id": "i56",
+   "status": "open",
+   "first_seen": "2026-12-02",
+   "last_reviewed": "2026-12-02",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  }
+ ],
+ "dropped": [
   {
    "title": "Mining and Smithing Reforged could reprice ores and bars",
    "trigger": "Passed poll for a rework of Mining and Smithing",
@@ -419,9 +863,9 @@
    "what_would_kill_it": "A rework that only changes XP rates with no item sinks.",
    "recheck_when": "Mining and Smithing Reforged design blog",
    "id": "i43",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-22",
-   "last_reviewed": "2026-12-01",
+   "last_reviewed": "2026-12-02",
    "history": [
     {
      "date": "2026-11-22",
@@ -472,305 +916,15 @@
      "date": "2026-12-01",
      "verdict": "keep",
      "reason": "No new information. Mining and Smithing Reforged remains a Summer 2027 item with no design details."
-    }
-   ]
-  },
-  {
-   "title": "Fairytale III new runecrafting method may draw on essence (Watch)",
-   "trigger": "Fairytale III release and its runecrafting method details",
-   "release": "Summer 2027 roadmap target",
-   "evidence": "Unconfirmed: the runecrafting method's inputs and rates. Wiki lists Fairytale III for Summer 2027 with a new runecrafting method, a new boss and fairy ring upgrades (https://oldschool.runescape.wiki/w/Upcoming_updates).",
-   "mechanism": "If the new method consumes pure or essence, extra demand lifts essence prices. Runes it produces could also add supply.",
-   "direction": "up",
-   "items": [
+    },
     {
-     "name": "Pure essence",
-     "id": 7936,
-     "limit": 30000,
-     "high_then": 2,
-     "low_then": 1
+     "date": "2026-12-02",
+     "verdict": "drop",
+     "reason": "Mining and Smithing Reforged has no design details, so the runite ore and bar link is speculation. Summer 2027 is too far out to trade."
     }
    ],
-   "substitutes": "Existing Runecraft methods and other essence types, such as rune essence, which can also be used.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the Fairytale III blog naming the inputs. Only act if the method consumes pure essence at scale.",
-   "exit_plan": "Drop the idea if the method uses no essence or only a one-off input.",
-   "what_would_kill_it": "Method uses other inputs or the release slips past 2027.",
-   "recheck_when": "Fairytale III release blog with Runecraft method inputs and XP rates",
-   "id": "i44",
-   "status": "open",
-   "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-24",
-     "verdict": "keep",
-     "reason": "Fairytale III still lacks published runecrafting inputs or rates. Kept as a low-confidence watch until the release blog."
-    },
-    {
-     "date": "2026-11-25",
-     "verdict": "update",
-     "reason": "The Wiki now dates Fairytale III to Summer 2027. The new runecrafting method is described only as relaxed and built around the Nexus, so its essence inputs are still unconfirmed."
-    },
-    {
-     "date": "2026-11-26",
-     "verdict": "keep",
-     "reason": "Fairytale III is confirmed for Summer 2027 with a new runecrafting method, but its inputs are unrevealed. Keep as Watch."
-    },
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "Fairytale III is still listed for Summer 2027 with a new runecrafting method. The method's inputs and rates remain unannounced, so the essence link is unconfirmed."
-    },
-    {
-     "date": "2026-11-28",
-     "verdict": "keep",
-     "reason": "Fairytale III is still a Summer 2027 roadmap item. Runecraft method inputs are unannounced, so the Pure essence link is unconfirmed."
-    },
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Fairytale III is Summer 2027. The runecrafting method hasn't been detailed."
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "Fairytale III is still listed for Summer 2027 with its runecrafting method unannounced. Essence demand remains unconfirmed."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "No new information. Fairytale III is still a Summer 2027 item and the runecrafting method inputs are unrevealed."
-    }
-   ]
-  },
-  {
-   "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
-   "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
-   "release": "No delivery date given",
-   "evidence": "Gazette Nov 2026 says Mokhaiotl Cloth will be made tradeable, no clear date (https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1). Cloth is currently untradeable (https://oldschool.runescape.wiki/w/Mokhaiotl_cloth)",
-   "mechanism": "Buyable cloth lets crafters skip Doom of Mokhaiotl grinds, so gauntlet crafting cost and stockpile sales should pull gauntlet prices down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Confliction gauntlets",
-     "id": 31106,
-     "limit": null,
-     "high_then": 59381000,
-     "low_then": 57500011
-    }
-   ],
-   "substitutes": "Other 85+ Magic gear, plus the Doom grind itself as a fallback if cloth stays scarce.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch for a delivery date. Only act once cloth is tradeable and its price is visible on the Grand Exchange.",
-   "exit_plan": "Sell any gauntlets held once cloth price settles and the crafting-cost gap closes.",
-   "what_would_kill_it": "Cloth stays scarce after release, or the cloth price is set high enough that crafting no longer undercuts buying gauntlets.",
-   "recheck_when": "Jagex blog or Gazette giving the Mokhaiotl Cloth tradeable release date",
-   "id": "i47",
-   "status": "open",
-   "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-26",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "The Gazette says Mokhaiotl Cloth will become tradeable with no date. Confliction gauntlet pricing still depends on that date, so it stays a watch."
-    },
-    {
-     "date": "2026-11-28",
-     "verdict": "keep",
-     "reason": "No new information on the Mokhaiotl Cloth tradeable date. Still awaiting a Jagex or Gazette date."
-    },
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Gazette says the cloth will become tradeable, but there's no date."
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "Gazette still says Mokhaiotl Cloth will become tradeable with no date. Watch until a release date appears."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "No new information found this scan. Mokhaiotl Cloth tradeability still lacks a confirmed date."
-    }
-   ]
-  },
-  {
-   "title": "Menaphos Soul Altar adds a 90 Runecraft soul rune route",
-   "trigger": "Menaphos release with the true Soul Altar",
-   "release": "Spring 2027 per the wiki schedule (poll passed)",
-   "evidence": "Wiki upcoming updates: Menaphos includes the true Soul Altar with soul rune crafting at 90 Runecraft (https://oldschool.runescape.wiki/w/Upcoming_updates)",
-   "mechanism": "A new high-level crafting route adds soul rune supply, so prices should ease once players can craft them at scale.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Soul rune",
-     "id": 566,
-     "limit": 25000,
-     "high_then": 292,
-     "low_then": 284
-    }
-   ],
-   "substitutes": "Existing soul rune sources remain; the craft's input cost sets a price floor.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch the Menaphos release blog for craft inputs and rates. Act only once input costs and yields are published.",
-   "exit_plan": "Sell any held soul runes if the new route's crafting cost undercuts the market price.",
-   "what_would_kill_it": "The craft needs scarce inputs, or demand rises as fast as the new supply.",
-   "recheck_when": "Menaphos release blog with Soul Altar craft inputs and rates",
-   "id": "i48",
-   "status": "open",
-   "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-26",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "Menaphos is still listed for Spring 2027, with the true Soul Altar and 90 Runecraft soul rune crafting. Craft inputs and rates are still unannounced."
-    },
-    {
-     "date": "2026-11-28",
-     "verdict": "keep",
-     "reason": "Menaphos is still a Spring 2027 roadmap item. Soul Altar craft inputs and rates are unannounced."
-    },
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Menaphos is Spring 2027. Soul Altar inputs aren't announced."
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar remain poll-passed for 2027 with soul rune crafting at 90 Runecraft. Craft inputs and rates are still unpublished."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "No new information. Menaphos soul rune route still awaits its release blog with craft inputs and rates."
-    }
-   ]
-  },
-  {
-   "title": "Abyssal gland may cut Redwood log demand",
-   "trigger": "Abyssal gland gives a permanent alternative to the Abyssal Lantern for essence pouch durability",
-   "release": "Early 2027 (wiki schedule, not confirmed by Jagex)",
-   "evidence": "Lantern lit with redwood logs stops pouch decay but needs 90 Firemaking. https://oldschool.runescape.wiki/w/Essence_pouch . Jagex blog calls the gland a lower-variance alternative to the lantern. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
-   "mechanism": "Players who would have burned redwood logs in the lantern may use the gland instead, slightly reducing redwood log demand.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Redwood logs",
-     "id": 19669,
-     "limit": 12000,
-     "high_then": 749,
-     "low_then": 741
-    }
-   ],
-   "substitutes": "Astral Contact spell and pouch repairs remain alternatives",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "No trade yet. Revisit once the Abyssal gland is released and lantern use data is visible.",
-   "exit_plan": "Drop if redwood demand from lanterns is too small to move the price.",
-   "what_would_kill_it": "Gland not released, or redwood logs driven by other demand.",
-   "recheck_when": "Deep Sea Diving release-date blog and Abyssal gland drop confirmation",
-   "id": "i49",
-   "status": "open",
-   "first_seen": "2026-11-28",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-28",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "The gland is untradeable and Jagex frames it as a lower-variance alternative to the lantern. The Slayer requirement was cut to 73. Effect on redwood is still speculative."
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "Abyssal Gland is still only a poll-stage deep sea reward. The redwood demand link is weak but not disproved, so keep it low on the list."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "No new information. The Abyssal gland drop is still unreleased, so the lantern-substitution effect remains unconfirmed."
-    }
-   ]
-  },
-  {
-   "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
-   "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
-   "release": "Early 2027, if the poll passes",
-   "evidence": "Gasworks: low-intensity post-quest activity needing 46 Crafting and 46 Firemaking, using buckets of sand. Robust Flask v6 is in the poll. Poll expected early Dec (https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog, https://mmohuts.com/news/old-school-runescapes-chosen-commander-poll-adds-350-quest-point-slayer-block-question)",
-   "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Bucket of sand",
-     "id": 1783,
-     "limit": 13000,
-     "high_then": 10,
-     "low_then": 9
-    },
-    {
-     "name": "Ironwood logs",
-     "id": 32907,
-     "limit": 12000,
-     "high_then": 109,
-     "low_then": 105
-    }
-   ],
-   "substitutes": "Sand comes from free daily deliveries and ordinary glassblowing. Rosewood logs also satisfy the log requirement.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for poll results and consumption rates. Don't buy before the Gasworks passes. Consider logs only if per-player use is large.",
-   "exit_plan": "Sell into the first-week spike after launch.",
-   "what_would_kill_it": "Poll fails, or the flask needs only one-off materials.",
-   "recheck_when": "Chosen Commander poll opens or closes, and the release blog",
-   "id": "i50",
-   "status": "open",
-   "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "The Chosen Commander poll blog confirms Gasworks and Robust Flask v6 need sand and high-tier logs. Quest is listed for early 2027, so volume remains unknown."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "update",
-     "reason": "The Chosen Commander Gasworks and Robust Flask v6 are now confirmed in Jagex's Nov 19 and Nov 27 blogs. The poll is still pending, so confidence stays low."
-    }
-   ]
+   "dropped_on": "2026-12-02",
+   "drop_reason": "Mining and Smithing Reforged has no design details, so the runite ore and bar link is speculation. Summer 2027 is too far out to trade."
   },
   {
    "title": "Underwater hardwood patch lifts hardwood seed demand",
@@ -803,9 +957,9 @@
    "what_would_kill_it": "The patch needs harsh unlocks, or only allows one tree type.",
    "recheck_when": "Deep Sea Diving patch details blog",
    "id": "i52",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-01",
+   "last_reviewed": "2026-12-02",
    "history": [
     {
      "date": "2026-11-29",
@@ -821,86 +975,16 @@
      "date": "2026-12-01",
      "verdict": "keep",
      "reason": "No new information. The underwater hardwood patch is still unscheduled and hardwood types are unannounced."
-    }
-   ]
-  },
-  {
-   "title": "Runite bolts gain a new ranged weapon outlet with Zanik's Modified Crossbow",
-   "trigger": "Blog confirming Zanik's crossbow fires bolts up to and including Runite bolts",
-   "release": "The Chosen Commander, early 2027 per Wiki",
-   "evidence": "Jagex's Nov 27 post-quest blog says the crossbow fires bolts up to and including Runite bolts. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog and https://oldschool.runescape.wiki/w/Zanik%27s_Modified_Crossbow",
-   "mechanism": "A new 61 Ranged crossbow with rune statline gives Runite bolts another use case, adding demand for them; the crossbow is a quest reward, so supply of the weapon itself is limited.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Runite bolts",
-     "id": 9144,
-     "limit": 11000,
-     "high_then": 69,
-     "low_then": 67
-    }
-   ],
-   "substitutes": "Rune crossbow and other crossbows already accept Runite bolts, so the uplift should be modest.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Do not buy yet. Revisit once The Chosen Commander release date is confirmed. Buy only if Runite bolt volume rises before release.",
-   "exit_plan": "Exit if Runite bolt price has already moved 10% or more on the poll news without follow-through.",
-   "what_would_kill_it": "Runite bolts are already heavily supplied and the crossbow sees little use; the quest is delayed past early 2027.",
-   "recheck_when": "The Chosen Commander release blog or quest date announcement",
-   "id": "i54",
-   "status": "open",
-   "first_seen": "2026-11-30",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-11-30",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "The crossbow is confirmed as a Chosen Commander reward. The Runite bolt compatibility claim was not re-verified this scan, so confidence stays low."
-    }
-   ]
-  },
-  {
-   "title": "Gemstone Dragon drops may add uncut gem supply",
-   "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
-   "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Unconfirmed: whether Gemstone Dragons or the Diamond Dragon drop uncut gems and at what rates. Jagex has announced at least five bosses including the Diamond Dragon (https://oldschool.runescape.wiki/w/Upcoming_updates)",
-   "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Uncut diamond",
-     "id": 1617,
-     "limit": 10000,
-     "high_then": 2343,
-     "low_then": 2286
+     "date": "2026-12-02",
+     "verdict": "drop",
+     "reason": "The hardwood seed types that the underwater patch would grow are unconfirmed, so the Mahogany and Teak link is too speculative."
     }
    ],
-   "substitutes": "Mining gem rocks and existing gem drops",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
-   "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
-   "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
-   "recheck_when": "Dungeons of Gielinor boss blog and drop table reveal",
-   "id": "i55",
-   "status": "open",
-   "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-01",
-   "history": [
-    {
-     "date": "2026-12-01",
-     "verdict": "new",
-     "reason": "First raised"
-    }
-   ]
-  }
- ],
- "dropped": [
+   "dropped_on": "2026-12-02",
+   "drop_reason": "The hardwood seed types that the underwater patch would grow are unconfirmed, so the Mahogany and Teak link is too speculative."
+  },
   {
    "date": "2026-11-05T15:58+00:00",
    "title": "Gemstone dragons raise antifire and dragonbane demand",
@@ -3033,77 +3117,6 @@
    ],
    "dropped_on": "2026-11-06",
    "drop_reason": "I could not re-confirm the Captain Harlan free-gear claim in this scan. Effect on basic gear prices is small even if true."
-  },
-  {
-   "date": "2026-11-05T15:58+00:00",
-   "title": "Deep Sea Diving Slayer monsters increase supply of underwater drops",
-   "direction": "down",
-   "id": "i8",
-   "status": "dropped",
-   "first_seen": "2026-11-05T15:58+00:00",
-   "items": [
-    {
-     "name": "Abyssal dagger",
-     "id": 13265,
-     "limit": 8,
-     "high_then": 1006317,
-     "low_then": 954088
-    },
-    {
-     "name": "Abyssal whip",
-     "id": 4151,
-     "limit": 70,
-     "high_then": 690479,
-     "low_then": 660780
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "carried over",
-     "reason": "Raised by an earlier scan, waiting for review"
-    },
-    {
-     "date": "2026-11-05",
-     "verdict": "drop",
-     "reason": "Abyssal whip and dagger come from abyssal demons, and no source links them to the new Deep Sea Diving monsters. It was never well founded."
-    }
-   ],
-   "dropped_on": "2026-11-05",
-   "drop_reason": "Abyssal whip and dagger come from abyssal demons, and no source links them to the new Deep Sea Diving monsters. It was never well founded.",
-   "last_reviewed": "2026-11-05"
-  },
-  {
-   "date": "2026-11-05T15:58+00:00",
-   "title": "Chosen Commander's Zanik's crossbow undercuts the Dorgeshuun crossbow",
-   "direction": "down",
-   "id": "i10",
-   "status": "dropped",
-   "first_seen": "2026-11-05T15:58+00:00",
-   "items": [
-    {
-     "name": "Dorgeshuun crossbow",
-     "id": 8880,
-     "limit": 70,
-     "high_then": 3984,
-     "low_then": 1600
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "carried over",
-     "reason": "Raised by an earlier scan, waiting for review"
-    },
-    {
-     "date": "2026-11-05",
-     "verdict": "drop",
-     "reason": "Duplicate of i5."
-    }
-   ],
-   "dropped_on": "2026-11-05",
-   "drop_reason": "Duplicate of i5.",
-   "last_reviewed": "2026-11-05"
   },
   {
    "date": "2026-11-05T15:58+00:00",
