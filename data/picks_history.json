@@ -1023,6 +1023,57 @@
      "low_then": 3176
     }
    ]
+  },
+  {
+   "date": "2026-12-03T16:47+00:00",
+   "title": "Omnivorous Clams lift Entangle rune demand",
+   "idea": "i57",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 167,
+     "low_then": 163
+    },
+    {
+     "name": "Earth rune",
+     "id": 557,
+     "limit": 50000,
+     "high_then": 5,
+     "low_then": 4
+    },
+    {
+     "name": "Water rune",
+     "id": 555,
+     "limit": 50000,
+     "high_then": 6,
+     "low_then": 5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03T16:47+00:00",
+   "title": "Diamond Dragon fight lifts antifire potion demand",
+   "idea": "i58",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Super antifire potion(4)",
+     "id": 21978,
+     "limit": 2000,
+     "high_then": 18999,
+     "low_then": 18209
+    },
+    {
+     "name": "Antifire potion(4)",
+     "id": 2452,
+     "limit": 2000,
+     "high_then": 699,
+     "low_then": 681
+    }
+   ]
   }
  ]
 }

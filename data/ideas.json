@@ -1,52 +1,6 @@
 {
- "next": 57,
+ "next": 59,
  "ideas": [
-  {
-   "title": "Amulet of sight supply flood",
-   "trigger": "The Writing's on the Wall quest, released 3 Nov. The quest gives one amulet free, and Sergeant Hudson sells more.",
-   "release": "Live since 2026-11-03",
-   "evidence": "The tradeable Amulet of Sight is a quest reward, the first is free, and Hudson sells more. First-day price was 381 GP. https://www.gielinorgains.com/game-updates/2026-11-03-quest-month-kick-off-tfa-tweaks-and-more",
-   "mechanism": "Every quester gets a free amulet, and an NPC sells unlimited copies. Supply is effectively uncapped, so the price should drift toward the Hudson shop price.",
-   "direction": "down",
-   "substitutes": "Hudson's shop is a perfect substitute. The amulet is also only +10 Ranged attack.",
-   "confidence": "high",
-   "action": "Avoid holding",
-   "action_detail": "Don't buy. If you hold any, sell into early demand now. Check Hudson's price to find the floor.",
-   "exit_plan": "Re-evaluate only if the price falls to the Hudson price and holds there.",
-   "what_would_kill_it": "Heavy pure or Ranged-account demand creates a stable premium. Alternatively, Jagex limits Hudson's stock.",
-   "id": "i1",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "items": [
-    {
-     "name": "Amulet of sight",
-     "id": 34762,
-     "limit": null,
-     "high_then": 1050,
-     "low_then": 880
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "carried over",
-     "reason": "Raised by an earlier scan, waiting for review"
-    },
-    {
-     "date": "2026-11-05",
-     "verdict": "keep",
-     "reason": "Wiki confirms Sergeant Hudson sells extra amulets after the quest, so supply is uncapped. Nothing has changed."
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "drop",
-     "reason": "Flood thesis is not playing out. Wiki now shows the amulet at about 557 GP, up from the 381 first-day price cited earlier, with thin daily volume (27). Supply from free and NPC copies has not pushed price down."
-    }
-   ],
-   "last_reviewed": "2026-11-06",
-   "dropped_on": "2026-11-06",
-   "drop_reason": "Flood thesis is not playing out. Wiki now shows the amulet at about 557 GP, up from the 381 first-day price cited earlier, with thin daily volume (27). Supply from free and NPC copies has not pushed price down."
-  },
   {
    "title": "Graveyard marks flood amylase and stamina",
    "trigger": "The Graveyard master quest unlocks a 65+ Agility course. Jagex says it will be the best Marks of Grace source.",
@@ -80,11 +34,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-21",
-     "verdict": "update",
-     "reason": "Graveyard is still scheduled for late November, and Jagex's rewards blog still targets 30+ marks/hr. The Graceful proposal would let duplicate pieces be bought with GP, not marks, which trims marks demand."
-    },
     {
      "date": "2026-11-22",
      "verdict": "update",
@@ -139,10 +88,15 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "Jagex confirmed 30+ Marks of Grace per hour at high intensity and refunded duplicate Graceful Marks. Marks remain an amylase source for Ironmen, so the supply thesis still holds."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "The Graveyard has been live since 25 Nov and Dec 1 feedback tweaks may change Marks/hr. No new Marks or amylase price data yet."
     }
    ],
    "recheck_when": "First-week Marks/hr reports, Amylase crystal and Stamina potion volume, and any Sunken treasure rate data",
-   "last_reviewed": "2026-12-02"
+   "last_reviewed": "2026-12-03"
   },
   {
    "title": "Underwater gem rocks cut gem prices",
@@ -264,11 +218,6 @@
    ],
    "history": [
     {
-     "date": "2026-11-21",
-     "verdict": "keep",
-     "reason": "Wiki roadmap now lists the Deep Sea Diving poll as Passed after the 16 Nov lock-in. Seed yields from the underwater patches are still unannounced, so it stays Watch."
-    },
-    {
      "date": "2026-11-22",
      "verdict": "update",
      "reason": "The poll passed per the wiki schedule, but release is only Early 2027. Seed yields are still unannounced."
@@ -322,10 +271,15 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches are still confirmed. The poll has passed, but the release is still early 2027 with no date."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "The Wiki still lists underwater farming for early 2027 with no firm date. Seed demand thesis unchanged."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-02"
+   "last_reviewed": "2026-12-03"
   },
   {
    "title": "Zanik crossbow may replace Dorgeshuun crossbow",
@@ -479,52 +433,6 @@
    "last_reviewed": "2026-11-16",
    "dropped_on": "2026-11-16",
    "drop_reason": "The Wiki says soul runes at 90 Runecraft are already craftable via the Abyss. Menaphos adds a location, and the faster method is only proposal-stage, so supply impact is weak."
-  },
-  {
-   "date": "2026-11-05T15:58+00:00",
-   "title": "Deep Sea Diving farming patches drive seed demand",
-   "direction": "up",
-   "id": "i11",
-   "status": "dropped",
-   "first_seen": "2026-11-05T15:58+00:00",
-   "items": [
-    {
-     "name": "Irit seed",
-     "id": 5297,
-     "limit": 600,
-     "high_then": 65,
-     "low_then": 61
-    },
-    {
-     "name": "Celastrus seed",
-     "id": 22869,
-     "limit": 200,
-     "high_then": 16479,
-     "low_then": 16479
-    },
-    {
-     "name": "Redwood sapling",
-     "id": 22859,
-     "limit": 100,
-     "high_then": 15653,
-     "low_then": 13897
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "carried over",
-     "reason": "Raised by an earlier scan, waiting for review"
-    },
-    {
-     "date": "2026-11-05",
-     "verdict": "drop",
-     "reason": "Duplicate of i4. Irit seed and Redwood sapling are not tied to any announced patch."
-    }
-   ],
-   "dropped_on": "2026-11-05",
-   "drop_reason": "Duplicate of i4. Irit seed and Redwood sapling are not tied to any announced patch.",
-   "last_reviewed": "2026-11-05"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -688,13 +596,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
-    {
-     "date": "2026-11-21",
-     "verdict": "keep",
-     "reason": "Jewellery sites and the banking courier are confirmed in the proposal, and the roadmap shows the poll passed. Mining rates and jewellery output remain unannounced."
-    },
     {
      "date": "2026-11-22",
      "verdict": "update",
@@ -749,6 +652,11 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "Gold rocks and the jewellery courier are confirmed. Smelting rates and release date are still unannounced, so the bar-supply effect stays speculative."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "Jewellery site details are confirmed, but mining rates and jewellery XP are still unannounced. Low confidence stays."
     }
    ]
   },
@@ -1328,13 +1236,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
-    {
-     "date": "2026-11-21",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining yielding uncut sapphires, emeralds, rubies and diamonds are confirmed in the Deep Sea Diving proposal. Poll passed on the wiki roadmap."
-    },
     {
      "date": "2026-11-22",
      "verdict": "update",
@@ -1389,6 +1292,11 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still confirmed to yield uncut sapphires, emeralds, rubies and diamonds. Release is still early 2027."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are confirmed and the poll passed. Yield and respawn figures are still missing."
     }
    ]
   },
@@ -2488,7 +2396,7 @@
    "id": "i44",
    "status": "open",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-23",
@@ -2539,6 +2447,11 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "Fairytale III is still scheduled for Summer 2027 with a new runecrafting method. Inputs and rates are unannounced, so the pure essence link remains unconfirmed."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "The Wiki still lists Fairytale III for Summer 2027 with a new runecrafting method. Inputs and rates remain unannounced."
     }
    ]
   },
@@ -2659,7 +2572,7 @@
    "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
    "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
    "release": "No delivery date given",
-   "evidence": "Gazette Nov 2026 says Mokhaiotl Cloth will be made tradeable, no clear date (https://secure.runescape.com/m=news/gielinor-gazette---november-2026?oldschool=1). Cloth is currently untradeable (https://oldschool.runescape.wiki/w/Mokhaiotl_cloth)",
+   "evidence": "Gazette Nov 2026 (https://oldschool.runescape.wiki/w/Update:Gielinor_Gazette_-_November_2026) confirms Mokhaiotl cloth will become tradeable, no date. Gauntlet price currently rests on the untradeable cloth.",
    "mechanism": "Buyable cloth lets crafters skip Doom of Mokhaiotl grinds, so gauntlet crafting cost and stockpile sales should pull gauntlet prices down.",
    "direction": "down",
    "items": [
@@ -2681,7 +2594,7 @@
    "id": "i47",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-26",
@@ -2717,6 +2630,11 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "The November Gazette confirms Mokhaiotl cloth will become tradeable, like the Araxyte Fang, with no delivery date. The gauntlet route is unchanged."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "update",
+     "reason": "The November Gazette, now on the Wiki, confirms Mokhaiotl cloth will become tradeable, still with no date."
     }
    ]
   },
@@ -2746,7 +2664,7 @@
    "id": "i48",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-26",
@@ -2782,6 +2700,11 @@
      "date": "2026-12-02",
      "verdict": "update",
      "reason": "Menaphos is slated for Spring 2027 with the true Soul Altar, but soul rune inputs and rates are still unannounced."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "keep",
+     "reason": "Menaphos passed the poll and is slated for Spring 2027 with a true Soul Altar. Soul rune inputs and rates remain unannounced."
     }
    ]
   },
@@ -2809,9 +2732,9 @@
    "what_would_kill_it": "Gland not released, or redwood logs driven by other demand.",
    "recheck_when": "Deep Sea Diving release-date blog and Abyssal gland drop confirmation",
    "id": "i49",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-28",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-28",
@@ -2837,14 +2760,21 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "The Abyssal gland's permanent 3x pouch durability is confirmed, which could reduce lantern-based redwood demand. Lantern mechanics are still unverified in today's sources."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "drop",
+     "reason": "Weakest idea. The gland-to-lantern substitution and redwood demand link were never confirmed."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-03",
+   "drop_reason": "Weakest idea. The gland-to-lantern substitution and redwood demand link were never confirmed."
   },
   {
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Gasworks would need 46 Crafting and 46 Firemaking, using buckets of sand and higher-tier logs (https://mmohuts.com/news/old-school-runescape-polls-chosen-commander-follow-ups-gasworks-and-campfires). Poll timing conflicts across sources.",
+   "evidence": "Poll explainer (https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026) confirms Crafting and Firemaking Gasworks. Sand and log inputs still unconfirmed.",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -2873,7 +2803,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-29",
@@ -2894,6 +2824,11 @@
      "date": "2026-12-02",
      "verdict": "update",
      "reason": "Gasworks details are now clearer: 46 Crafting and Firemaking low-intensity or 80 Crafting variant, buckets of sand, and higher-tier logs. Poll timing conflicts between sources."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "update",
+     "reason": "Gasworks uses Crafting and Firemaking is now confirmed by a poll explainer. Sand and high-tier log inputs are still unconfirmed."
     }
    ]
   },
@@ -3064,9 +2999,9 @@
    "what_would_kill_it": "Runite bolts are already heavily supplied and the crossbow sees little use; the quest is delayed past early 2027.",
    "recheck_when": "The Chosen Commander release blog or quest date announcement",
    "id": "i54",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-30",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-11-30",
@@ -3082,14 +3017,21 @@
      "date": "2026-12-02",
      "verdict": "update",
      "reason": "The quest and Zanik's Modified Crossbow are confirmed, but no release date exists. I could not verify the Runite bolt tier claim in today's sources."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "drop",
+     "reason": "Whether the Zanik crossbow fires runite bolts was never confirmed. The idea was a guess with no quest date."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-03",
+   "drop_reason": "Whether the Zanik crossbow fires runite bolts was never confirmed. The idea was a guess with no quest date."
   },
   {
    "title": "Gemstone Dragon drops may add uncut gem supply",
    "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Unconfirmed: whether Gemstone Dragons or the Diamond Dragon drop uncut gems and at what rates. Jagex has announced at least five bosses including the Diamond Dragon (https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "evidence": "Gemstone dragons and Diamond Dragon confirmed (https://oldschool.runescape.wiki/w/Update:RuneFest_2026_Summit_Overview). Existing Dragonstone dragons already drop uncut diamonds; new Varlamore drop tables unknown.",
    "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
    "direction": "down",
    "items": [
@@ -3111,7 +3053,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-12-01",
@@ -3122,6 +3064,11 @@
      "date": "2026-12-02",
      "verdict": "keep",
      "reason": "The Diamond Dragon is confirmed as a Dungeons of Gielinor boss, but no drop table has been revealed, so uncut gem supply is still unconfirmed."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "update",
+     "reason": "Gemstone dragon Slayer family and Diamond Dragon are confirmed. Existing Dragonstone dragons already drop uncut diamonds, so new-dragon drops are the open question."
     }
    ]
   },
@@ -3129,7 +3076,7 @@
    "title": "Campfire sites cut Stamina potion demand",
    "trigger": "Chosen Commander post-quest poll proposing campfire sites for Run Energy recovery",
    "release": "Unannounced; Chosen Commander poll pending, quest release undated",
-   "evidence": "Unconfirmed: campfire rates and how much they replace stamina use. Jagex proposes campfire sites meant to help Run Energy recovery (https://mmohuts.com/news/old-school-runescape-polls-chosen-commander-follow-ups-gasworks-and-campfires)",
+   "evidence": "Campfires confirmed in poll coverage (https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026). Run Energy and stamina impact still unannounced.",
    "mechanism": "Free run energy recovery at campfires reduces the need to drink stamina potions, lowering their demand and price.",
    "direction": "down",
    "items": [
@@ -3151,15 +3098,111 @@
    "id": "i56",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-02",
+   "last_reviewed": "2026-12-03",
    "history": [
     {
      "date": "2026-12-02",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "update",
+     "reason": "Campfires across Gielinor are confirmed in poll coverage. Their effect on Run Energy and stamina use is still unannounced."
+    }
+   ]
+  },
+  {
+   "title": "Omnivorous Clams lift Entangle rune demand",
+   "trigger": "Deep Sea Diving release-date blog",
+   "release": "Early 2027 (poll passed 16 Nov 2026)",
+   "evidence": "Shark-eater Clam needs 83 Thieving and Entangle; Entangle costs Earth, Water and Nature runes (https://oldschool.runescape.wiki/w/Update:Deep_Sea_Diving_Expansion, https://oldschool.runescape.wiki/w/Entangle)",
+   "mechanism": "Each clam hold consumes rooting casts, adding rune draw on Nature runes. Bind and Snare rune costs are unconfirmed.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 167,
+     "low_then": 163
+    },
+    {
+     "name": "Earth rune",
+     "id": 557,
+     "limit": 50000,
+     "high_then": 5,
+     "low_then": 4
+    },
+    {
+     "name": "Water rune",
+     "id": 555,
+     "limit": 50000,
+     "high_then": 6,
+     "low_then": 5
+    }
+   ],
+   "substitutes": "Earth and Water runes are high-volume and cheap, so any spike is small. Bind and Snare use other runes (unverified).",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Deep Sea Diving release blog with clam hold rates and cast counts before buying anything.",
+   "exit_plan": "Drop if the blog shows few casts per clam or rune supply is ample.",
+   "what_would_kill_it": "Low cast counts per clam, or Nature runes being produced in bulk by runecrafting.",
+   "recheck_when": "Deep Sea Diving release-date blog with Omnivorous Clam rates",
+   "id": "i57",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_reviewed": "2026-12-03",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Diamond Dragon fight lifts antifire potion demand",
+   "trigger": "Dungeons of Gielinor Diamond Dragon boss blog or release",
+   "release": "Spring 2027 (poll passed)",
+   "evidence": "A RuneFest summary of the Diamond Dragon says to bring plenty of antifire (https://tonsofxp.com/blog/osrs-runefest-2026-roadmap). Dragonstone dragons already drain antifire timers (https://runescape.fandom.com/wiki/Gemstone_dragons)",
+   "mechanism": "A deep boss fight with dragonfire needs antifire for the whole run. Demand for super antifire potions should rise before release.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Super antifire potion(4)",
+     "id": 21978,
+     "limit": 2000,
+     "high_then": 18999,
+     "low_then": 18209
+    },
+    {
+     "name": "Antifire potion(4)",
+     "id": 2452,
+     "limit": 2000,
+     "high_then": 699,
+     "low_then": 681
+    }
+   ],
+   "substitutes": "Dragonfire shield or anti-dragon shield reduce potion need. Potion stock is large and easy to craft.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch for the Diamond Dragon boss details. Buy only if the boss needs antifire and gear options are weak.",
+   "exit_plan": "Sell into the release spike if no fresh buying follows within two weeks.",
+   "what_would_kill_it": "Dragonfire shield or other gear makes potions unnecessary, or the boss has no dragonfire.",
+   "recheck_when": "Dungeons of Gielinor Diamond Dragon boss blog",
+   "id": "i58",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_reviewed": "2026-12-03",
+   "history": [
+    {
+     "date": "2026-12-03",
      "verdict": "new",
      "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-02T14:03+00:00"
+ "updated": "2026-12-03T16:47+00:00"
 }
