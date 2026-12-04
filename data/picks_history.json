@@ -1074,6 +1074,36 @@
      "low_then": 681
     }
    ]
+  },
+  {
+   "date": "2026-12-04T09:07+00:00",
+   "title": "Tumeken's shadow rework could move the uncharged staff",
+   "idea": "i59",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Tumeken's shadow (uncharged)",
+     "id": 27277,
+     "limit": 8,
+     "high_then": 725500000,
+     "low_then": 718663121
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04T09:07+00:00",
+   "title": "Zanik's Modified Crossbow may draw demand from the Dorgeshuun crossbow",
+   "idea": "i60",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Bone bolts",
+     "id": 8882,
+     "limit": 11000,
+     "high_then": 7,
+     "low_then": 6
+    }
+   ]
   }
  ]
 }

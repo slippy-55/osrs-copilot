@@ -1,5 +1,5 @@
 {
- "next": 59,
+ "next": 61,
  "ideas": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -34,11 +34,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-22",
-     "verdict": "update",
-     "reason": "Release date now confirmed for Nov 25. The Marks of Grace thesis is unchanged, so the move should start at launch."
-    },
     {
      "date": "2026-11-23",
      "verdict": "update",
@@ -93,10 +88,15 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "The Graveyard has been live since 25 Nov and Dec 1 feedback tweaks may change Marks/hr. No new Marks or amylase price data yet."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "update",
+     "reason": "Graveyard is live, but the Dec 1 Graveyard feedback tweaks could change Marks rates. Re-check before acting on the sell thesis."
     }
    ],
-   "recheck_when": "First-week Marks/hr reports, Amylase crystal and Stamina potion volume, and any Sunken treasure rate data",
-   "last_reviewed": "2026-12-03"
+   "recheck_when": "Dec 1 Graveyard tweaks details, first-week Marks/hr reports, Amylase crystal and Stamina potion volume",
+   "last_reviewed": "2026-12-04"
   },
   {
    "title": "Underwater gem rocks cut gem prices",
@@ -218,11 +218,6 @@
    ],
    "history": [
     {
-     "date": "2026-11-22",
-     "verdict": "update",
-     "reason": "The poll passed per the wiki schedule, but release is only Early 2027. Seed yields are still unannounced."
-    },
-    {
      "date": "2026-11-23",
      "verdict": "keep",
      "reason": "Deep Sea Diving poll passed Nov 16 and the patches are still unannounced for early 2027. No new yield data."
@@ -276,10 +271,15 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "The Wiki still lists underwater farming for early 2027 with no firm date. Seed demand thesis unchanged."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Underwater farming patches remain confirmed for Deep Sea Diving, which passed its poll and is slated for early 2027. Release date still unannounced."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-03"
+   "last_reviewed": "2026-12-04"
   },
   {
    "title": "Zanik crossbow may replace Dorgeshuun crossbow",
@@ -596,13 +596,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
-    {
-     "date": "2026-11-22",
-     "verdict": "update",
-     "reason": "The poll passed, but release is Early 2027 and jewellery rates are unannounced. Stay on Watch."
-    },
     {
      "date": "2026-11-23",
      "verdict": "keep",
@@ -657,6 +652,11 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "Jewellery site details are confirmed, but mining rates and jewellery XP are still unannounced. Low confidence stays."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Jewellery production remains confirmed in the blog, with the poll passed and early 2027 slated. Mining rates are still unannounced, so the thesis stays low confidence."
     }
    ]
   },
@@ -1236,13 +1236,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
-    {
-     "date": "2026-11-22",
-     "verdict": "update",
-     "reason": "The poll passed, so the gem rocks are confirmed. Release is Early 2027, so it is too early to sell."
-    },
     {
      "date": "2026-11-23",
      "verdict": "keep",
@@ -1297,6 +1292,11 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are confirmed and the poll passed. Yield and respawn figures are still missing."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining remain confirmed. Yield and respawn rates are still unannounced, so the supply effect is unquantified."
     }
    ]
   },
@@ -2396,7 +2396,7 @@
    "id": "i44",
    "status": "open",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-11-23",
@@ -2452,6 +2452,11 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "The Wiki still lists Fairytale III for Summer 2027 with a new runecrafting method. Inputs and rates remain unannounced."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Fairytale III is still only a Summer 2027 slot with a new runecrafting method. Its inputs and rates remain unrevealed."
     }
    ]
   },
@@ -2594,7 +2599,7 @@
    "id": "i47",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-11-26",
@@ -2635,6 +2640,11 @@
      "date": "2026-12-03",
      "verdict": "update",
      "reason": "The November Gazette, now on the Wiki, confirms Mokhaiotl cloth will become tradeable, still with no date."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Mokhaiotl cloth tradeability is still confirmed only as a future change with no date. Nothing new has been published."
     }
    ]
   },
@@ -2664,7 +2674,7 @@
    "id": "i48",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-11-26",
@@ -2705,6 +2715,11 @@
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "Menaphos passed the poll and is slated for Spring 2027 with a true Soul Altar. Soul rune inputs and rates remain unannounced."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Menaphos is still slated for Spring 2027 with the true Soul Altar. Soul rune inputs and rates remain unannounced."
     }
    ]
   },
@@ -2803,7 +2818,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-11-29",
@@ -2829,6 +2844,11 @@
      "date": "2026-12-03",
      "verdict": "update",
      "reason": "Gasworks uses Crafting and Firemaking is now confirmed by a poll explainer. Sand and high-tier log inputs are still unconfirmed."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Gasworks and Robust Flask v6 remain poll-stage details. No release blog or confirmed inputs yet, so the thesis stays a watch."
     }
    ]
   },
@@ -3053,7 +3073,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-12-01",
@@ -3069,6 +3089,11 @@
      "date": "2026-12-03",
      "verdict": "update",
      "reason": "Gemstone dragon Slayer family and Diamond Dragon are confirmed. Existing Dragonstone dragons already drop uncut diamonds, so new-dragon drops are the open question."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Diamond Dragon and gemstone dragons are still confirmed for Spring 2027. The drop table is not yet revealed."
     }
    ]
   },
@@ -3098,7 +3123,7 @@
    "id": "i56",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-12-02",
@@ -3109,6 +3134,11 @@
      "date": "2026-12-03",
      "verdict": "update",
      "reason": "Campfires across Gielinor are confirmed in poll coverage. Their effect on Run Energy and stamina use is still unannounced."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Campfire sites remain only a poll-coverage detail. No confirmed effect on Stamina potion demand yet."
     }
    ]
   },
@@ -3152,12 +3182,17 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-12-03",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams passed the poll and still need Entangle at 83 Thieving. Clam rates and release date are not yet published."
     }
    ]
   },
@@ -3194,15 +3229,90 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-03",
+   "last_reviewed": "2026-12-04",
    "history": [
     {
      "date": "2026-12-03",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Diamond Dragon antifire advice is still a RuneFest summary point. Boss mechanics and drop rates remain unconfirmed."
+    }
+   ]
+  },
+  {
+   "title": "Tumeken's shadow rework could move the uncharged staff",
+   "trigger": "Jagex detailing the Tumeken's shadow rework with buffs and nerfs",
+   "release": "Rework details expected Jan/Feb 2027",
+   "evidence": "Gazette Nov 2026 says the rework will buff the staff in some uses and nerf it in others, with details in Jan/Feb 2027 (https://oldschool.runescape.wiki/w/Upcoming_updates). Uncharged shadow trades, buy limit 8 (https://oldschool.runescape.wiki/w/Tumeken%27s_shadow).",
+   "mechanism": "Nerf-heavy changes would cut the uncharged staff's value, while buffs raise its demand. The rework is aimed at future Magic rewards, so the direction is unclear until details are published.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Tumeken's shadow (uncharged)",
+     "id": 27277,
+     "limit": 8,
+     "high_then": 725500000,
+     "low_then": 718663121
+    }
+   ],
+   "substitutes": "Corrupted Tumeken's shadow (uncharged) is tradeable but limited to Deadman events. Other high-end magic staves exist.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Do not trade until the rework details are published. Check the Jan/Feb 2027 blog and see whether it buffs or nerfs the main Magic use-case.",
+   "exit_plan": "If you hold, sell after the rework blog if it nerfs the main use-case. Otherwise hold.",
+   "what_would_kill_it": "A rework that leaves the staff's main use unchanged, or a delay past 2027.",
+   "recheck_when": "Tumeken's shadow rework blog (Jan/Feb 2027)",
+   "id": "i59",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_reviewed": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Zanik's Modified Crossbow may draw demand from the Dorgeshuun crossbow",
+   "trigger": "The Chosen Commander release and its reward details",
+   "release": "Early 2027 (poll passed; release not yet dated)",
+   "evidence": "Unconfirmed: the reward's exact stats and requirements. Jagex confirms a stronger version of the Dorgeshuun crossbow's special will be a reward, and the wiki lists a Ranged requirement that conflicts between sources (https://oldschool.runescape.wiki/w/Zanik%27s_Modified_Crossbow).",
+   "mechanism": "If the reward fires up to runite bolts with a stronger special, Dorgeshuun crossbow users might switch, lowering demand for bone bolts. The reward itself is untradeable.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Bone bolts",
+     "id": 8882,
+     "limit": 11000,
+     "high_then": 7,
+     "low_then": 6
+    }
+   ],
+   "substitutes": "Other crossbows and bolt types already exist. Bone bolts are only usable by the Dorgeshuun crossbow.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Chosen Commander release blog to confirm the crossbow's requirement and stats before taking any position in bone bolts.",
+   "exit_plan": "If you hold, sell once the release blog confirms the crossbow's stats and it shows a clear advantage over the Dorgeshuun crossbow.",
+   "what_would_kill_it": "A confirmed requirement that keeps the reward out of reach for most players, or no change in bone bolt demand.",
+   "recheck_when": "The Chosen Commander release blog or patch notes",
+   "id": "i60",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_reviewed": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
      "verdict": "new",
      "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-03T16:47+00:00"
+ "updated": "2026-12-04T09:07+00:00"
 }
