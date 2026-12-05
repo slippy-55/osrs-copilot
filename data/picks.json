@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:07+00:00",
+ "generated": "2026-12-05T09:34+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -36,11 +36,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "update",
-     "reason": "Graveyard still launches Nov 25. The Graceful rework proposal would let duplicate sets be bought with GP, not Marks, cutting Marks demand. Direction stays down."
-    },
     {
      "date": "2026-11-24",
      "verdict": "update",
@@ -95,10 +90,15 @@
      "date": "2026-12-04",
      "verdict": "update",
      "reason": "Graveyard is live, but the Dec 1 Graveyard feedback tweaks could change Marks rates. Re-check before acting on the sell thesis."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "The 1 Dec Graveyard tweaks covered Graceful duplicates and TFA fixes, not Marks or Stamina. No new price or Marks/hr data yet, so the thesis stands."
     }
    ],
    "recheck_when": "Dec 1 Graveyard tweaks details, first-week Marks/hr reports, Amylase crystal and Stamina potion volume",
-   "last_reviewed": "2026-12-04"
+   "last_reviewed": "2026-12-05"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -130,11 +130,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving poll passed Nov 16 and the patches are still unannounced for early 2027. No new yield data."
-    },
     {
      "date": "2026-11-24",
      "verdict": "update",
@@ -189,10 +184,15 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Underwater farming patches remain confirmed for Deep Sea Diving, which passed its poll and is slated for early 2027. Release date still unannounced."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Wiki still lists underwater patches for Early 2027 with no firmer date. Thesis is unchanged."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-04"
+   "last_reviewed": "2026-12-05"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -227,13 +227,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "keep",
-     "reason": "Jewellery sites are poll-stage content with no mining rates published yet. Thesis still holds conditionally."
-    },
     {
      "date": "2026-11-24",
      "verdict": "update",
@@ -288,6 +283,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Jewellery production remains confirmed in the blog, with the poll passed and early 2027 slated. Mining rates are still unannounced, so the thesis stays low confidence."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Deep Sea Diving is still Early 2027 with no mining rates announced. Thesis is unchanged."
     }
    ]
   },
@@ -324,13 +324,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still confirmed in the blog. Yield and respawn rates are still unannounced."
-    },
     {
      "date": "2026-11-24",
      "verdict": "keep",
@@ -385,6 +380,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining remain confirmed. Yield and respawn rates are still unannounced, so the supply effect is unquantified."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are still the only confirmed gem source. Release still Early 2027."
     }
    ]
   },
@@ -414,13 +414,8 @@
    "id": "i44",
    "status": "open",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
-    {
-     "date": "2026-11-23",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-11-24",
      "verdict": "keep",
@@ -475,81 +470,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Fairytale III is still only a Summer 2027 slot with a new runecrafting method. Its inputs and rates remain unrevealed."
-    }
-   ]
-  },
-  {
-   "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
-   "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
-   "release": "No delivery date given",
-   "evidence": "Gazette Nov 2026 (https://oldschool.runescape.wiki/w/Update:Gielinor_Gazette_-_November_2026) confirms Mokhaiotl cloth will become tradeable, no date. Gauntlet price currently rests on the untradeable cloth.",
-   "mechanism": "Buyable cloth lets crafters skip Doom of Mokhaiotl grinds, so gauntlet crafting cost and stockpile sales should pull gauntlet prices down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Confliction gauntlets",
-     "id": 31106,
-     "limit": null,
-     "high_then": 59381000,
-     "low_then": 57500011
-    }
-   ],
-   "substitutes": "Other 85+ Magic gear, plus the Doom grind itself as a fallback if cloth stays scarce.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch for a delivery date. Only act once cloth is tradeable and its price is visible on the Grand Exchange.",
-   "exit_plan": "Sell any gauntlets held once cloth price settles and the crafting-cost gap closes.",
-   "what_would_kill_it": "Cloth stays scarce after release, or the cloth price is set high enough that crafting no longer undercuts buying gauntlets.",
-   "recheck_when": "Jagex blog or Gazette giving the Mokhaiotl Cloth tradeable release date",
-   "id": "i47",
-   "status": "open",
-   "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-04",
-   "history": [
-    {
-     "date": "2026-11-26",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-11-27",
+     "date": "2026-12-05",
      "verdict": "keep",
-     "reason": "The Gazette says Mokhaiotl Cloth will become tradeable with no date. Confliction gauntlet pricing still depends on that date, so it stays a watch."
-    },
-    {
-     "date": "2026-11-28",
-     "verdict": "keep",
-     "reason": "No new information on the Mokhaiotl Cloth tradeable date. Still awaiting a Jagex or Gazette date."
-    },
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Gazette says the cloth will become tradeable, but there's no date."
-    },
-    {
-     "date": "2026-11-30",
-     "verdict": "keep",
-     "reason": "Gazette still says Mokhaiotl Cloth will become tradeable with no date. Watch until a release date appears."
-    },
-    {
-     "date": "2026-12-01",
-     "verdict": "keep",
-     "reason": "No new information found this scan. Mokhaiotl Cloth tradeability still lacks a confirmed date."
-    },
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "The November Gazette confirms Mokhaiotl cloth will become tradeable, like the Araxyte Fang, with no delivery date. The gauntlet route is unchanged."
-    },
-    {
-     "date": "2026-12-03",
-     "verdict": "update",
-     "reason": "The November Gazette, now on the Wiki, confirms Mokhaiotl cloth will become tradeable, still with no date."
-    },
-    {
-     "date": "2026-12-04",
-     "verdict": "keep",
-     "reason": "Mokhaiotl cloth tradeability is still confirmed only as a future change with no date. Nothing new has been published."
+     "reason": "Fairytale III is still slated for Summer 2027 with no runecrafting inputs or rates published."
     }
    ]
   },
@@ -579,7 +504,7 @@
    "id": "i48",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-11-26",
@@ -625,6 +550,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Menaphos is still slated for Spring 2027 with the true Soul Altar. Soul rune inputs and rates remain unannounced."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Menaphos is still slated for Spring 2027 with the true Soul Altar. Soul rune inputs and rates remain unannounced."
     }
    ]
   },
@@ -661,7 +591,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-11-29",
@@ -692,6 +622,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Gasworks and Robust Flask v6 remain poll-stage details. No release blog or confirmed inputs yet, so the thesis stays a watch."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "The Chosen Commander's Gasworks and Crafting content is still pending. Poll explainer supports the link, but no release blog yet."
     }
    ]
   },
@@ -721,7 +656,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-01",
@@ -742,6 +677,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Diamond Dragon and gemstone dragons are still confirmed for Spring 2027. The drop table is not yet revealed."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Gemstone Dragons task and Diamond Dragon are confirmed for the Varlamore dungeon. Drop table for the new dragons is still unrevealed."
     }
    ]
   },
@@ -771,7 +711,7 @@
    "id": "i56",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-02",
@@ -787,6 +727,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Campfire sites remain only a poll-coverage detail. No confirmed effect on Stamina potion demand yet."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Campfires are still poll-stage content. No release date or Stamina-related details announced yet."
     }
    ]
   },
@@ -830,7 +775,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-03",
@@ -841,6 +786,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Omnivorous Clams passed the poll and still need Entangle at 83 Thieving. Clam rates and release date are not yet published."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams still confirmed for Early 2027 with Entangle requirement. Clam rates not yet published."
     }
    ]
   },
@@ -877,7 +827,7 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-03",
@@ -888,6 +838,11 @@
      "date": "2026-12-04",
      "verdict": "keep",
      "reason": "Diamond Dragon antifire advice is still a RuneFest summary point. Boss mechanics and drop rates remain unconfirmed."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "RuneFest summary still says to bring plenty of antifire for the Diamond Dragon. Thesis holds until the boss blog."
     }
    ]
   },
@@ -917,12 +872,17 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-04",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Wiki and Gazette still place the Tumeken's shadow rework details in Jan/Feb 2027. Thesis unchanged."
     }
    ]
   },
@@ -952,17 +912,104 @@
    "id": "i60",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-04",
+   "last_reviewed": "2026-12-05",
    "history": [
     {
      "date": "2026-12-04",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "Wiki now lists the reward at 61 Ranged, which conflicts with older 48 Ranged data. Bolt-tier difference still supports a bone-bolt demand thesis."
     }
    ]
   }
  ],
  "dropped": [
+  {
+   "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
+   "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
+   "release": "No delivery date given",
+   "evidence": "Gazette Nov 2026 (https://oldschool.runescape.wiki/w/Update:Gielinor_Gazette_-_November_2026) confirms Mokhaiotl cloth will become tradeable, no date. Gauntlet price currently rests on the untradeable cloth.",
+   "mechanism": "Buyable cloth lets crafters skip Doom of Mokhaiotl grinds, so gauntlet crafting cost and stockpile sales should pull gauntlet prices down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Confliction gauntlets",
+     "id": 31106,
+     "limit": null,
+     "high_then": 59381000,
+     "low_then": 57500011
+    }
+   ],
+   "substitutes": "Other 85+ Magic gear, plus the Doom grind itself as a fallback if cloth stays scarce.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch for a delivery date. Only act once cloth is tradeable and its price is visible on the Grand Exchange.",
+   "exit_plan": "Sell any gauntlets held once cloth price settles and the crafting-cost gap closes.",
+   "what_would_kill_it": "Cloth stays scarce after release, or the cloth price is set high enough that crafting no longer undercuts buying gauntlets.",
+   "recheck_when": "Jagex blog or Gazette giving the Mokhaiotl Cloth tradeable release date",
+   "id": "i47",
+   "status": "dropped",
+   "first_seen": "2026-11-26",
+   "last_reviewed": "2026-12-05",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-11-27",
+     "verdict": "keep",
+     "reason": "The Gazette says Mokhaiotl Cloth will become tradeable with no date. Confliction gauntlet pricing still depends on that date, so it stays a watch."
+    },
+    {
+     "date": "2026-11-28",
+     "verdict": "keep",
+     "reason": "No new information on the Mokhaiotl Cloth tradeable date. Still awaiting a Jagex or Gazette date."
+    },
+    {
+     "date": "2026-11-29",
+     "verdict": "keep",
+     "reason": "Gazette says the cloth will become tradeable, but there's no date."
+    },
+    {
+     "date": "2026-11-30",
+     "verdict": "keep",
+     "reason": "Gazette still says Mokhaiotl Cloth will become tradeable with no date. Watch until a release date appears."
+    },
+    {
+     "date": "2026-12-01",
+     "verdict": "keep",
+     "reason": "No new information found this scan. Mokhaiotl Cloth tradeability still lacks a confirmed date."
+    },
+    {
+     "date": "2026-12-02",
+     "verdict": "keep",
+     "reason": "The November Gazette confirms Mokhaiotl cloth will become tradeable, like the Araxyte Fang, with no delivery date. The gauntlet route is unchanged."
+    },
+    {
+     "date": "2026-12-03",
+     "verdict": "update",
+     "reason": "The November Gazette, now on the Wiki, confirms Mokhaiotl cloth will become tradeable, still with no date."
+    },
+    {
+     "date": "2026-12-04",
+     "verdict": "keep",
+     "reason": "Mokhaiotl cloth tradeability is still confirmed only as a future change with no date. Nothing new has been published."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "drop",
+     "reason": "Wiki pages still call Mokhaiotl cloth untradeable. I could not verify the claimed Gazette confirmation, so the thesis has no confirmed basis."
+    }
+   ],
+   "dropped_on": "2026-12-05",
+   "drop_reason": "Wiki pages still call Mokhaiotl cloth untradeable. I could not verify the claimed Gazette confirmation, so the thesis has no confirmed basis."
+  },
   {
    "title": "Abyssal gland may cut Redwood log demand",
    "trigger": "Abyssal gland gives a permanent alternative to the Abyssal Lantern for essence pouch durability",
@@ -3176,48 +3223,6 @@
    ],
    "dropped_on": "2026-11-07",
    "drop_reason": "The Mining and Smithing rework has no details yet, and no confirmed mechanism links it to runite ore or bar prices. Nothing tradeable is affected by a confirmed fact."
-  },
-  {
-   "title": "Law altar portal move lifts law rune supply",
-   "trigger": "Gathering Efficiencies QoL moves the portal closer to the Law Altar",
-   "release": "2026-11-11",
-   "evidence": "The Wiki upcoming-updates page lists moving the portal closer to the Law Altar as a Gathering Efficiencies change not yet added. Release date is November 11th. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "Faster law rune runs mean more runes per hour, so supply rises slightly and the price drifts down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Law rune",
-     "id": 563,
-     "limit": 18000,
-     "high_then": 120,
-     "low_then": 115
-    }
-   ],
-   "substitutes": "Law runes are also made by other players and bought from other sources. The effect is likely small.",
-   "confidence": "low",
-   "action": "Avoid holding",
-   "action_detail": "Don't hold a law rune stockpile into November 11th. Check price trend after release.",
-   "exit_plan": "Reassess about a week after release once the price has settled.",
-   "what_would_kill_it": "Law altar runs stay slow, or the update slips and the portal move is cut.",
-   "recheck_when": "November 11th update notes",
-   "id": "i13",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "last_reviewed": "2026-11-06",
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "drop",
-     "reason": "Moving the portal closer to the Law Altar is a small quality-of-life change with no confirmed effect on law rune supply. The thesis has no measurable mechanism."
-    }
-   ],
-   "dropped_on": "2026-11-06",
-   "drop_reason": "Moving the portal closer to the Law Altar is a small quality-of-life change with no confirmed effect on law rune supply. The thesis has no measurable mechanism."
   },
   {
    "title": "Jagex Account migration may cut bot supply of botted goods",
