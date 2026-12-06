@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-05T09:34+00:00",
- "mode": "quick",
- "model": "claude-haiku-5-5",
+ "generated": "2026-12-06T08:34+00:00",
+ "mode": "deep",
+ "model": "claude-sonnet-5-5",
  "theses": [
   {
    "title": "Graveyard marks flood amylase and stamina",
    "trigger": "The Graveyard master quest unlocks a 65+ Agility course. Jagex says it will be the best Marks of Grace source.",
    "release": "November 2026 (exact day not confirmed)",
-   "evidence": "Graveyard live 25 Nov; Prison of Ræun high intensity gives 30+ Marks/hr; 10 Marks buy 100 amylase crystals; duplicate Graceful pieces refunded (https://oldschool.runescape.wiki/w/The_Graveyard, https://oldschool.runescape.wiki/w/Mark_of_Grace, https://mypvm.com/blog/osrs-graveyard-quest-agility-course-2026)",
+   "evidence": "Graveyard live 25 Nov; Prison of Ræun high intensity gives 30+ Marks/hr. Dec 1 tweaks add Marks restores and GP duplicates, so Marks go to amylase (https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1)",
    "mechanism": "More marks per hour means more amylase packs, since 10 marks buy 100 crystals. That adds amylase supply and lowers Stamina potion costs. The effect is gradual.",
    "direction": "down",
    "substitutes": "Existing rooftop courses already supply marks. Jagex says Ardougne beats the Graveyard's low-intensity option.",
@@ -36,11 +36,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-24",
-     "verdict": "update",
-     "reason": "Release is now dated for 25 Nov by the wiki schedule and Jagex's Q&A, and the amylase route from Marks is confirmed. Thesis holds, but the release is imminent."
-    },
     {
      "date": "2026-11-25",
      "verdict": "update",
@@ -95,10 +90,15 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "The 1 Dec Graveyard tweaks covered Graceful duplicates and TFA fixes, not Marks or Stamina. No new price or Marks/hr data yet, so the thesis stands."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "update",
+     "reason": "Dec 1 tweaks add GP duplicate purchases for green-loggers and Marks restores. Marks supply stays high and nothing disproves the thesis, though the move is probably partly priced in."
     }
    ],
-   "recheck_when": "Dec 1 Graveyard tweaks details, first-week Marks/hr reports, Amylase crystal and Stamina potion volume",
-   "last_reviewed": "2026-12-05"
+   "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
+   "last_reviewed": "2026-12-06"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -121,20 +121,22 @@
      "name": "Celastrus seed",
      "id": 22869,
      "limit": 200,
-     "high_then": 23371,
-     "low_then": 23300
+     "high_then": 20177,
+     "low_then": 20177
     },
     {
      "name": "Bittercap mushroom spore",
      "id": null
+    },
+    {
+     "name": "Irit seed",
+     "id": 5297,
+     "limit": 600,
+     "high_then": 45,
+     "low_then": 20
     }
    ],
    "history": [
-    {
-     "date": "2026-11-24",
-     "verdict": "update",
-     "reason": "Blog lists Spirit Tree, Celastrus, Mushroom and Hardwood patches, not Mahogany. Items corrected to match the announced patches. Yields are still unannounced."
-    },
     {
      "date": "2026-11-25",
      "verdict": "keep",
@@ -189,10 +191,15 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Wiki still lists underwater patches for Early 2027 with no firmer date. Thesis is unchanged."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "update",
+     "reason": "The same confirmed patch list includes a Spirit tree patch, so Spirit seed demand belongs here. No release date yet."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-05"
+   "last_reviewed": "2026-12-06"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -227,13 +234,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
-    {
-     "date": "2026-11-24",
-     "verdict": "update",
-     "reason": "Sapphire bracelet is not a rock output. Gold rocks give gold ore, so the items list is corrected to the actual rock output."
-    },
     {
      "date": "2026-11-25",
      "verdict": "keep",
@@ -288,6 +290,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Deep Sea Diving is still Early 2027 with no mining rates announced. Thesis is unchanged."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Silver and gold rocks plus a banking courier are confirmed. Rates and release date are still unannounced."
     }
    ]
   },
@@ -324,13 +331,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
-    {
-     "date": "2026-11-24",
-     "verdict": "keep",
-     "reason": "Blog still confirms precious gem rocks at 65 Mining, and the poll is listed as passed. Respawn and yield numbers remain unannounced."
-    },
     {
      "date": "2026-11-25",
      "verdict": "keep",
@@ -385,6 +387,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still the only confirmed gem source. Release still Early 2027."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Precious gem rocks (65 Mining) are confirmed and the poll passed. Yield and respawn rates are still unknown."
     }
    ]
   },
@@ -414,13 +421,8 @@
    "id": "i44",
    "status": "open",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
-    {
-     "date": "2026-11-24",
-     "verdict": "keep",
-     "reason": "Fairytale III still lacks published runecrafting inputs or rates. Kept as a low-confidence watch until the release blog."
-    },
     {
      "date": "2026-11-25",
      "verdict": "update",
@@ -475,6 +477,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Fairytale III is still slated for Summer 2027 with no runecrafting inputs or rates published."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Fairytale III's new runecrafting method is announced for Summer 2027 but has no details. It is a weak Watch item that costs nothing to keep."
     }
    ]
   },
@@ -504,7 +511,7 @@
    "id": "i48",
    "status": "open",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-11-26",
@@ -555,6 +562,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Menaphos is still slated for Spring 2027 with the true Soul Altar. Soul rune inputs and rates remain unannounced."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Menaphos and the true Soul Altar are confirmed for Spring 2027. Recipe inputs are still unknown."
     }
    ]
   },
@@ -591,7 +603,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-11-29",
@@ -627,6 +639,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "The Chosen Commander's Gasworks and Crafting content is still pending. Poll explainer supports the link, but no release blog yet."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Gasworks (bucket of sand to Crafting XP and GP, 46 Crafting and 46 Firemaking) is in the poll blog. The poll was expected the week of Dec 1, so wait for results."
     }
    ]
   },
@@ -656,7 +673,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-01",
@@ -682,6 +699,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Gemstone Dragons task and Diamond Dragon are confirmed for the Varlamore dungeon. Drop table for the new dragons is still unrevealed."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Gemstone dragons are confirmed for Dungeons of Gielinor (Spring 2027). The drop table is not revealed."
     }
    ]
   },
@@ -711,7 +733,7 @@
    "id": "i56",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-02",
@@ -732,6 +754,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Campfires are still poll-stage content. No release date or Stamina-related details announced yet."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Campfire sites for run energy are in the poll blog and not yet locked in. Wait for poll results."
     }
    ]
   },
@@ -775,7 +802,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-03",
@@ -791,6 +818,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Omnivorous Clams still confirmed for Early 2027 with Entangle requirement. Clam rates not yet published."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Shark-eater Clam needing Entangle is confirmed. Rune demand is minor and the release is early 2027."
     }
    ]
   },
@@ -827,7 +859,7 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-03",
@@ -843,6 +875,11 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "RuneFest summary still says to bring plenty of antifire for the Diamond Dragon. Thesis holds until the boss blog."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "Antifire demand for the Diamond Dragon rests on a secondary summary. Wait for the boss blog."
     }
    ]
   },
@@ -872,7 +909,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-04",
@@ -883,9 +920,247 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Wiki and Gazette still place the Tumeken's shadow rework details in Jan/Feb 2027. Thesis unchanged."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "keep",
+     "reason": "The Tumeken's shadow rework is confirmed for a Jan/Feb 2027 reveal, with buffs in some uses and nerfs in others. Direction is still unclear."
     }
    ]
   },
+  {
+   "title": "Zorya's flow now benefits from Longrange range",
+   "trigger": "Dec 1 TFA fix: Zorya's flow now gets the +2 range from the Longrange attack style",
+   "release": "Live 2026-12-01",
+   "evidence": "Jagex Dec 1 changelog says Zorya's flow now benefits from Longrange's +2 attack range. https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1",
+   "mechanism": "The tome's special is safer to use from range at TFA bosses, which slightly raises demand. The tome is a tradeable raid drop, so supply is limited.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Zorya's tome (uncharged)",
+     "id": 34727,
+     "limit": 8,
+     "high_then": 19143036,
+     "low_then": 19000000
+    }
+   ],
+   "substitutes": "Other powered staffs such as Tumeken's shadow and Sanguinesti staff. The DPS change is small and may already be priced in.",
+   "confidence": "low",
+   "action": "Buy now",
+   "action_detail": "Small position only if the price hasn't moved since Dec 1. Check the 5-day chart first.",
+   "exit_plan": "Sell on a 10% gain or after about 2 weeks if flat.",
+   "what_would_kill_it": "The price already rose on Dec 1-2, or further TFA nerfs to Zorya's tome.",
+   "recheck_when": "TFA weekly tweaks, Zorya's tome price and volume",
+   "id": "i61",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Exotic gem rocks flood opal, jade and red topaz",
+   "trigger": "Deep Sea Diving high-level jewellery area adds exotic gem rocks (75 Mining)",
+   "release": "Early 2027",
+   "evidence": "Blog and wiki list exotic gem rocks (75 Mining) giving uncut opals, jades and red topazes, and the poll passed. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "A new, easier source of low-tier uncut gems lifts supply. Banking via the Mermaid courier makes bulk mining AFK-friendly.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut opal",
+     "id": 1625,
+     "limit": 10000,
+     "high_then": 49,
+     "low_then": 48
+    },
+    {
+     "name": "Uncut jade",
+     "id": 1627,
+     "limit": 10000,
+     "high_then": 65,
+     "low_then": 66
+    },
+    {
+     "name": "Uncut red topaz",
+     "id": 1629,
+     "limit": 10000,
+     "high_then": 635,
+     "low_then": 630
+    }
+   ],
+   "substitutes": "Existing Shilo gem rocks, clue and Slayer drops, and low demand mean prices may already be near their floor.",
+   "confidence": "low",
+   "action": "Avoid holding",
+   "action_detail": "Don't stockpile these gems into release. Re-evaluate once respawn and yield rates are announced.",
+   "exit_plan": "Sell any stock before the release-date blog.",
+   "what_would_kill_it": "Very slow respawns, or a large new sink for jade, opal or red topaz in jewellery.",
+   "recheck_when": "Deep Sea Diving release-date blog with gem rock rates",
+   "id": "i62",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Underwater hardwood patch adds mahogany and teak supply",
+   "trigger": "Deep Sea Diving adds an underwater hardwood patch",
+   "release": "Early 2027",
+   "evidence": "Unconfirmed: which hardwood trees can be grown, growth times and yields. Blog confirms an underwater hardwood patch. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
+   "mechanism": "Another hardwood patch means more mahogany and teak logs per day, which lowers log prices. It also lifts hardwood seed demand.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Mahogany logs",
+     "id": 6332,
+     "limit": 11000,
+     "high_then": 59,
+     "low_then": 58
+    },
+    {
+     "name": "Teak logs",
+     "id": 6333,
+     "limit": 13000,
+     "high_then": 67,
+     "low_then": 66
+    }
+   ],
+   "substitutes": "Sailing and Construction demand for planks, plus existing patches, may absorb the extra supply.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Don't trade yet. Wait for the patch blog to confirm tree types and release date.",
+   "exit_plan": "If supply looks large, sell stock before release.",
+   "what_would_kill_it": "The patch is restricted to rare trees or has a very long growth time.",
+   "recheck_when": "Deep Sea Diving release-date or farming details blog",
+   "id": "i63",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Abyssal rock slugs may need salt to finish",
+   "trigger": "New underwater Slayer monsters include Abyssal rock slugs, a higher-level rock slug variant",
+   "release": "Early 2027",
+   "evidence": "Unconfirmed: whether Abyssal rock slugs need a finisher item. Wiki confirms them as a higher-level variant of rock slugs. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "If they keep the rock slug finishing mechanic, bag of salt demand rises with the new task. Each kill would use one.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bag of salt",
+     "id": 4161,
+     "limit": 8000,
+     "high_then": 75,
+     "low_then": 50
+    }
+   ],
+   "substitutes": "Fewer salt-needing kills if the variant has a different mechanic. The item is cheap and widely stocked.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Slayer monster blog or wiki page to confirm a finisher before buying.",
+   "exit_plan": "If confirmed, buy modestly just before release and sell into the first-week spike.",
+   "what_would_kill_it": "The variant has no finishing mechanic, or it uses a different item.",
+   "recheck_when": "Deep Sea Diving Slayer monster details",
+   "id": "i64",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Soul tiaras may need plain tiaras at Menaphos",
+   "trigger": "True Soul Altar allows crafting soul tiaras",
+   "release": "Spring 2027",
+   "evidence": "Unconfirmed: the soul tiara recipe and talisman cost. Wiki lists the ability to craft soul tiaras at the true Soul Altar. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "Soul tiaras are probably made from plain tiaras, as other tiaras are. A new craft would add demand for an item with a thin market.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Tiara",
+     "id": 5525,
+     "limit": 10000,
+     "high_then": 96,
+     "low_then": 92
+    }
+   ],
+   "substitutes": "Gold bars and Crafting production make the tiara cheap to supply. It may only be an iron-man item.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Don't buy until the Menaphos blog states the recipe and XP.",
+   "exit_plan": "If the recipe uses tiaras, buy a small stock at announcement and sell into launch demand.",
+   "what_would_kill_it": "The recipe doesn't use a plain tiara, or the craft is unprofitable.",
+   "recheck_when": "Menaphos release blog with Soul Altar recipes",
+   "id": "i65",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Mining and Smithing Reforged may reshape ore supply",
+   "trigger": "Rework of Mining and Smithing, passed at the RuneFest 2026 Summit poll",
+   "release": "Summer 2027",
+   "evidence": "Unconfirmed: rates, new methods and recipes. Wiki lists the rework as passed for Summer 2027 with details still to be determined. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "Reworks usually change yields and sinks for ores and bars. The direction isn't known, but higher gathering rates would lower ore prices.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Runite ore",
+     "id": 451,
+     "limit": 4500,
+     "high_then": 10335,
+     "low_then": 10335
+    }
+   ],
+   "substitutes": "The rework could instead add new sinks that raise demand. Runite ore is already supply-limited.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Don't position until the design blog gives rates and recipes.",
+   "exit_plan": "Revisit when the blog lands.",
+   "what_would_kill_it": "The rework adds large new ore sinks or lowers rates.",
+   "recheck_when": "Mining and Smithing Reforged design blog",
+   "id": "i66",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-06",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  }
+ ],
+ "dropped": [
   {
    "title": "Zanik's Modified Crossbow may draw demand from the Dorgeshuun crossbow",
    "trigger": "The Chosen Commander release and its reward details",
@@ -910,9 +1185,9 @@
    "what_would_kill_it": "A confirmed requirement that keeps the reward out of reach for most players, or no change in bone bolt demand.",
    "recheck_when": "The Chosen Commander release blog or patch notes",
    "id": "i60",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-05",
+   "last_reviewed": "2026-12-06",
    "history": [
     {
      "date": "2026-12-04",
@@ -923,11 +1198,16 @@
      "date": "2026-12-05",
      "verdict": "keep",
      "reason": "Wiki now lists the reward at 61 Ranged, which conflicts with older 48 Ranged data. Bolt-tier difference still supports a bone-bolt demand thesis."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "drop",
+     "reason": "Stats, requirements and ammo type are unconfirmed. The idea says demand falls, but a bone-bolt crossbow would more likely add demand. It is not well founded."
     }
-   ]
-  }
- ],
- "dropped": [
+   ],
+   "dropped_on": "2026-12-06",
+   "drop_reason": "Stats, requirements and ammo type are unconfirmed. The idea says demand falls, but a bone-bolt crossbow would more likely add demand. It is not well founded."
+  },
   {
    "title": "Tradeable Mokhaiotl cloth lowers Confliction gauntlet cost",
    "trigger": "Gielinor Gazette says the Mokhaiotl Cloth will be made tradeable like the Araxyte Fang",
@@ -3225,55 +3505,6 @@
    "drop_reason": "The Mining and Smithing rework has no details yet, and no confirmed mechanism links it to runite ore or bar prices. Nothing tradeable is affected by a confirmed fact."
   },
   {
-   "title": "Jagex Account migration may cut bot supply of botted goods",
-   "trigger": "The full transition to Jagex Accounts begins on November 17th",
-   "release": "2026-11-17",
-   "evidence": "Unconfirmed: whether legacy accounts lose access and how many bots are affected. Jagex blog 'Jagex Accounts: Migration Begins Nov 17' (16 Oct 2026). https://secure.runescape.com/m=news/jagex-accounts-migration-begins-nov-17?oldschool=1",
-   "mechanism": "If unmigrated accounts get locked out, bot-heavy items could see supply fall. The raw fish items had unusually heavy trading today, though no cause is confirmed.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Raw cave eel",
-     "id": 5001,
-     "limit": 13000,
-     "high_then": 49,
-     "low_then": 21
-    },
-    {
-     "name": "Raw yellowfin",
-     "id": 32325,
-     "limit": 15000,
-     "high_then": 621,
-     "low_then": 621
-    }
-   ],
-   "substitutes": "Botters can migrate accounts and the items have many substitutes, so any effect is likely small.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch prices around November 17th and check whether any ban wave or lockout news follows.",
-   "exit_plan": "Drop the idea if prices stay flat for two weeks after migration.",
-   "what_would_kill_it": "Migration is soft with no lockout, or bots migrate with no loss of volume.",
-   "recheck_when": "Migration deadline details and any ban wave announcement",
-   "id": "i16",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "last_reviewed": "2026-11-06",
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "drop",
-     "reason": "No confirmed fact links the Jagex Accounts migration to bot supply or ban waves. The raw fish idea was never well founded."
-    }
-   ],
-   "dropped_on": "2026-11-06",
-   "drop_reason": "No confirmed fact links the Jagex Accounts migration to bot supply or ban waves. The raw fish idea was never well founded."
-  },
-  {
    "title": "Quest Month free combat gear weakens basic gear prices",
    "trigger": "Captain Harlan gives free basic equipment for each combat style every 30 minutes after Mudfoot's Big Adventure",
    "release": "2026-11-03 (live)",
@@ -3323,5 +3554,5 @@
    "drop_reason": "I could not re-confirm the Captain Harlan free-gear claim in this scan. Effect on basic gear prices is small even if true."
   }
  ],
- "last_deep": "2026-11-29"
+ "last_deep": "2026-12-06"
 }

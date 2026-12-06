@@ -1104,6 +1104,117 @@
      "low_then": 6
     }
    ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Zorya's flow now benefits from Longrange range",
+   "idea": "i61",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Zorya's tome (uncharged)",
+     "id": 34727,
+     "limit": 8,
+     "high_then": 19143036,
+     "low_then": 19000000
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Exotic gem rocks flood opal, jade and red topaz",
+   "idea": "i62",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut opal",
+     "id": 1625,
+     "limit": 10000,
+     "high_then": 49,
+     "low_then": 48
+    },
+    {
+     "name": "Uncut jade",
+     "id": 1627,
+     "limit": 10000,
+     "high_then": 65,
+     "low_then": 66
+    },
+    {
+     "name": "Uncut red topaz",
+     "id": 1629,
+     "limit": 10000,
+     "high_then": 635,
+     "low_then": 630
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Underwater hardwood patch adds mahogany and teak supply",
+   "idea": "i63",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Mahogany logs",
+     "id": 6332,
+     "limit": 11000,
+     "high_then": 59,
+     "low_then": 58
+    },
+    {
+     "name": "Teak logs",
+     "id": 6333,
+     "limit": 13000,
+     "high_then": 67,
+     "low_then": 66
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Abyssal rock slugs may need salt to finish",
+   "idea": "i64",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bag of salt",
+     "id": 4161,
+     "limit": 8000,
+     "high_then": 75,
+     "low_then": 50
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Soul tiaras may need plain tiaras at Menaphos",
+   "idea": "i65",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Tiara",
+     "id": 5525,
+     "limit": 10000,
+     "high_then": 96,
+     "low_then": 92
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06T08:34+00:00",
+   "title": "Mining and Smithing Reforged may reshape ore supply",
+   "idea": "i66",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Runite ore",
+     "id": 451,
+     "limit": 4500,
+     "high_then": 10335,
+     "low_then": 10335
+    }
+   ]
   }
  ]
 }
