@@ -35,11 +35,6 @@
    ],
    "history": [
     {
-     "date": "2026-11-25",
-     "verdict": "update",
-     "reason": "The Graveyard is now live, so the release-day trigger has fired. The 30+ Marks/hr claim is still a Jagex target, so watch first-week Marks reports before acting."
-    },
-    {
      "date": "2026-11-26",
      "verdict": "update",
      "reason": "The Graveyard went live Nov 25 and the Prison of Ræun course is confirmed. The 30+ Marks/hr figure is a pre-release projection, so the supply thesis stands but is unmeasured."
@@ -93,99 +88,15 @@
      "date": "2026-12-06",
      "verdict": "update",
      "reason": "Dec 1 tweaks add GP duplicate purchases for green-loggers and Marks restores. Marks supply stays high and nothing disproves the thesis, though the move is probably partly priced in."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Prison of Ræun clickbox improvements are still scheduled for December 9 on the wiki update schedule. No price evidence yet, so the thesis stands unchanged."
     }
    ],
    "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-06"
-  },
-  {
-   "title": "Underwater gem rocks cut gem prices",
-   "trigger": "The Deep Sea Diving jewellery areas add new precious and exotic gem rocks, with faster-respawning gold and silver rocks.",
-   "release": "Early 2027 (poll result pending)",
-   "evidence": "Unconfirmed: poll outcome and gem rates. <cite index=\"29-7,29-8\">Precious rocks (65 Mining) give uncut sapphires, emeralds, rubies and diamonds. Exotic rocks (75 Mining) give opals, jades and red topazes.</cite> https://oldschool.runescape.wiki/w/Update:Deep_Sea_Diving_Expansion",
-   "mechanism": "New mineable gem supply at high levels should lower raw uncut gem prices if the area passes its poll and rates are decent. Opal, jade and topaz are most exposed.",
-   "direction": "down",
-   "substitutes": "Shilo Village gem rocks, existing mining and drops. Skilled supply is elastic, so the drop is limited.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for poll results and rates. Sell any large uncut gem stock before release if the poll passes.",
-   "exit_plan": "If rates are low or the poll fails, ignore the idea.",
-   "what_would_kill_it": "The poll fails, rates are poor, or the 65-75 Mining and Sailing gates keep participation small.",
-   "id": "i3",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "items": [
-    {
-     "name": "Uncut diamond",
-     "id": 1617,
-     "limit": 10000,
-     "high_then": 2048,
-     "low_then": 2048
-    },
-    {
-     "name": "Uncut ruby",
-     "id": 1619,
-     "limit": 10000,
-     "high_then": 893,
-     "low_then": 868
-    },
-    {
-     "name": "Uncut jade",
-     "id": 1627,
-     "limit": 10000,
-     "high_then": 70,
-     "low_then": 67
-    },
-    {
-     "name": "Uncut opal",
-     "id": 1625,
-     "limit": 10000,
-     "high_then": 82,
-     "low_then": 80
-    },
-    {
-     "name": "Uncut red topaz",
-     "id": 1629,
-     "limit": 10000,
-     "high_then": 742,
-     "low_then": 742
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "carried over",
-     "reason": "Raised by an earlier scan, waiting for review"
-    },
-    {
-     "date": "2026-11-05",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving poll is still TBD and the update is early 2027. The evidence is unchanged, so it stays a low-confidence Watch."
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "keep",
-     "reason": "Still unconfirmed. Deep Sea Diving remains a poll-stage proposal with jewellery production questions, and no gem drop or rate details are published."
-    },
-    {
-     "date": "2026-11-07",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving is still poll-stage content targeted for early 2027. No gem rates or rock-tier details have been confirmed, so this stays a low-confidence Watch."
-    },
-    {
-     "date": "2026-11-08",
-     "verdict": "keep",
-     "reason": "The Deep Sea Diving expansion is still early 2027 and the poll result is not in. Nothing new."
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "drop",
-     "reason": "Gem rock drops and rates are still unannounced. The Deep Sea Diving blog only confirms jewellery production activity, so the thesis has no confirmed mechanism."
-    }
-   ],
-   "last_reviewed": "2026-11-09",
-   "dropped_on": "2026-11-09",
-   "drop_reason": "Gem rock drops and rates are still unannounced. The Deep Sea Diving blog only confirms jewellery production activity, so the thesis has no confirmed mechanism."
+   "last_reviewed": "2026-12-07"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -224,11 +135,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-25",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving is still slated for Early 2027 with underwater Farming patches. Seed yields remain unannounced, so the idea stays a low-confidence Watch."
-    },
     {
      "date": "2026-11-26",
      "verdict": "update",
@@ -283,10 +189,15 @@
      "date": "2026-12-06",
      "verdict": "update",
      "reason": "The same confirmed patch list includes a Spirit tree patch, so Spirit seed demand belongs here. No release date yet."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Underwater farming patches remain poll-passed with no firm release date. Rare-seed supply thesis is still unverified on price."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-06"
+   "last_reviewed": "2026-12-07"
   },
   {
    "title": "Zanik crossbow may replace Dorgeshuun crossbow",
@@ -561,13 +472,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
-    {
-     "date": "2026-11-25",
-     "verdict": "keep",
-     "reason": "Underwater silver and gold rocks and a jewellery courier are confirmed. The Early 2027 date and mining rates are unchanged and still unannounced."
-    },
     {
      "date": "2026-11-26",
      "verdict": "keep",
@@ -622,111 +528,13 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Silver and gold rocks plus a banking courier are confirmed. Rates and release date are still unannounced."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Underwater jewellery production is still early 2027 with rates unannounced. Thesis is unchanged."
     }
    ]
-  },
-  {
-   "title": "Mining and Smithing rework could move ore and bar prices",
-   "trigger": "Mining and Smithing Reforged skill rework passed its poll",
-   "release": "Summer 2027",
-   "evidence": "Unconfirmed: all rework details, including rates and recipes. The Wiki upcoming-updates page lists the rework as passed, with no details yet determined. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "Reworks often change gathering rates and recipes. Faster or easier ore supply would lower ore and bar prices, though the direction is not yet known.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Runite ore",
-     "id": 451,
-     "limit": 4500,
-     "high_then": 10238,
-     "low_then": 10100
-    },
-    {
-     "name": "Runite bar",
-     "id": 2363,
-     "limit": 10000,
-     "high_then": 12010,
-     "low_then": 12007
-    }
-   ],
-   "substitutes": "Any new recipes could shift demand to other bars instead.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the design blog. Take no position until recipes and rates are revealed.",
-   "exit_plan": "If the blog shows a supply buff, sell holdings before release. If it shows a demand sink, flip the idea.",
-   "what_would_kill_it": "The rework lowers supply or adds sinks, or details show only cosmetic changes.",
-   "recheck_when": "Mining and Smithing Reforged blog",
-   "id": "i15",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "last_reviewed": "2026-11-07",
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "keep",
-     "reason": "Mining and Smithing Reforged is confirmed only for Summer 2027 with no details. Ore and bar effects remain speculative until a blog arrives."
-    },
-    {
-     "date": "2026-11-07",
-     "verdict": "drop",
-     "reason": "The Mining and Smithing rework has no details yet, and no confirmed mechanism links it to runite ore or bar prices. Nothing tradeable is affected by a confirmed fact."
-    }
-   ],
-   "dropped_on": "2026-11-07",
-   "drop_reason": "The Mining and Smithing rework has no details yet, and no confirmed mechanism links it to runite ore or bar prices. Nothing tradeable is affected by a confirmed fact."
-  },
-  {
-   "title": "Quest Month free combat gear weakens basic gear prices",
-   "trigger": "Captain Harlan gives free basic equipment for each combat style every 30 minutes after Mudfoot's Big Adventure",
-   "release": "2026-11-03 (live)",
-   "evidence": "Wiki says Captain Harlan offers free equipment for all three combat styles every 30 minutes once the player has progressed far enough. https://oldschool.runescape.wiki/w/Captain_Harlan",
-   "mechanism": "Newer accounts get free bronze-tier weapons and starter runes, so demand for the cheapest starter gear falls. Prices are very low, so the profit is small.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Wooden shield",
-     "id": 1171,
-     "limit": 125,
-     "high_then": 90,
-     "low_then": 51
-    },
-    {
-     "name": "Iron scimitar",
-     "id": 1323,
-     "limit": 125,
-     "high_then": 166,
-     "low_then": 141
-    }
-   ],
-   "substitutes": "Players can already get this gear cheaply through other routes, and the item prices are already near the floor.",
-   "confidence": "low",
-   "action": "Avoid holding",
-   "action_detail": "Don't stockpile cheap starter gear. There is no real trade here, only a reason not to hold.",
-   "exit_plan": "None needed, as nothing is held.",
-   "what_would_kill_it": "Prices are already at the floor and the free gear is limited to quest-only items.",
-   "recheck_when": "Any change to Captain Harlan's free gear",
-   "id": "i17",
-   "status": "dropped",
-   "first_seen": "2026-11-05",
-   "last_reviewed": "2026-11-06",
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "drop",
-     "reason": "I could not re-confirm the Captain Harlan free-gear claim in this scan. Effect on basic gear prices is small even if true."
-    }
-   ],
-   "dropped_on": "2026-11-06",
-   "drop_reason": "I could not re-confirm the Captain Harlan free-gear claim in this scan. Effect on basic gear prices is small even if true."
   },
   {
    "title": "Abyssal rock slugs skip salt, trimming bag of salt demand",
@@ -1152,13 +960,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
-    {
-     "date": "2026-11-25",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are confirmed in Jagex's Deep Sea Diving blog. Respawn and yield are still unannounced, and the release remains Early 2027."
-    },
     {
      "date": "2026-11-26",
      "verdict": "keep",
@@ -1213,6 +1016,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Precious gem rocks (65 Mining) are confirmed and the poll passed. Yield and respawn rates are still unknown."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Precious gem rock details are unchanged in the Deep Sea Diving blog. Release is still early 2027."
     }
    ]
   },
@@ -2310,15 +2118,10 @@
    "what_would_kill_it": "Method uses other inputs or the release slips past 2027.",
    "recheck_when": "Fairytale III release blog with Runecraft method inputs and XP rates",
    "id": "i44",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-23",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
-    {
-     "date": "2026-11-25",
-     "verdict": "update",
-     "reason": "The Wiki now dates Fairytale III to Summer 2027. The new runecrafting method is described only as relaxed and built around the Nexus, so its essence inputs are still unconfirmed."
-    },
     {
      "date": "2026-11-26",
      "verdict": "keep",
@@ -2373,8 +2176,15 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Fairytale III's new runecrafting method is announced for Summer 2027 but has no details. It is a weak Watch item that costs nothing to keep."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "drop",
+     "reason": "The Fairytale III runecrafting inputs are unannounced. Pure essence was a guess, so the idea was never well founded."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-07",
+   "drop_reason": "The Fairytale III runecrafting inputs are unannounced. Pure essence was a guess, so the idea was never well founded."
   },
   {
    "title": "Graveyard amylase route may lift Super energy demand",
@@ -2595,9 +2405,9 @@
    "what_would_kill_it": "The craft needs scarce inputs, or demand rises as fast as the new supply.",
    "recheck_when": "Menaphos release blog with Soul Altar craft inputs and rates",
    "id": "i48",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-11-26",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-11-26",
@@ -2653,8 +2463,15 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Menaphos and the true Soul Altar are confirmed for Spring 2027. Recipe inputs are still unknown."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "drop",
+     "reason": "Soul rune inputs and rates for the Menaphos Soul Altar are still unannounced. The soul rune idea was a guess."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-07",
+   "drop_reason": "Soul rune inputs and rates for the Menaphos Soul Altar are still unannounced. The soul rune idea was a guess."
   },
   {
    "title": "Abyssal gland may cut Redwood log demand",
@@ -2722,7 +2539,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Poll explainer (https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026) confirms Crafting and Firemaking Gasworks. Sand and log inputs still unconfirmed.",
+   "evidence": "Robust Flask v6 is poll-stage: 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs at the Gasworks. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -2751,7 +2568,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-11-29",
@@ -2792,6 +2609,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Gasworks (bucket of sand to Crafting XP and GP, 46 Crafting and 46 Firemaking) is in the poll blog. The poll was expected the week of Dec 1, so wait for results."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "update",
+     "reason": "The Robust Flask v6 is now detailed: 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs. It remains poll-stage."
     }
    ]
   },
@@ -3016,7 +2838,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-01",
@@ -3047,6 +2869,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Gemstone dragons are confirmed for Dungeons of Gielinor (Spring 2027). The drop table is not revealed."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for Spring 2027. Drop tables are still unrevealed."
     }
    ]
   },
@@ -3054,7 +2881,7 @@
    "title": "Campfire sites cut Stamina potion demand",
    "trigger": "Chosen Commander post-quest poll proposing campfire sites for Run Energy recovery",
    "release": "Unannounced; Chosen Commander poll pending, quest release undated",
-   "evidence": "Campfires confirmed in poll coverage (https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026). Run Energy and stamina impact still unannounced.",
+   "evidence": "Campfires are poll-stage with run energy restoration up to 40x, alongside the Gasworks and Robust Flask. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
    "mechanism": "Free run energy recovery at campfires reduces the need to drink stamina potions, lowering their demand and price.",
    "direction": "down",
    "items": [
@@ -3076,7 +2903,7 @@
    "id": "i56",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-02",
@@ -3102,6 +2929,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Campfire sites for run energy are in the poll blog and not yet locked in. Wait for poll results."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "update",
+     "reason": "Campfires now have a detailed poll description with run energy restoration up to 40x. The thesis strengthens but stays poll-stage."
     }
    ]
   },
@@ -3145,7 +2977,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-03",
@@ -3166,6 +2998,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Shark-eater Clam needing Entangle is confirmed. Rune demand is minor and the release is early 2027."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams are still poll-passed with thieving tiers and Entangle requirements, release early 2027. Rune demand thesis is unchanged."
     }
    ]
   },
@@ -3202,7 +3039,7 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-03",
@@ -3223,6 +3060,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "Antifire demand for the Diamond Dragon rests on a secondary summary. Wait for the boss blog."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Diamond Dragon antifire advice is unchanged and still tied to Dungeons of Gielinor. Boss release remains Spring 2027."
     }
    ]
   },
@@ -3252,7 +3094,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-04",
@@ -3268,6 +3110,11 @@
      "date": "2026-12-06",
      "verdict": "keep",
      "reason": "The Tumeken's shadow rework is confirmed for a Jan/Feb 2027 reveal, with buffs in some uses and nerfs in others. Direction is still unclear."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Tumeken's shadow rework details are still expected January or February 2027. Direction is mixed."
     }
    ]
   },
@@ -3336,7 +3183,7 @@
    ],
    "substitutes": "Other powered staffs such as Tumeken's shadow and Sanguinesti staff. The DPS change is small and may already be priced in.",
    "confidence": "low",
-   "action": "Buy now",
+   "action": "Watch",
    "action_detail": "Small position only if the price hasn't moved since Dec 1. Check the 5-day chart first.",
    "exit_plan": "Sell on a 10% gain or after about 2 weeks if flat.",
    "what_would_kill_it": "The price already rose on Dec 1-2, or further TFA nerfs to Zorya's tome.",
@@ -3344,12 +3191,17 @@
    "id": "i61",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "update",
+     "reason": "A one-line December 1 Zorya's flow buff is a small change a week old. No price or volume response is evidenced, so Buy now is not justified."
     }
    ]
   },
@@ -3393,12 +3245,17 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining remain poll-passed with uncut opal, jade and red topaz rewards. Avoid holding still fits."
     }
    ]
   },
@@ -3435,12 +3292,17 @@
    "id": "i63",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Underwater hardwood patch is confirmed, but tree types and yields remain unannounced. Watch status is still correct."
     }
    ]
   },
@@ -3470,12 +3332,17 @@
    "id": "i64",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are confirmed as a higher-level variant, but whether they need a finisher item is still unrevealed."
     }
    ]
   },
@@ -3503,16 +3370,23 @@
    "what_would_kill_it": "The recipe doesn't use a plain tiara, or the craft is unprofitable.",
    "recheck_when": "Menaphos release blog with Soul Altar recipes",
    "id": "i65",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "drop",
+     "reason": "The soul tiara recipe and talisman cost are unannounced. Tiara as an input was a guess, so the idea is dropped."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-07",
+   "drop_reason": "The soul tiara recipe and talisman cost are unannounced. Tiara as an input was a guess, so the idea is dropped."
   },
   {
    "title": "Mining and Smithing Reforged may reshape ore supply",
@@ -3540,15 +3414,20 @@
    "id": "i66",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-06",
+   "last_reviewed": "2026-12-07",
    "history": [
     {
      "date": "2026-12-06",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Mining and Smithing Reforged is still slated for Summer 2027 with details undetermined. Watch status remains correct."
     }
    ]
   }
  ],
- "updated": "2026-12-06T08:34+00:00"
+ "updated": "2026-12-07T07:06+00:00"
 }
