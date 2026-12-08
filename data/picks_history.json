@@ -1215,6 +1215,28 @@
      "low_then": 10335
     }
    ]
+  },
+  {
+   "date": "2026-12-08T07:00+00:00",
+   "title": "Campfire log upgrades lift higher-tier log demand",
+   "idea": "i67",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Rosewood logs",
+     "id": 32910,
+     "limit": 12000,
+     "high_then": 314,
+     "low_then": 300
+    },
+    {
+     "name": "Arctic pine logs",
+     "id": 10810,
+     "limit": 11000,
+     "high_then": 731,
+     "low_then": 671
+    }
+   ]
   }
  ]
 }
