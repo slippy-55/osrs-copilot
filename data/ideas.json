@@ -1,5 +1,5 @@
 {
- "next": 68,
+ "next": 69,
  "ideas": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -34,11 +34,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-27",
-     "verdict": "update",
-     "reason": "Graveyard is confirmed live on 25 Nov. The wiki confirms Graceful pieces are now a one-time unlock, so duplicates cost GP instead of Marks. Sunken treasure also trades for Marks, which adds supply."
-    },
     {
      "date": "2026-11-28",
      "verdict": "keep",
@@ -93,10 +88,15 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Graveyard tweaks on 1 Dec and the 9 Dec Prison of Ræun clickbox fix still point to more Marks supply. Recheck the amylase and stamina price trend before the 9 Dec change."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Graveyard Marks supply thesis still holds. Dec 1 tweaks and the Dec 9 Prison of Ræun clickbox fix are the live drivers to watch."
     }
    ],
    "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-08"
+   "last_reviewed": "2026-12-09"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -119,8 +119,8 @@
      "name": "Celastrus seed",
      "id": 22869,
      "limit": 200,
-     "high_then": 20177,
-     "low_then": 20177
+     "high_then": 22564,
+     "low_then": 22000
     },
     {
      "name": "Bittercap mushroom spore",
@@ -130,16 +130,11 @@
      "name": "Irit seed",
      "id": 5297,
      "limit": 600,
-     "high_then": 45,
-     "low_then": 20
+     "high_then": 74,
+     "low_then": 60
     }
    ],
    "history": [
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "Underwater farming patches are still unreleased. The wiki schedule lists early 2027 with no firm date, so the idea stays a low-confidence watch."
-    },
     {
      "date": "2026-11-28",
      "verdict": "keep",
@@ -194,10 +189,15 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Underwater farming patches are still confirmed for the early 2027 Deep Sea Diving expansion, with no date set yet. The seed-supply thesis still holds."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "update",
+     "reason": "Irit seed is not in the confirmed underwater patch list (Spirit Tree, Celastrus, Mushroom, Hardwood). Swapped in Spirit seed, which the confirmed patch supports."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-08"
+   "last_reviewed": "2026-12-09"
   },
   {
    "title": "Zanik crossbow may replace Dorgeshuun crossbow",
@@ -472,13 +472,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "The Deep Sea Diving poll is recorded as passed on the wiki schedule, with release in early 2027. Jewellery rates are still unannounced, so the thesis stays a watch."
-    },
     {
      "date": "2026-11-28",
      "verdict": "keep",
@@ -533,55 +528,13 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "The Deep Sea Diving poll passed and the release is still early 2027. Mining rates and jewellery XP remain unannounced, so the thesis stays low confidence."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Jewellery activity and courier banking are confirmed. Release is still early 2027 and rates are unannounced."
     }
    ]
-  },
-  {
-   "title": "Gemstone dragon arrow weakness could lift dragon arrow demand",
-   "trigger": "Dungeons of Gielinor Gemstone Dragons Slayer task details",
-   "release": "Spring 2027 (target)",
-   "evidence": "Unconfirmed: Varlamore gemstone dragon weaknesses are not yet announced. Existing gemstone dragons are weak to arrows. https://runescape.wiki/w/Gemstone_dragons . RuneFest says the new dragons have clear weaknesses. https://oldschool.runescape.wiki/w/Update:RuneFest_2026_Summit_Overview",
-   "mechanism": "If the new Varlamore gemstone dragons share the arrow weakness, a new Slayer task would pull ranged ammunition demand upward.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Dragon arrow",
-     "id": 11212,
-     "limit": 11000,
-     "high_then": 2540,
-     "low_then": 2527
-    }
-   ],
-   "substitutes": "Other ranged ammunition (rune or amethyst arrows) if the weakness is not arrows.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "No trade yet. Check the weakness when the Dungeons of Gielinor boss blog releases.",
-   "exit_plan": "Drop if the Varlamore dragon weakness is not arrows.",
-   "what_would_kill_it": "A melee or magic weakness for the Varlamore gemstone dragons.",
-   "recheck_when": "Dungeons of Gielinor boss blog with gemstone dragon weaknesses",
-   "id": "i19",
-   "status": "dropped",
-   "first_seen": "2026-11-07",
-   "last_reviewed": "2026-11-09",
-   "history": [
-    {
-     "date": "2026-11-07",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-08",
-     "verdict": "keep",
-     "reason": "The new gemstone dragon weaknesses are still unannounced."
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "drop",
-     "reason": "Gemstone dragon arrow weaknesses are unannounced and the earlier claim about existing dragons was not verified. The idea is folded into i12 for now."
-    }
-   ],
-   "dropped_on": "2026-11-09",
-   "drop_reason": "Gemstone dragon arrow weaknesses are unannounced and the earlier claim about existing dragons was not verified. The idea is folded into i12 for now."
   },
   {
    "title": "Amulet of sight quest reward floods the market",
@@ -913,13 +866,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
-    {
-     "date": "2026-11-27",
-     "verdict": "keep",
-     "reason": "The precious gem rock details (65 Mining, uncut sapphire, emerald, ruby, diamond) are confirmed in the blog. Release is still early 2027 with no date and no yield data."
-    },
     {
      "date": "2026-11-28",
      "verdict": "keep",
@@ -974,6 +922,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. Yield, respawn and release date are still unknown, so the thesis stays on watch."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are confirmed. Respawn and yield are still unknown."
     }
    ]
   },
@@ -2521,7 +2474,7 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-11-29",
@@ -2572,6 +2525,11 @@
      "date": "2026-12-08",
      "verdict": "update",
      "reason": "The Chosen Commander lock-in poll runs 1 to 8 Dec, and the flask recipe is now detailed. Throne Room statue repeats are a poll item that may supply the flask's unique component."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Chosen Commander lock-in poll runs to 8 Dec, so the Flask and Gasworks demand thesis is still pending."
     }
    ]
   },
@@ -2796,7 +2754,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-01",
@@ -2837,6 +2795,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Gemstone Dragons and the Diamond Dragon passed the RuneFest poll for Spring 2027. Drop tables are still unannounced, so the uncut diamond thesis remains speculative."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Gemstone Dragons are confirmed for the Varlamore dungeon, but the drop table is not yet revealed."
     }
    ]
   },
@@ -2864,9 +2827,9 @@
    "what_would_kill_it": "Campfires being rejected or recovering too little run energy to matter.",
    "recheck_when": "Chosen Commander poll results and release blog",
    "id": "i56",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-02",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-02",
@@ -2902,8 +2865,15 @@
      "date": "2026-12-08",
      "verdict": "update",
      "reason": "Jagex has said player-suggested Stamina-style effects for Forester's Campfires could undermine Stamina potions, so the thesis has some support. Campfire upgrades are still poll-stage with a Run Energy focus."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "drop",
+     "reason": "Jagex rejected Stamina-style effects for campfires because they could harm Stamina potions. No demand shift remains, so the thesis is disproved."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-09",
+   "drop_reason": "Jagex rejected Stamina-style effects for campfires because they could harm Stamina potions. No demand shift remains, so the thesis is disproved."
   },
   {
    "title": "Omnivorous Clams lift Entangle rune demand",
@@ -2945,7 +2915,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-03",
@@ -2976,6 +2946,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Omnivorous Clams are confirmed with Entangle requirements for the Shark-eater Clam. Release is still early 2027, and rune demand is modest, so keep on watch."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Shark-eater Clam needs 83 Thieving and Entangle. Entangle rune costs are confirmed. Rates are still unannounced."
     }
    ]
   },
@@ -3012,7 +2987,7 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-03",
@@ -3043,6 +3018,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "The RuneFest summary explicitly tells players to stock up on antifires before the Gemstone Dragon cavern. Timing is Spring 2027, so the price move is far off."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Diamond Dragon antifire advice is from a RuneFest summary. Boss blog still needed to confirm."
     }
    ]
   },
@@ -3072,7 +3052,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-04",
@@ -3098,6 +3078,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Jagex confirmed the Tumeken's shadow rework will buff and nerf different uses, with details due Jan or Feb 2027. Direction for the uncharged staff is still unclear."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Tumeken's shadow rework is confirmed for Jan/Feb 2027, with buffs and nerfs in different uses. Direction is still unclear."
     }
    ]
   },
@@ -3174,7 +3159,7 @@
    "id": "i61",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-06",
@@ -3190,6 +3175,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Dec 1 changelog says Zorya's flow now benefits from Longrange range. Price impact has not been tested yet, so keep on watch and check volume."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Zorya's flow Longrange interaction is from the Dec 1 changelog. Price and volume response not yet seen."
     }
    ]
   },
@@ -3233,7 +3223,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-06",
@@ -3249,6 +3239,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining are confirmed with uncut opal, jade and red topaz, and the poll passed. Supply rises when the expansion lands, so avoiding holding remains right."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks (75 Mining) are confirmed with opal, jade and red topaz outputs. Poll passed."
     }
    ]
   },
@@ -3285,7 +3280,7 @@
    "id": "i63",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-06",
@@ -3301,6 +3296,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "An underwater hardwood patch is confirmed, but which trees and yields are not. Keep on watch until the farming details are published."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Underwater hardwood patch is confirmed, but tree types and yields are still unannounced."
     }
    ]
   },
@@ -3419,7 +3419,7 @@
    "id": "i66",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-06",
@@ -3435,6 +3435,11 @@
      "date": "2026-12-08",
      "verdict": "keep",
      "reason": "Mining and Smithing reform passed the RuneFest poll for Summer 2027, but rates, methods and recipes are still undetermined. Keep on watch."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Mining and Smithing Reforged is passed for Summer 2027, but design details are still undetermined."
     }
    ]
   },
@@ -3471,15 +3476,55 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-08",
+   "last_reviewed": "2026-12-09",
    "history": [
     {
      "date": "2026-12-08",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Campfire upgrades are poll-stage and use logs at the required Firemaking level. No release date yet."
+    }
+   ]
+  },
+  {
+   "title": "Menaphos true Soul Altar adds a 90 Runecraft soul rune route",
+   "trigger": "Menaphos release with the true Soul Altar and Vault of the Soul Altar",
+   "release": "Spring 2027",
+   "evidence": "Wiki: the true Soul Altar in Menaphos needs 90 Runecraft for soul runes, and Menaphos is listed as passed for spring 2027 (https://oldschool.runescape.wiki/w/Soul_Altar, https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "mechanism": "A traditional 90 Runecraft altar route and a faster Vault method add soul rune supply, so the Arceuus-only route loses its scarcity premium.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Soul rune",
+     "id": 566,
+     "limit": 25000,
+     "high_then": 307,
+     "low_then": 304
+    }
+   ],
+   "substitutes": "Arceuus Soul Altar, Ourania altar, Magic Guild and Yanille shop purchases",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the Menaphos release blog for the Vault rates and the soul talisman details. The soul talisman is untradeable, so only the rune is tradeable.",
+   "exit_plan": "Drop if the Vault method is slow or needs a high-level gate.",
+   "what_would_kill_it": "The Vault method is slow, or soul runes stay in low demand after release.",
+   "recheck_when": "Menaphos release blog and Vault of the Soul Altar rates",
+   "id": "i68",
+   "status": "open",
+   "first_seen": "2026-12-09",
+   "last_reviewed": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
      "verdict": "new",
      "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-08T07:00+00:00"
+ "updated": "2026-12-09T18:15+00:00"
 }

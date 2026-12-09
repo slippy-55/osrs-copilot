@@ -1237,6 +1237,21 @@
      "low_then": 671
     }
    ]
+  },
+  {
+   "date": "2026-12-09T18:15+00:00",
+   "title": "Menaphos true Soul Altar adds a 90 Runecraft soul rune route",
+   "idea": "i68",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Soul rune",
+     "id": 566,
+     "limit": 25000,
+     "high_then": 307,
+     "low_then": 304
+    }
+   ]
   }
  ]
 }
