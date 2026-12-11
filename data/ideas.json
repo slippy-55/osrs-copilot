@@ -1,5 +1,5 @@
 {
- "next": 69,
+ "next": 71,
  "ideas": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -34,11 +34,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Graveyard is live. Jagex says the high-intensity course gives 30+ Marks/hr, and Graceful is now a one-time unlock. Still need first-week market data."
-    },
     {
      "date": "2026-11-30",
      "verdict": "keep",
@@ -93,10 +88,15 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Graveyard Marks flow is still live and the Dec 1 Marks restore and GP duplicate tweaks support the amylase and stamina thesis. Prison of Ræun clickbox fixes target Dec 9, so volume and price data are still needed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Graveyard is live and the Dec 1 tweaks add Marks restores, so the Marks-to-Amylase route still holds. Nothing new on Amylase or Stamina prices yet."
     }
    ],
    "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-10"
+   "last_reviewed": "2026-12-11"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -135,11 +135,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Patches are confirmed and the poll passed, but Jagex has given no release date. The wiki's early 2027 is unconfirmed by Jagex."
-    },
     {
      "date": "2026-11-30",
      "verdict": "keep",
@@ -194,10 +189,15 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Underwater Celastrus, mushroom and hardwood patches are still only poll-stage with an early 2027 target. No new farming detail has been published, so the thesis stands as a low-confidence watch."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Underwater farming patches are still announced for early 2027 with no date. Seed demand thesis unchanged."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-10"
+   "last_reviewed": "2026-12-11"
   },
   {
    "title": "Zanik crossbow may replace Dorgeshuun crossbow",
@@ -472,13 +472,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Silver and gold rocks are confirmed, but rates and release date aren't. Jagex swapped the auto-bank for a mermaid courier."
-    },
     {
      "date": "2026-11-30",
      "verdict": "keep",
@@ -533,6 +528,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Jewellery sites and the courier banking feature are still poll-stage with an early 2027 target. Mining rates remain unannounced, so the thesis is unchanged."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Underwater jewellery is still poll-passed for early 2027, with mining rates unannounced. Thesis unchanged."
     }
    ]
   },
@@ -592,48 +592,6 @@
    ],
    "dropped_on": "2026-11-12",
    "drop_reason": "The flood thesis was wrong. The first-day price of 381 GP has since risen, with the wiki showing about 780 GP and a 44% rise. Hudson's unlimited 1,500 GP supply does not force the price down."
-  },
-  {
-   "title": "Law altar portal move trims law rune cost",
-   "trigger": "The Gathering Efficiencies QoL update moves the portal closer to the Law Altar.",
-   "release": "11 Nov 2026",
-   "evidence": "Wiki upcoming updates lists Gathering Efficiencies QoL for Nov 11. The portal-near-Law-Altar change passed its poll and is still pending. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "Faster law rune crafting trips could raise supply slightly and lower price. The size of the effect is a guess.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Law rune",
-     "id": 563,
-     "limit": 18000,
-     "high_then": 121,
-     "low_then": 117
-    }
-   ],
-   "substitutes": "Existing Law Altar and Wrath-style supply; plenty of other law rune sources. Effect is likely small.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: the exact portal distance and any other Law Altar changes in the patch notes. Check law rune price trend after Nov 11.",
-   "exit_plan": "If law runes fall more than 3% after release, hold off buying until the price stabilises.",
-   "what_would_kill_it": "Patch notes that skip the Law Altar change, or a small time saving that the market ignores.",
-   "recheck_when": "Gathering Efficiencies patch notes on 11 Nov",
-   "id": "i21",
-   "status": "dropped",
-   "first_seen": "2026-11-08",
-   "last_reviewed": "2026-11-09",
-   "history": [
-    {
-     "date": "2026-11-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "drop",
-     "reason": "Moving the portal closer to the Law Altar is a travel change. It does not plausibly alter law rune demand in any meaningful way."
-    }
-   ],
-   "dropped_on": "2026-11-09",
-   "drop_reason": "Moving the portal closer to the Law Altar is a travel change. It does not plausibly alter law rune demand in any meaningful way."
   },
   {
    "title": "Wesley coconut crushing may shift coconut and milk demand",
@@ -866,13 +824,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "keep",
-     "reason": "Poll passed Nov 16 with precious gem rocks at 65 Mining. Yields and respawns are still unknown."
-    },
     {
      "date": "2026-11-30",
      "verdict": "keep",
@@ -927,6 +880,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still unreleased. The Deep Sea Diving poll passed but gives no respawn or yield numbers."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Precious gem rock details are unchanged. Yield and respawn rates still unannounced."
     }
    ]
   },
@@ -2445,7 +2403,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Gasworks needs 46 Crafting and 46 Firemaking and uses buckets of sand. Robust Flask v6 needs 80 Crafting, 20 sand buckets and a Luminous Mineral Cluster. Lock-in poll 290 ran 1–8 Dec (https://oldschool.runescape.wiki/w/Polls).",
+   "evidence": "Robust Flask v6 needs 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster from Throne Room statues, and Ironwood or higher logs at the Gasworks. Poll 290 closed 8 Dec; results not yet seen. https://oldschool.runescape.wiki/w/Polls",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -2470,17 +2428,12 @@
    "action_detail": "Wait for poll results and consumption rates. Don't buy before the Gasworks passes. Consider logs only if per-player use is large.",
    "exit_plan": "Sell into the first-week spike after launch.",
    "what_would_kill_it": "Poll fails, or the flask needs only one-off materials.",
-   "recheck_when": "Chosen Commander lock-in poll results (after 8 Dec) and the release blog",
+   "recheck_when": "Poll 290 results blog (post 8 Dec), Chosen Commander release blog, Bucket of sand and Ironwood logs prices",
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
-    {
-     "date": "2026-11-29",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-11-30",
      "verdict": "keep",
@@ -2535,6 +2488,11 @@
      "date": "2026-12-10",
      "verdict": "update",
      "reason": "Chosen Commander lock-in poll (ID 290) ran 1–8 Dec with 10 questions. Robust Flask v6 and Gasworks still await results and a release date."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "update",
+     "reason": "The Robust Flask v6 requirements are now confirmed. The Chosen Commander poll closed 8 Dec, and I found no published results yet."
     }
    ]
   },
@@ -2759,7 +2717,7 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-01",
@@ -2810,6 +2768,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Dungeons of Gielinor passed the RuneFest poll and says the Diamond Dragon is coming. Its drop table is still unrevealed, so the uncut diamond supply effect is unconfirmed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The Diamond Dragon and Gemstone Dragon family are confirmed for Varlamore. Uncut diamond drops from the new dragons are still unannounced."
     }
    ]
   },
@@ -2925,7 +2888,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-03",
@@ -2966,6 +2929,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Omnivorous Clams are poll-stage. Entangle needs Earth, Water and Nature runes, so clam demand could lift them if clams release as proposed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams need Bind, Snare and Entangle spells, so rune demand is plausible. Clam rates are still unannounced."
     }
    ]
   },
@@ -3002,7 +2970,7 @@
    "id": "i58",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-03",
@@ -3043,6 +3011,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "The Diamond Dragon boss is still unreleased. The antifire demand case depends on its drop and mechanics, which have not been revealed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Diamond Dragon is confirmed, and Gemstone Dragons would count as dragons for antifire gear. No boss drop or antifire detail yet."
     }
    ]
   },
@@ -3072,7 +3045,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-04",
@@ -3108,6 +3081,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "The November Gazette still says the Tumeken's shadow rework details come in Jan/Feb 2027. Direction stays uncertain because it buffs some uses and nerfs others."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The Tumeken's shadow rework is still due Jan or Feb 2027 with no detail. Thesis still depends on that blog."
     }
    ]
   },
@@ -3184,7 +3162,7 @@
    "id": "i61",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-06",
@@ -3210,6 +3188,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "The Dec 1 TFA tweak that lets Zorya's flow benefit from Longrange still stands. Price and volume response has not been checked since the change."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The Dec 1 changelog confirmed Zorya's flow benefits from Longrange. Volume and price effect not yet checked."
     }
    ]
   },
@@ -3253,7 +3236,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-06",
@@ -3279,6 +3262,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining are still poll-stage. The supply risk to opal, jade and red topaz remains the same, so holding stays a bad idea."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks (75 Mining) are confirmed for opal, jade and red topaz. Still poll-stage, so supply has not arrived."
     }
    ]
   },
@@ -3315,7 +3303,7 @@
    "id": "i63",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-06",
@@ -3341,6 +3329,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "The underwater hardwood patch is confirmed, but which trees it grows and its yields are still unannounced. The thesis remains unconfirmed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The underwater hardwood patch is confirmed, but which trees and yields are not. Still low confidence."
     }
    ]
   },
@@ -3457,9 +3450,9 @@
    "what_would_kill_it": "The rework adds large new ore sinks or lowers rates.",
    "recheck_when": "Mining and Smithing Reforged design blog",
    "id": "i66",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-06",
@@ -3485,8 +3478,15 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Mining and Smithing Reforged is still listed for Summer 2027 with details to be determined. No rates or recipes have been published."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "drop",
+     "reason": "Mining and Smithing Reforged is only a passed roadmap item for Summer 2027 with no details. The runite ore link was a guess with no confirmed mechanism."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-11",
+   "drop_reason": "Mining and Smithing Reforged is only a passed roadmap item for Summer 2027 with no details. The runite ore link was a guess with no confirmed mechanism."
   },
   {
    "title": "Campfire log upgrades lift higher-tier log demand",
@@ -3521,7 +3521,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-08",
@@ -3537,6 +3537,11 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Campfire upgrades still use five logs of the matching Firemaking level. The post-quest poll is not yet resolved, so the higher-tier log demand thesis is unchanged."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Campfires are still poll-stage. Log upgrade mechanics remain tied to the Chosen Commander poll result."
     }
    ]
   },
@@ -3566,7 +3571,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-10",
+   "last_reviewed": "2026-12-11",
    "history": [
     {
      "date": "2026-12-09",
@@ -3577,9 +3582,84 @@
      "date": "2026-12-10",
      "verdict": "keep",
      "reason": "Menaphos is still listed as passed for spring 2027. The 90 Runecraft soul rune route is wiki-confirmed, but its release and rates are not yet detailed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Menaphos is passed for spring 2027, and the true Soul Altar still needs 90 Runecraft. Soul rune supply thesis unchanged."
+    }
+   ]
+  },
+  {
+   "title": "Throne Room statues and golembane weapons",
+   "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
+   "release": "Early 2027, expected with The Chosen Commander",
+   "evidence": "Unconfirmed: whether Ourg statues carry the golem attribute. Jagex's post-quest blog suggests dusting off golembane weapons for the statues. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Granite hammer",
+     "id": 21742,
+     "limit": 8,
+     "high_then": 6720284,
+     "low_then": 6457554
+    }
+   ],
+   "substitutes": "Other golembane-capable weapons are untradeable or not confirmed; check before acting.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the poll result and the Throne Room release blog. Check the Ourg attribute on the wiki before buying.",
+   "exit_plan": "Sell within two weeks if the statues are not golems or the poll fails.",
+   "what_would_kill_it": "Ourg statues not being golems, or the re-fight poll failing.",
+   "recheck_when": "Chosen Commander poll 290 results and Throne Room release blog",
+   "id": "i69",
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_reviewed": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Throne Room re-fights add adamant mace supply",
+   "trigger": "Poll result on re-fighting Bandos Throne Room statues",
+   "release": "Early 2027, expected with The Chosen Commander",
+   "evidence": "Unconfirmed: current drop rates. An older guide says the Throne Room yields high volumes of adamant maces. Repeatable fights would raise that supply. https://darkscape.fandom.com/wiki/Bandos's_throne_room",
+   "mechanism": "A repeatable, high-volume source of an existing tradeable drop adds supply, which should push the price down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Adamant mace",
+     "id": 1430,
+     "limit": 125,
+     "high_then": 482,
+     "low_then": 623
+    }
+   ],
+   "substitutes": "Other low-tier melee maces are cheaper and easier to get.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Check adamant mace price and volume after the poll result. Only act if the Throne Room release confirms the drop table.",
+   "exit_plan": "Exit any short position once the release drop table is published.",
+   "what_would_kill_it": "Drop table changes or a low-volume re-fight rollout.",
+   "recheck_when": "Throne Room drop table in the Chosen Commander release blog",
+   "id": "i70",
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_reviewed": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "verdict": "new",
+     "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-10T07:50+00:00"
+ "updated": "2026-12-11T16:55+00:00"
 }

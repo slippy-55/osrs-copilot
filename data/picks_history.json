@@ -1252,6 +1252,36 @@
      "low_then": 304
     }
    ]
+  },
+  {
+   "date": "2026-12-11T16:55+00:00",
+   "title": "Throne Room statues and golembane weapons",
+   "idea": "i69",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Granite hammer",
+     "id": 21742,
+     "limit": 8,
+     "high_then": 6720284,
+     "low_then": 6457554
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11T16:55+00:00",
+   "title": "Throne Room re-fights add adamant mace supply",
+   "idea": "i70",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Adamant mace",
+     "id": 1430,
+     "limit": 125,
+     "high_then": 482,
+     "low_then": 623
+    }
+   ]
   }
  ]
 }
