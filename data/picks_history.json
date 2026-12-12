@@ -1282,6 +1282,21 @@
      "low_then": 623
     }
    ]
+  },
+  {
+   "date": "2026-12-12T08:37+00:00",
+   "title": "Campfires may cut Stamina potion demand",
+   "idea": "i71",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 3000,
+     "low_then": 2990
+    }
+   ]
   }
  ]
 }
