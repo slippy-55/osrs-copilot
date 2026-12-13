@@ -1297,6 +1297,73 @@
      "low_then": 2990
     }
    ]
+  },
+  {
+   "date": "2026-12-13T14:11+00:00",
+   "title": "Abyssal rock slugs may revive salt demand",
+   "idea": "i72",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bag of salt",
+     "id": 4161,
+     "limit": 8000,
+     "high_then": 44,
+     "low_then": 33
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13T14:11+00:00",
+   "title": "Abyssal Gland cuts essence pouch repair demand",
+   "idea": "i73",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Astral rune",
+     "id": 9075,
+     "limit": 25000,
+     "high_then": 140,
+     "low_then": 135
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13T14:11+00:00",
+   "title": "Soul tiara crafting could lift tiara demand",
+   "idea": "i74",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Tiara",
+     "id": 5525,
+     "limit": 10000,
+     "high_then": 88,
+     "low_then": 83
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13T14:11+00:00",
+   "title": "Mining and Smithing rework may reprice ores and bars",
+   "idea": "i75",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Runite ore",
+     "id": 451,
+     "limit": 4500,
+     "high_then": 10319,
+     "low_then": 10270
+    },
+    {
+     "name": "Coal",
+     "id": 453,
+     "limit": 13000,
+     "high_then": 146,
+     "low_then": 142
+    }
+   ]
   }
  ]
 }
