@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T14:11+00:00",
- "mode": "deep",
- "model": "claude-sonnet-5-5",
+ "generated": "2026-12-14T23:09+00:00",
+ "mode": "quick",
+ "model": "claude-haiku-5-5",
  "theses": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -36,11 +36,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Jagex confirmed 30+ Marks of Grace per hour at high intensity and refunded duplicate Graceful Marks. Marks remain an amylase source for Ironmen, so the supply thesis still holds."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -95,10 +90,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Dec 9 clickbox fix is out and the 30+ Marks/hr rate stands. Graceful is now a one-time unlock, so spare Marks have to go elsewhere, such as amylase. No price evidence yet."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Graveyard and Dec 1 TFA tweak facts still stand. No new Marks, amylase or stamina price data this scan, so the sell-if-holding call is unchanged."
     }
    ],
    "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-13"
+   "last_reviewed": "2026-12-14"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -137,11 +137,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches are still confirmed. The poll has passed, but the release is still early 2027 with no date."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -196,10 +191,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Underwater patches are confirmed for early 2027. No new detail on which seeds or when."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Underwater farming patches are still confirmed for early 2027 on the Deep Sea Diving blog. No release date or seed yield detail has appeared yet."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-13"
+   "last_reviewed": "2026-12-14"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -234,13 +234,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Gold rocks and the jewellery courier are confirmed. Smelting rates and release date are still unannounced, so the bar-supply effect stays speculative."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "No release date or mining rates yet. Poll passed and the content is confirmed."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Underwater jewellery and gold rock activity is still confirmed for early 2027. Mining rates and jewellery XP remain unannounced."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still confirmed to yield uncut sapphires, emeralds, rubies and diamonds. Release is still early 2027."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -392,6 +387,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Nothing new. Precious gem rocks are confirmed and the poll passed, but respawn and yield are unknown."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are still confirmed in the Deep Sea Diving blog. Respawn and yield are still unknown."
     }
    ]
   },
@@ -399,7 +399,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Poll 290: re-fighting Throne Room statues passed 90.3%; statues give a chance at the flask's unique item. Flask v6 needs sand and Ironwood logs; flask result unseen. https://oldschool.runescape.com/polls/2026/1772",
+   "evidence": "Gasworks needs 46 Crafting and 46 Firemaking. Robust Flask v6 takes 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs. Still a poll. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -428,13 +428,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "update",
-     "reason": "Gasworks details are now clearer: 46 Crafting and Firemaking low-intensity or 80 Crafting variant, buckets of sand, and higher-tier logs. Poll timing conflicts between sources."
-    },
     {
      "date": "2026-12-03",
      "verdict": "update",
@@ -489,6 +484,11 @@
      "date": "2026-12-13",
      "verdict": "update",
      "reason": "Poll 290 closed. Q1 (re-fight statues) passed at 90.3%. Ourg statues are reported to drop Luminous Mineral Clusters. The Robust Flask question result is still unseen."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "update",
+     "reason": "The Gasworks and Robust Flask v6 recipe is now detailed on the wiki and Jagex blog. It is still poll-stage, and the flask poll result is still unseen."
     }
    ]
   },
@@ -518,13 +518,8 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "The Diamond Dragon is confirmed as a Dungeons of Gielinor boss, but no drop table has been revealed, so uncut gem supply is still unconfirmed."
-    },
     {
      "date": "2026-12-03",
      "verdict": "update",
@@ -579,6 +574,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Drop table not yet revealed. Dungeons of Gielinor is still scheduled for spring 2027."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for the Dungeons of Gielinor. Drop tables are still unannounced."
     }
    ]
   },
@@ -622,7 +622,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-03",
@@ -678,6 +678,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Still depends on the Deep Sea Diving release blog. Rune demand effect is small."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Shark-eater Clam still requires 83 Thieving and Entangle. Clam rates are still unannounced, so the rune-demand link is unchanged."
     }
    ]
   },
@@ -707,7 +712,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-04",
@@ -758,76 +763,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Rework details are still due Jan/Feb 2027. Direction is uncertain."
-    }
-   ]
-  },
-  {
-   "title": "Zorya's flow now benefits from Longrange range",
-   "trigger": "Dec 1 TFA fix: Zorya's flow now gets the +2 range from the Longrange attack style",
-   "release": "Live 2026-12-01",
-   "evidence": "Jagex Dec 1 changelog says Zorya's flow now benefits from Longrange's +2 attack range. https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1",
-   "mechanism": "The tome's special is safer to use from range at TFA bosses, which slightly raises demand. The tome is a tradeable raid drop, so supply is limited.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Zorya's tome (uncharged)",
-     "id": 34727,
-     "limit": 8,
-     "high_then": 19143036,
-     "low_then": 19000000
-    }
-   ],
-   "substitutes": "Other powered staffs such as Tumeken's shadow and Sanguinesti staff. The DPS change is small and may already be priced in.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Small position only if the price hasn't moved since Dec 1. Check the 5-day chart first.",
-   "exit_plan": "Sell on a 10% gain or after about 2 weeks if flat.",
-   "what_would_kill_it": "The price already rose on Dec 1-2, or further TFA nerfs to Zorya's tome.",
-   "recheck_when": "TFA weekly tweaks, Zorya's tome price and volume",
-   "id": "i61",
-   "status": "open",
-   "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-12-07",
-     "verdict": "update",
-     "reason": "A one-line December 1 Zorya's flow buff is a small change a week old. No price or volume response is evidenced, so Buy now is not justified."
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-14",
      "verdict": "keep",
-     "reason": "Dec 1 changelog says Zorya's flow now benefits from Longrange range. Price impact has not been tested yet, so keep on watch and check volume."
-    },
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Zorya's flow Longrange interaction is from the Dec 1 changelog. Price and volume response not yet seen."
-    },
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "The Dec 1 TFA tweak that lets Zorya's flow benefit from Longrange still stands. Price and volume response has not been checked since the change."
-    },
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "The Dec 1 changelog confirmed Zorya's flow benefits from Longrange. Volume and price effect not yet checked."
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Dec 1 changelog confirms Zorya's flow gets Longrange's range benefit. Price and volume effect still need checking."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Nothing new since the Dec 1 changelog."
+     "reason": "Jagex still says the Tumeken's shadow rework is due Jan/Feb 2027 and will buff some uses and nerf others. Direction remains uncertain."
     }
    ]
   },
@@ -871,7 +811,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-06",
@@ -912,8 +852,399 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Exotic gem rocks are confirmed but rates are unknown. Release is not until early 2027."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining, giving opal, jade and red topaz, are still confirmed in the blog and wiki. Rates are still unannounced."
     }
    ]
+  },
+  {
+   "title": "Campfire log upgrades lift higher-tier log demand",
+   "trigger": "Chosen Commander post-quest poll: campfire sites upgraded with logs",
+   "release": "Early 2027 or later; poll closes 8 Dec 2026 (unconfirmed release)",
+   "evidence": "Campfire upgrades use five logs of the required Firemaking level, with higher tiers giving better bonuses. Poll-stage. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "mechanism": "Each upgraded site consumes five logs, and players may bring several logs, so higher-tier log demand rises slightly.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Rosewood logs",
+     "id": 32910,
+     "limit": 12000,
+     "high_then": 314,
+     "low_then": 300
+    },
+    {
+     "name": "Arctic pine logs",
+     "id": 10810,
+     "limit": 11000,
+     "high_then": 731,
+     "low_then": 671
+    }
+   ],
+   "substitutes": "Lower-tier logs such as Oak and Willow also work, and woodcutting supply is large, so the lift should be modest.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the poll result. If campfires pass, check Rosewood and Arctic pine log volume during the first week after release.",
+   "exit_plan": "Exit if log prices stay flat for two weeks after release.",
+   "what_would_kill_it": "Poll rejects campfires, or log supply from woodcutting overwhelms demand.",
+   "recheck_when": "Chosen Commander poll results and release blog",
+   "id": "i67",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Campfire upgrades are poll-stage and use logs at the required Firemaking level. No release date yet."
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "keep",
+     "reason": "Campfire upgrades still use five logs of the matching Firemaking level. The post-quest poll is not yet resolved, so the higher-tier log demand thesis is unchanged."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Campfires are still poll-stage. Log upgrade mechanics remain tied to the Chosen Commander poll result."
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Campfire upgrades are still poll-stage, and poll 290 closed 8 Dec. Log tiers are unlikely to change until the poll result is published."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Campfire poll results are still not confirmed for the Firemaking upgrade question."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Campfire log upgrades are still poll-stage with higher tiers giving better bonuses. The Chosen Commander poll results are still pending."
+    }
+   ]
+  },
+  {
+   "title": "Menaphos true Soul Altar adds a 90 Runecraft soul rune route",
+   "trigger": "Menaphos release with the true Soul Altar and Vault of the Soul Altar",
+   "release": "Spring 2027",
+   "evidence": "Wiki: the true Soul Altar in Menaphos needs 90 Runecraft for soul runes, and Menaphos is listed as passed for spring 2027 (https://oldschool.runescape.wiki/w/Soul_Altar, https://oldschool.runescape.wiki/w/Upcoming_updates)",
+   "mechanism": "A traditional 90 Runecraft altar route and a faster Vault method add soul rune supply, so the Arceuus-only route loses its scarcity premium.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Soul rune",
+     "id": 566,
+     "limit": 25000,
+     "high_then": 307,
+     "low_then": 304
+    }
+   ],
+   "substitutes": "Arceuus Soul Altar, Ourania altar, Magic Guild and Yanille shop purchases",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the Menaphos release blog for the Vault rates and the soul talisman details. The soul talisman is untradeable, so only the rune is tradeable.",
+   "exit_plan": "Drop if the Vault method is slow or needs a high-level gate.",
+   "what_would_kill_it": "The Vault method is slow, or soul runes stay in low demand after release.",
+   "recheck_when": "Menaphos release blog and Vault of the Soul Altar rates",
+   "id": "i68",
+   "status": "open",
+   "first_seen": "2026-12-09",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "keep",
+     "reason": "Menaphos is still listed as passed for spring 2027. The 90 Runecraft soul rune route is wiki-confirmed, but its release and rates are not yet detailed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Menaphos is passed for spring 2027, and the true Soul Altar still needs 90 Runecraft. Soul rune supply thesis unchanged."
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Menaphos is still listed as passed for spring 2027, and the 90 Runecraft soul rune route is wiki-confirmed. Release date is still pending."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Menaphos is on the spring 2027 schedule. No rate details."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "The true Soul Altar still needs 90 Runecraft for soul runes, and Menaphos is still listed as passed for spring 2027. Release details are still pending."
+    }
+   ]
+  },
+  {
+   "title": "Throne Room statues and golembane weapons",
+   "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
+   "release": "Early 2027, expected with The Chosen Commander",
+   "evidence": "Jagex Nov 19 blog: Throne Room statues are a good time to dust off golembane weapons. Ourg golem attribute still unconfirmed. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Granite hammer",
+     "id": 21742,
+     "limit": 8,
+     "high_then": 6720284,
+     "low_then": 6457554
+    }
+   ],
+   "substitutes": "Other golembane-capable weapons are untradeable or not confirmed; check before acting.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the poll result and the Throne Room release blog. Check the Ourg attribute on the wiki before buying.",
+   "exit_plan": "Sell within two weeks if the statues are not golems or the poll fails.",
+   "what_would_kill_it": "Ourg statues not being golems, or the re-fight poll failing.",
+   "recheck_when": "Chosen Commander poll 290 results and Throne Room release blog",
+   "id": "i69",
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Throne Room re-fights are still under poll, and Ourg statues are not confirmed as golems. Golembane demand remains unproven."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Q1 passed, so the statue fights are coming. Whether statues carry a golem attribute is still unconfirmed."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "update",
+     "reason": "Jagex's Nov 19 blog explicitly suggests golembane weapons for the Throne Room statues. The Ourg golem attribute is still unconfirmed, so confidence stays low."
+    }
+   ]
+  },
+  {
+   "title": "Campfires may cut Stamina potion demand",
+   "trigger": "Chosen Commander poll 290 results (campfires restore Run Energy)",
+   "release": "Early 2027 (post-quest), unconfirmed",
+   "evidence": "Unconfirmed: poll 290 included campfire sites that restore Run Energy when sat nearby, with Firemaking upgrades. Poll closed 8 Dec with no result yet. https://oldschool.runescape.com/polls/2026/1772",
+   "mechanism": "Free Run Energy from campfires could substitute for Stamina potion use, lowering sustained demand for Stamina potions.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 3000,
+     "low_then": 2990
+    }
+   ],
+   "substitutes": "Energy potions, Run energy restore from other sources; campfire effect may be modest.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch poll 290 results and any campfire release blog. Only act if campfires ship with strong run energy restores.",
+   "exit_plan": "Drop the idea if the poll fails or campfire restores are minor.",
+   "what_would_kill_it": "Poll rejects campfires, or restore values are too small to matter to potion users.",
+   "recheck_when": "Chosen Commander poll 290 results blog and campfire release blog",
+   "id": "i71",
+   "status": "open",
+   "first_seen": "2026-12-12",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Poll closed but the campfire question result is not clearly visible. Jagex says campfires are bonfire-like with no rest option, which weakens the thesis."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Campfire Run Energy sites are still poll-stage. Poll 290 closed 8 Dec with no published result, so this stays unconfirmed."
+    }
+   ]
+  },
+  {
+   "title": "Abyssal rock slugs may revive salt demand",
+   "trigger": "Deep Sea Diving adds Abyssal rock slugs as a higher-level rock slug variant",
+   "release": "Early 2027",
+   "evidence": "Wiki upcoming updates lists Abyssal rock slugs as a variant of rock slugs in the new underwater Slayer areas. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "If the variant also needs salt to finish, new tasks would add bag of salt demand on top of the existing rock slug task.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bag of salt",
+     "id": 4161,
+     "limit": 8000,
+     "high_then": 44,
+     "low_then": 33
+    }
+   ],
+   "substitutes": "Unknown. Existing salt supply is plentiful and cheap.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Unconfirmed: whether the variant needs salt and how many tasks it adds. Check the monster page when the blog arrives, then decide.",
+   "exit_plan": "Sell into any first-week spike.",
+   "what_would_kill_it": "The variant dies normally, or salt is already abundant.",
+   "recheck_when": "Deep Sea Diving release blog or Abyssal rock slug wiki page",
+   "id": "i72",
+   "status": "open",
+   "first_seen": "2026-12-13",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are still listed as a new underwater Slayer variant. Rockslugs still require a bag of salt or brine sabre, so salt demand is plausible."
+    }
+   ]
+  },
+  {
+   "title": "Soul tiara crafting could lift tiara demand",
+   "trigger": "The true Soul Altar in Menaphos allows soul tiara crafting",
+   "release": "Spring 2027",
+   "evidence": "Wiki upcoming updates: the true Soul Altar adds a soul talisman, soul runes at 90 Runecraft, and soul tiara crafting. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "Making soul tiaras presumably consumes a base tiara. Demand rises if players craft them for XP or sale.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Tiara",
+     "id": 5525,
+     "limit": 10000,
+     "high_then": 88,
+     "low_then": 83
+    }
+   ],
+   "substitutes": "Tiaras are made from silver bars and a mould, so supply is elastic.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Unconfirmed: whether soul tiaras need a plain tiara and the XP per tiara. Wait for the Menaphos blog.",
+   "exit_plan": "Sell on release-day spike.",
+   "what_would_kill_it": "Soul tiaras don't use a plain tiara, or XP is low.",
+   "recheck_when": "Menaphos release blog or Soul Altar wiki page",
+   "id": "i74",
+   "status": "open",
+   "first_seen": "2026-12-13",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Wiki upcoming updates still list soul talisman, soul runes at 90 Runecraft and soul tiara crafting for the true Soul Altar. Release timing is still pending."
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Zorya's flow now benefits from Longrange range",
+   "trigger": "Dec 1 TFA fix: Zorya's flow now gets the +2 range from the Longrange attack style",
+   "release": "Live 2026-12-01",
+   "evidence": "Jagex Dec 1 changelog says Zorya's flow now benefits from Longrange's +2 attack range. https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1",
+   "mechanism": "The tome's special is safer to use from range at TFA bosses, which slightly raises demand. The tome is a tradeable raid drop, so supply is limited.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Zorya's tome (uncharged)",
+     "id": 34727,
+     "limit": 8,
+     "high_then": 19143036,
+     "low_then": 19000000
+    }
+   ],
+   "substitutes": "Other powered staffs such as Tumeken's shadow and Sanguinesti staff. The DPS change is small and may already be priced in.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Small position only if the price hasn't moved since Dec 1. Check the 5-day chart first.",
+   "exit_plan": "Sell on a 10% gain or after about 2 weeks if flat.",
+   "what_would_kill_it": "The price already rose on Dec 1-2, or further TFA nerfs to Zorya's tome.",
+   "recheck_when": "TFA weekly tweaks, Zorya's tome price and volume",
+   "id": "i61",
+   "status": "dropped",
+   "first_seen": "2026-12-06",
+   "last_reviewed": "2026-12-14",
+   "history": [
+    {
+     "date": "2026-12-06",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "update",
+     "reason": "A one-line December 1 Zorya's flow buff is a small change a week old. No price or volume response is evidenced, so Buy now is not justified."
+    },
+    {
+     "date": "2026-12-08",
+     "verdict": "keep",
+     "reason": "Dec 1 changelog says Zorya's flow now benefits from Longrange range. Price impact has not been tested yet, so keep on watch and check volume."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Zorya's flow Longrange interaction is from the Dec 1 changelog. Price and volume response not yet seen."
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "keep",
+     "reason": "The Dec 1 TFA tweak that lets Zorya's flow benefit from Longrange still stands. Price and volume response has not been checked since the change."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The Dec 1 changelog confirmed Zorya's flow benefits from Longrange. Volume and price effect not yet checked."
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Dec 1 changelog confirms Zorya's flow gets Longrange's range benefit. Price and volume effect still need checking."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Nothing new since the Dec 1 changelog."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Zorya's flow tweak is a minor changelog line with no demand evidence. It is too small to move the uncharged tome's price."
+    }
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Zorya's flow tweak is a minor changelog line with no demand evidence. It is too small to move the uncharged tome's price."
   },
   {
    "title": "Underwater hardwood patch adds mahogany and teak supply",
@@ -946,9 +1277,9 @@
    "what_would_kill_it": "The patch is restricted to rare trees or has a very long growth time.",
    "recheck_when": "Deep Sea Diving release-date or farming details blog",
    "id": "i63",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-06",
@@ -989,250 +1320,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "The hardwood patch is confirmed. Tree types and yields are unknown."
-    }
-   ]
-  },
-  {
-   "title": "Campfire log upgrades lift higher-tier log demand",
-   "trigger": "Chosen Commander post-quest poll: campfire sites upgraded with logs",
-   "release": "Early 2027 or later; poll closes 8 Dec 2026 (unconfirmed release)",
-   "evidence": "Campfire upgrades use five logs of the required Firemaking level, with higher tiers giving better bonuses. Poll-stage. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
-   "mechanism": "Each upgraded site consumes five logs, and players may bring several logs, so higher-tier log demand rises slightly.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Rosewood logs",
-     "id": 32910,
-     "limit": 12000,
-     "high_then": 314,
-     "low_then": 300
     },
     {
-     "name": "Arctic pine logs",
-     "id": 10810,
-     "limit": 11000,
-     "high_then": 731,
-     "low_then": 671
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "Hardwood tree types, growth times and yields are still unconfirmed. Without those details there is no price-moving mechanism."
     }
    ],
-   "substitutes": "Lower-tier logs such as Oak and Willow also work, and woodcutting supply is large, so the lift should be modest.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch the poll result. If campfires pass, check Rosewood and Arctic pine log volume during the first week after release.",
-   "exit_plan": "Exit if log prices stay flat for two weeks after release.",
-   "what_would_kill_it": "Poll rejects campfires, or log supply from woodcutting overwhelms demand.",
-   "recheck_when": "Chosen Commander poll results and release blog",
-   "id": "i67",
-   "status": "open",
-   "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Campfire upgrades are poll-stage and use logs at the required Firemaking level. No release date yet."
-    },
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Campfire upgrades still use five logs of the matching Firemaking level. The post-quest poll is not yet resolved, so the higher-tier log demand thesis is unchanged."
-    },
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Campfires are still poll-stage. Log upgrade mechanics remain tied to the Chosen Commander poll result."
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Campfire upgrades are still poll-stage, and poll 290 closed 8 Dec. Log tiers are unlikely to change until the poll result is published."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Campfire poll results are still not confirmed for the Firemaking upgrade question."
-    }
-   ]
-  },
-  {
-   "title": "Menaphos true Soul Altar adds a 90 Runecraft soul rune route",
-   "trigger": "Menaphos release with the true Soul Altar and Vault of the Soul Altar",
-   "release": "Spring 2027",
-   "evidence": "Wiki: the true Soul Altar in Menaphos needs 90 Runecraft for soul runes, and Menaphos is listed as passed for spring 2027 (https://oldschool.runescape.wiki/w/Soul_Altar, https://oldschool.runescape.wiki/w/Upcoming_updates)",
-   "mechanism": "A traditional 90 Runecraft altar route and a faster Vault method add soul rune supply, so the Arceuus-only route loses its scarcity premium.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Soul rune",
-     "id": 566,
-     "limit": 25000,
-     "high_then": 307,
-     "low_then": 304
-    }
-   ],
-   "substitutes": "Arceuus Soul Altar, Ourania altar, Magic Guild and Yanille shop purchases",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch the Menaphos release blog for the Vault rates and the soul talisman details. The soul talisman is untradeable, so only the rune is tradeable.",
-   "exit_plan": "Drop if the Vault method is slow or needs a high-level gate.",
-   "what_would_kill_it": "The Vault method is slow, or soul runes stay in low demand after release.",
-   "recheck_when": "Menaphos release blog and Vault of the Soul Altar rates",
-   "id": "i68",
-   "status": "open",
-   "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Menaphos is still listed as passed for spring 2027. The 90 Runecraft soul rune route is wiki-confirmed, but its release and rates are not yet detailed."
-    },
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Menaphos is passed for spring 2027, and the true Soul Altar still needs 90 Runecraft. Soul rune supply thesis unchanged."
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Menaphos is still listed as passed for spring 2027, and the 90 Runecraft soul rune route is wiki-confirmed. Release date is still pending."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Menaphos is on the spring 2027 schedule. No rate details."
-    }
-   ]
-  },
-  {
-   "title": "Throne Room statues and golembane weapons",
-   "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
-   "release": "Early 2027, expected with The Chosen Commander",
-   "evidence": "Unconfirmed: whether Ourg statues carry the golem attribute. Jagex's post-quest blog suggests dusting off golembane weapons for the statues. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
-   "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Granite hammer",
-     "id": 21742,
-     "limit": 8,
-     "high_then": 6720284,
-     "low_then": 6457554
-    }
-   ],
-   "substitutes": "Other golembane-capable weapons are untradeable or not confirmed; check before acting.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the poll result and the Throne Room release blog. Check the Ourg attribute on the wiki before buying.",
-   "exit_plan": "Sell within two weeks if the statues are not golems or the poll fails.",
-   "what_would_kill_it": "Ourg statues not being golems, or the re-fight poll failing.",
-   "recheck_when": "Chosen Commander poll 290 results and Throne Room release blog",
-   "id": "i69",
-   "status": "open",
-   "first_seen": "2026-12-11",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Throne Room re-fights are still under poll, and Ourg statues are not confirmed as golems. Golembane demand remains unproven."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Q1 passed, so the statue fights are coming. Whether statues carry a golem attribute is still unconfirmed."
-    }
-   ]
-  },
-  {
-   "title": "Campfires may cut Stamina potion demand",
-   "trigger": "Chosen Commander poll 290 results (campfires restore Run Energy)",
-   "release": "Early 2027 (post-quest), unconfirmed",
-   "evidence": "Unconfirmed: poll 290 included campfire sites that restore Run Energy when sat nearby, with Firemaking upgrades. Poll closed 8 Dec with no result yet. https://oldschool.runescape.com/polls/2026/1772",
-   "mechanism": "Free Run Energy from campfires could substitute for Stamina potion use, lowering sustained demand for Stamina potions.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Stamina potion(4)",
-     "id": 12625,
-     "limit": 2000,
-     "high_then": 3000,
-     "low_then": 2990
-    }
-   ],
-   "substitutes": "Energy potions, Run energy restore from other sources; campfire effect may be modest.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch poll 290 results and any campfire release blog. Only act if campfires ship with strong run energy restores.",
-   "exit_plan": "Drop the idea if the poll fails or campfire restores are minor.",
-   "what_would_kill_it": "Poll rejects campfires, or restore values are too small to matter to potion users.",
-   "recheck_when": "Chosen Commander poll 290 results blog and campfire release blog",
-   "id": "i71",
-   "status": "open",
-   "first_seen": "2026-12-12",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-12",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Poll closed but the campfire question result is not clearly visible. Jagex says campfires are bonfire-like with no rest option, which weakens the thesis."
-    }
-   ]
-  },
-  {
-   "title": "Abyssal rock slugs may revive salt demand",
-   "trigger": "Deep Sea Diving adds Abyssal rock slugs as a higher-level rock slug variant",
-   "release": "Early 2027",
-   "evidence": "Wiki upcoming updates lists Abyssal rock slugs as a variant of rock slugs in the new underwater Slayer areas. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "If the variant also needs salt to finish, new tasks would add bag of salt demand on top of the existing rock slug task.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Bag of salt",
-     "id": 4161,
-     "limit": 8000,
-     "high_then": 44,
-     "low_then": 33
-    }
-   ],
-   "substitutes": "Unknown. Existing salt supply is plentiful and cheap.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: whether the variant needs salt and how many tasks it adds. Check the monster page when the blog arrives, then decide.",
-   "exit_plan": "Sell into any first-week spike.",
-   "what_would_kill_it": "The variant dies normally, or salt is already abundant.",
-   "recheck_when": "Deep Sea Diving release blog or Abyssal rock slug wiki page",
-   "id": "i72",
-   "status": "open",
-   "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-13",
-     "verdict": "new",
-     "reason": "First raised"
-    }
-   ]
+   "dropped_on": "2026-12-14",
+   "drop_reason": "Hardwood tree types, growth times and yields are still unconfirmed. Without those details there is no price-moving mechanism."
   },
   {
    "title": "Abyssal Gland cuts essence pouch repair demand",
@@ -1258,51 +1354,23 @@
    "what_would_kill_it": "A very rare gland, or repairs are mainly done by the free Dark Mage.",
    "recheck_when": "Deep Sea Diving release blog with the gland drop rate",
    "id": "i73",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
-    }
-   ]
-  },
-  {
-   "title": "Soul tiara crafting could lift tiara demand",
-   "trigger": "The true Soul Altar in Menaphos allows soul tiara crafting",
-   "release": "Spring 2027",
-   "evidence": "Wiki upcoming updates: the true Soul Altar adds a soul talisman, soul runes at 90 Runecraft, and soul tiara crafting. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "Making soul tiaras presumably consumes a base tiara. Demand rises if players craft them for XP or sale.",
-   "direction": "up",
-   "items": [
+    },
     {
-     "name": "Tiara",
-     "id": 5525,
-     "limit": 10000,
-     "high_then": 88,
-     "low_then": 83
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Abyssal Gland blog confirms the durability boost only. The Astral rune repair link is unverified, so the item mapping is unsupported."
     }
    ],
-   "substitutes": "Tiaras are made from silver bars and a mould, so supply is elastic.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: whether soul tiaras need a plain tiara and the XP per tiara. Wait for the Menaphos blog.",
-   "exit_plan": "Sell on release-day spike.",
-   "what_would_kill_it": "Soul tiaras don't use a plain tiara, or XP is low.",
-   "recheck_when": "Menaphos release blog or Soul Altar wiki page",
-   "id": "i74",
-   "status": "open",
-   "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
-   "history": [
-    {
-     "date": "2026-12-13",
-     "verdict": "new",
-     "reason": "First raised"
-    }
-   ]
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Abyssal Gland blog confirms the durability boost only. The Astral rune repair link is unverified, so the item mapping is unsupported."
   },
   {
    "title": "Mining and Smithing rework may reprice ores and bars",
@@ -1335,19 +1403,24 @@
    "what_would_kill_it": "A cosmetic-only rework, or changes that raise supply.",
    "recheck_when": "Mining and Smithing Reforged blog",
    "id": "i75",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Mining and Smithing rework is slated for Summer 2027 with no details. It is too distant and too vague to trade on."
     }
-   ]
-  }
- ],
- "dropped": [
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Mining and Smithing rework is slated for Summer 2027 with no details. It is too distant and too vague to trade on."
+  },
   {
    "title": "Diamond Dragon fight lifts antifire potion demand",
    "trigger": "Dungeons of Gielinor Diamond Dragon boss blog or release",
@@ -3635,209 +3708,6 @@
    "last_reviewed": "2026-11-16",
    "dropped_on": "2026-11-16",
    "drop_reason": "The Wiki says soul runes at 90 Runecraft are already craftable via the Abyss. Menaphos adds a location, and the faster method is only proposal-stage, so supply impact is weak."
-  },
-  {
-   "title": "Amulet of Sight supply from quest and Hudson caps early Ranged price",
-   "trigger": "Quest Month Kick Off gave a tradeable Ranged amulet as a quest reward, with more purchasable from Hudson",
-   "release": "Live since Nov 3, 2026",
-   "evidence": "Jagex Nov 3 post: Amulet of Sight gives +10 Ranged Attack, is tradeable, has no level requirements, and is free from quest completion. https://secure.runescape.com/m=news/quest-month-kick-off-tfa-tweaks--more?oldschool=1 and https://www.gielinorgains.com/game-updates/2026-11-03-quest-month-kick-off-tfa-tweaks-and-more",
-   "mechanism": "A free quest reward plus an NPC shop lets players fill demand from supply, so the amulet's price should drift down toward the NPC price.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Amulet of sight",
-     "id": 34762,
-     "limit": null,
-     "high_then": 2000,
-     "low_then": 1042
-    }
-   ],
-   "substitutes": "Other low-level Ranged necklaces and amulets. Price and Hudson sale price are not confirmed.",
-   "confidence": "low",
-   "action": "Avoid holding",
-   "action_detail": "Do not buy for speculation. Check GE price and Hudson's sale price before any move, and revisit after the second-week quest rewards settle.",
-   "exit_plan": "If you hold, sell into early buyers once the price bounces off the Hudson price.",
-   "what_would_kill_it": "A new demand source, such as a Ranged-focused quest or a good Ranged training use for early players.",
-   "recheck_when": "Quest Month week three or a GE price check for Amulet of Sight",
-   "id": "i28",
-   "status": "dropped",
-   "first_seen": "2026-11-13",
-   "last_reviewed": "2026-11-15",
-   "history": [
-    {
-     "date": "2026-11-13",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "keep",
-     "reason": "Jagex's Quest Month posts still confirm Amulet of Sight as a quest reward, and it is tradeable with no level requirement. The thesis holds."
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "drop",
-     "reason": "Quest reward has been free since 3 Nov, so about 12 days of supply has likely already crashed the price. Priced in, with no remaining edge."
-    }
-   ],
-   "dropped_on": "2026-11-15",
-   "drop_reason": "Quest reward has been free since 3 Nov, so about 12 days of supply has likely already crashed the price. Priced in, with no remaining edge."
-  },
-  {
-   "title": "Zanik's Modified Crossbow reward could undercut Dorgeshuun crossbow",
-   "trigger": "The Chosen Commander quest release and its reward tradeability",
-   "release": "Early 2027",
-   "evidence": "Unconfirmed: whether the reward is tradeable. Jagex says the quest reward Zanik's Modified Crossbow has a stronger defence-draining special than the Dorgeshuun crossbow. Dorgeshuun crossbow is tradeable. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "If a stronger, tradeable crossbow with a similar special is released, demand for Dorgeshuun crossbow could fall as a substitute.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Dorgeshuun crossbow",
-     "id": 8880,
-     "limit": 70,
-     "high_then": 3650,
-     "low_then": 1600
-    }
-   ],
-   "substitutes": "Adamant crossbow and other crossbows; Dorgeshuun is the bone-bolt crossbow.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch for the reward's tradeability. Sell only if the reward is confirmed tradeable and a stronger version is released.",
-   "exit_plan": "Drop the idea if the reward is untradeable or the quest is delayed.",
-   "what_would_kill_it": "Reward is untradeable, or the modified crossbow is weaker than the Dorgeshuun crossbow.",
-   "recheck_when": "The Chosen Commander blog or quest reward page",
-   "id": "i26",
-   "status": "dropped",
-   "first_seen": "2026-11-12",
-   "last_reviewed": "2026-11-14",
-   "history": [
-    {
-     "date": "2026-11-12",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-13",
-     "verdict": "keep",
-     "reason": "Chosen Commander is slated for early 2027 and the Jagex post says Zanik's crossbow has a stronger defence-draining special. Tradeability of the reward is still unconfirmed, so it stays Watch and low."
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "drop",
-     "reason": "Wiki pages conflict on whether Zanik's crossbow is tradeable, and The Chosen Commander is not due until early 2027. The substitute is niche, so the thesis is too weak to keep."
-    }
-   ],
-   "dropped_on": "2026-11-14",
-   "drop_reason": "Wiki pages conflict on whether Zanik's crossbow is tradeable, and The Chosen Commander is not due until early 2027. The substitute is niche, so the thesis is too weak to keep."
-  },
-  {
-   "title": "Amulet of sight quest reward floods the market",
-   "trigger": "The Writing's on the Wall (Quest Month) gives a free tradeable +10 Ranged amulet. Hudson sells more at 1,500 coins.",
-   "release": "Released 3 Nov 2026",
-   "evidence": "Official Nov 3 update: tradeable +10 Ranged amulet, one free from a Quest Month quest, others sold by Hudson. First-day GE price about 381 GP. https://secure.runescape.com/m=news/quest-month-kick-off-tfa-tweaks--more?oldschool=1",
-   "mechanism": "Every quester gets one free and the shop stock is unlimited. Quest completers can sell spares, so supply is high and demand is limited to new players.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Amulet of sight",
-     "id": 34762,
-     "limit": null,
-     "high_then": 656,
-     "low_then": 615
-    }
-   ],
-   "substitutes": "Necklace of fangs and amulet of accuracy for ironmen and low-level players. Free first copy means little buyer demand.",
-   "confidence": "medium",
-   "action": "Avoid holding",
-   "action_detail": "Don't buy for resale. The price is already very low, so this is mainly a reason not to flip it.",
-   "exit_plan": "Not applicable. Revisit only if Jagex removes the shop or the amulet gets a use in a later update.",
-   "what_would_kill_it": "A later reward, such as a Slayer-helm-style requirement, that makes the amulet required or consumed.",
-   "recheck_when": "Quest Month follow-up blogs or any Ranged amulet changes",
-   "id": "i20",
-   "status": "dropped",
-   "first_seen": "2026-11-08",
-   "last_reviewed": "2026-11-12",
-   "history": [
-    {
-     "date": "2026-11-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "update",
-     "reason": "The Amulet of Sight is confirmed tradeable, gives +10 Ranged with no level requirement, and is free from one quest while Hudson sells more. Early trade prices may already be set."
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "keep",
-     "reason": "Quest Month's second quest is confirmed to award an Amulet of Sight, so the supply source is real. Tradeability rests on one blog."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "update",
-     "reason": "Amulet of Sight is tradeable and Hudson sells more. The first-day price was only 381 GP, so part of the supply glut may already be in the price."
-    },
-    {
-     "date": "2026-11-12",
-     "verdict": "drop",
-     "reason": "The flood thesis was wrong. The first-day price of 381 GP has since risen, with the wiki showing about 780 GP and a 44% rise. Hudson's unlimited 1,500 GP supply does not force the price down."
-    }
-   ],
-   "dropped_on": "2026-11-12",
-   "drop_reason": "The flood thesis was wrong. The first-day price of 381 GP has since risen, with the wiki showing about 780 GP and a 44% rise. Hudson's unlimited 1,500 GP supply does not force the price down."
-  },
-  {
-   "title": "Wesley coconut crushing may shift coconut and milk demand",
-   "trigger": "Gathering Efficiencies QoL lets Wesley crush coconuts into coconut milk.",
-   "release": "11 Nov 2026",
-   "evidence": "Wiki upcoming updates lists Wesley crushing coconuts into coconut milk as a passed poll item still to be added. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "It is a convenience feature that could slightly raise demand for coconuts, or reduce the premium on crushed milk, depending on what uses coconut milk.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Coconut",
-     "id": 5974,
-     "limit": 11000,
-     "high_then": 1063,
-     "low_then": 1018
-    }
-   ],
-   "substitutes": "Unknown until the patch notes show the crushing cost and what uses coconut milk. Hand-crushing remains possible.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: the crushing cost, what coconut milk is used for, and the volume involved. Check the patch notes on 11 Nov.",
-   "exit_plan": "If coconut milk has no meaningful demand, drop the idea after release day.",
-   "what_would_kill_it": "Coconut milk having no real demand, or a trivial effect on coconut volume.",
-   "recheck_when": "Gathering Efficiencies patch notes on 11 Nov",
-   "id": "i22",
-   "status": "dropped",
-   "first_seen": "2026-11-08",
-   "last_reviewed": "2026-11-11",
-   "history": [
-    {
-     "date": "2026-11-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "keep",
-     "reason": "Wesley coconut crushing is a passed poll item still to be added, with the Gathering Efficiencies patch due 11 November. Demand effect remains unquantified."
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "keep",
-     "reason": "The Wiki still lists Wesley coconut crushing as a passed poll item not yet added. Timing is still unknown."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "drop",
-     "reason": "Coconut is a low-value item with negligible demand from a crushing mechanic, and its date is not confirmed. Not worth a slot."
-    }
-   ],
-   "dropped_on": "2026-11-11",
-   "drop_reason": "Coconut is a low-value item with negligible demand from a crushing mechanic, and its date is not confirmed. Not worth a slot."
   }
  ],
  "last_deep": "2026-12-13"

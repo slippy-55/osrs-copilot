@@ -35,11 +35,6 @@
    ],
    "history": [
     {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Jagex confirmed 30+ Marks of Grace per hour at high intensity and refunded duplicate Graceful Marks. Marks remain an amylase source for Ironmen, so the supply thesis still holds."
-    },
-    {
      "date": "2026-12-03",
      "verdict": "keep",
      "reason": "The Graveyard has been live since 25 Nov and Dec 1 feedback tweaks may change Marks/hr. No new Marks or amylase price data yet."
@@ -93,10 +88,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Dec 9 clickbox fix is out and the 30+ Marks/hr rate stands. Graceful is now a one-time unlock, so spare Marks have to go elsewhere, such as amylase. No price evidence yet."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Graveyard and Dec 1 TFA tweak facts still stand. No new Marks, amylase or stamina price data this scan, so the sell-if-holding call is unchanged."
     }
    ],
    "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-13"
+   "last_reviewed": "2026-12-14"
   },
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -135,11 +135,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches are still confirmed. The poll has passed, but the release is still early 2027 with no date."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -194,10 +189,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Underwater patches are confirmed for early 2027. No new detail on which seeds or when."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Underwater farming patches are still confirmed for early 2027 on the Deep Sea Diving blog. No release date or seed yield detail has appeared yet."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-13"
+   "last_reviewed": "2026-12-14"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -405,13 +405,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Gold rocks and the jewellery courier are confirmed. Smelting rates and release date are still unannounced, so the bar-supply effect stays speculative."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -466,117 +461,13 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "No release date or mining rates yet. Poll passed and the content is confirmed."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Underwater jewellery and gold rock activity is still confirmed for early 2027. Mining rates and jewellery XP remain unannounced."
     }
    ]
-  },
-  {
-   "title": "Amulet of sight quest reward floods the market",
-   "trigger": "The Writing's on the Wall (Quest Month) gives a free tradeable +10 Ranged amulet. Hudson sells more at 1,500 coins.",
-   "release": "Released 3 Nov 2026",
-   "evidence": "Official Nov 3 update: tradeable +10 Ranged amulet, one free from a Quest Month quest, others sold by Hudson. First-day GE price about 381 GP. https://secure.runescape.com/m=news/quest-month-kick-off-tfa-tweaks--more?oldschool=1",
-   "mechanism": "Every quester gets one free and the shop stock is unlimited. Quest completers can sell spares, so supply is high and demand is limited to new players.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Amulet of sight",
-     "id": 34762,
-     "limit": null,
-     "high_then": 656,
-     "low_then": 615
-    }
-   ],
-   "substitutes": "Necklace of fangs and amulet of accuracy for ironmen and low-level players. Free first copy means little buyer demand.",
-   "confidence": "medium",
-   "action": "Avoid holding",
-   "action_detail": "Don't buy for resale. The price is already very low, so this is mainly a reason not to flip it.",
-   "exit_plan": "Not applicable. Revisit only if Jagex removes the shop or the amulet gets a use in a later update.",
-   "what_would_kill_it": "A later reward, such as a Slayer-helm-style requirement, that makes the amulet required or consumed.",
-   "recheck_when": "Quest Month follow-up blogs or any Ranged amulet changes",
-   "id": "i20",
-   "status": "dropped",
-   "first_seen": "2026-11-08",
-   "last_reviewed": "2026-11-12",
-   "history": [
-    {
-     "date": "2026-11-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "update",
-     "reason": "The Amulet of Sight is confirmed tradeable, gives +10 Ranged with no level requirement, and is free from one quest while Hudson sells more. Early trade prices may already be set."
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "keep",
-     "reason": "Quest Month's second quest is confirmed to award an Amulet of Sight, so the supply source is real. Tradeability rests on one blog."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "update",
-     "reason": "Amulet of Sight is tradeable and Hudson sells more. The first-day price was only 381 GP, so part of the supply glut may already be in the price."
-    },
-    {
-     "date": "2026-11-12",
-     "verdict": "drop",
-     "reason": "The flood thesis was wrong. The first-day price of 381 GP has since risen, with the wiki showing about 780 GP and a 44% rise. Hudson's unlimited 1,500 GP supply does not force the price down."
-    }
-   ],
-   "dropped_on": "2026-11-12",
-   "drop_reason": "The flood thesis was wrong. The first-day price of 381 GP has since risen, with the wiki showing about 780 GP and a 44% rise. Hudson's unlimited 1,500 GP supply does not force the price down."
-  },
-  {
-   "title": "Wesley coconut crushing may shift coconut and milk demand",
-   "trigger": "Gathering Efficiencies QoL lets Wesley crush coconuts into coconut milk.",
-   "release": "11 Nov 2026",
-   "evidence": "Wiki upcoming updates lists Wesley crushing coconuts into coconut milk as a passed poll item still to be added. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "It is a convenience feature that could slightly raise demand for coconuts, or reduce the premium on crushed milk, depending on what uses coconut milk.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Coconut",
-     "id": 5974,
-     "limit": 11000,
-     "high_then": 1063,
-     "low_then": 1018
-    }
-   ],
-   "substitutes": "Unknown until the patch notes show the crushing cost and what uses coconut milk. Hand-crushing remains possible.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: the crushing cost, what coconut milk is used for, and the volume involved. Check the patch notes on 11 Nov.",
-   "exit_plan": "If coconut milk has no meaningful demand, drop the idea after release day.",
-   "what_would_kill_it": "Coconut milk having no real demand, or a trivial effect on coconut volume.",
-   "recheck_when": "Gathering Efficiencies patch notes on 11 Nov",
-   "id": "i22",
-   "status": "dropped",
-   "first_seen": "2026-11-08",
-   "last_reviewed": "2026-11-11",
-   "history": [
-    {
-     "date": "2026-11-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "keep",
-     "reason": "Wesley coconut crushing is a passed poll item still to be added, with the Gathering Efficiencies patch due 11 November. Demand effect remains unquantified."
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "keep",
-     "reason": "The Wiki still lists Wesley coconut crushing as a passed poll item not yet added. Timing is still unknown."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "drop",
-     "reason": "Coconut is a low-value item with negligible demand from a crushing mechanic, and its date is not confirmed. Not worth a slot."
-    }
-   ],
-   "dropped_on": "2026-11-11",
-   "drop_reason": "Coconut is a low-value item with negligible demand from a crushing mechanic, and its date is not confirmed. Not worth a slot."
   },
   {
    "title": "Fairytale III runecraft method may lift nature rune demand",
@@ -703,13 +594,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still confirmed to yield uncut sapphires, emeralds, rubies and diamonds. Release is still early 2027."
-    },
     {
      "date": "2026-12-03",
      "verdict": "keep",
@@ -764,55 +650,13 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Nothing new. Precious gem rocks are confirmed and the poll passed, but respawn and yield are unknown."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are still confirmed in the Deep Sea Diving blog. Respawn and yield are still unknown."
     }
    ]
-  },
-  {
-   "title": "Zanik's Modified Crossbow reward could undercut Dorgeshuun crossbow",
-   "trigger": "The Chosen Commander quest release and its reward tradeability",
-   "release": "Early 2027",
-   "evidence": "Unconfirmed: whether the reward is tradeable. Jagex says the quest reward Zanik's Modified Crossbow has a stronger defence-draining special than the Dorgeshuun crossbow. Dorgeshuun crossbow is tradeable. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "If a stronger, tradeable crossbow with a similar special is released, demand for Dorgeshuun crossbow could fall as a substitute.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Dorgeshuun crossbow",
-     "id": 8880,
-     "limit": 70,
-     "high_then": 3650,
-     "low_then": 1600
-    }
-   ],
-   "substitutes": "Adamant crossbow and other crossbows; Dorgeshuun is the bone-bolt crossbow.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch for the reward's tradeability. Sell only if the reward is confirmed tradeable and a stronger version is released.",
-   "exit_plan": "Drop the idea if the reward is untradeable or the quest is delayed.",
-   "what_would_kill_it": "Reward is untradeable, or the modified crossbow is weaker than the Dorgeshuun crossbow.",
-   "recheck_when": "The Chosen Commander blog or quest reward page",
-   "id": "i26",
-   "status": "dropped",
-   "first_seen": "2026-11-12",
-   "last_reviewed": "2026-11-14",
-   "history": [
-    {
-     "date": "2026-11-12",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-13",
-     "verdict": "keep",
-     "reason": "Chosen Commander is slated for early 2027 and the Jagex post says Zanik's crossbow has a stronger defence-draining special. Tradeability of the reward is still unconfirmed, so it stays Watch and low."
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "drop",
-     "reason": "Wiki pages conflict on whether Zanik's crossbow is tradeable, and The Chosen Commander is not due until early 2027. The substitute is niche, so the thesis is too weak to keep."
-    }
-   ],
-   "dropped_on": "2026-11-14",
-   "drop_reason": "Wiki pages conflict on whether Zanik's crossbow is tradeable, and The Chosen Commander is not due until early 2027. The substitute is niche, so the thesis is too weak to keep."
   },
   {
    "title": "Ascension shard supply up, Obligator demand per charge down",
@@ -870,53 +714,6 @@
    ],
    "dropped_on": "2026-11-17",
    "drop_reason": "Shards already fell about 31% after the 11 Nov balance change, so the supply shock is largely priced in. Remaining downside is too small to justify a call."
-  },
-  {
-   "title": "Amulet of Sight supply from quest and Hudson caps early Ranged price",
-   "trigger": "Quest Month Kick Off gave a tradeable Ranged amulet as a quest reward, with more purchasable from Hudson",
-   "release": "Live since Nov 3, 2026",
-   "evidence": "Jagex Nov 3 post: Amulet of Sight gives +10 Ranged Attack, is tradeable, has no level requirements, and is free from quest completion. https://secure.runescape.com/m=news/quest-month-kick-off-tfa-tweaks--more?oldschool=1 and https://www.gielinorgains.com/game-updates/2026-11-03-quest-month-kick-off-tfa-tweaks-and-more",
-   "mechanism": "A free quest reward plus an NPC shop lets players fill demand from supply, so the amulet's price should drift down toward the NPC price.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Amulet of sight",
-     "id": 34762,
-     "limit": null,
-     "high_then": 2000,
-     "low_then": 1042
-    }
-   ],
-   "substitutes": "Other low-level Ranged necklaces and amulets. Price and Hudson sale price are not confirmed.",
-   "confidence": "low",
-   "action": "Avoid holding",
-   "action_detail": "Do not buy for speculation. Check GE price and Hudson's sale price before any move, and revisit after the second-week quest rewards settle.",
-   "exit_plan": "If you hold, sell into early buyers once the price bounces off the Hudson price.",
-   "what_would_kill_it": "A new demand source, such as a Ranged-focused quest or a good Ranged training use for early players.",
-   "recheck_when": "Quest Month week three or a GE price check for Amulet of Sight",
-   "id": "i28",
-   "status": "dropped",
-   "first_seen": "2026-11-13",
-   "last_reviewed": "2026-11-15",
-   "history": [
-    {
-     "date": "2026-11-13",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "keep",
-     "reason": "Jagex's Quest Month posts still confirm Amulet of Sight as a quest reward, and it is tradeable with no level requirement. The thesis holds."
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "drop",
-     "reason": "Quest reward has been free since 3 Nov, so about 12 days of supply has likely already crashed the price. Priced in, with no remaining edge."
-    }
-   ],
-   "dropped_on": "2026-11-15",
-   "drop_reason": "Quest reward has been free since 3 Nov, so about 12 days of supply has likely already crashed the price. Priced in, with no remaining edge."
   },
   {
    "title": "Ascension bolts ride cheaper shards",
@@ -2282,7 +2079,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Poll 290: re-fighting Throne Room statues passed 90.3%; statues give a chance at the flask's unique item. Flask v6 needs sand and Ironwood logs; flask result unseen. https://oldschool.runescape.com/polls/2026/1772",
+   "evidence": "Gasworks needs 46 Crafting and 46 Firemaking. Robust Flask v6 takes 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs. Still a poll. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -2311,13 +2108,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "update",
-     "reason": "Gasworks details are now clearer: 46 Crafting and Firemaking low-intensity or 80 Crafting variant, buckets of sand, and higher-tier logs. Poll timing conflicts between sources."
-    },
     {
      "date": "2026-12-03",
      "verdict": "update",
@@ -2372,6 +2164,11 @@
      "date": "2026-12-13",
      "verdict": "update",
      "reason": "Poll 290 closed. Q1 (re-fight statues) passed at 90.3%. Ourg statues are reported to drop Luminous Mineral Clusters. The Robust Flask question result is still unseen."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "update",
+     "reason": "The Gasworks and Robust Flask v6 recipe is now detailed on the wiki and Jagex blog. It is still poll-stage, and the flask poll result is still unseen."
     }
    ]
   },
@@ -2596,13 +2393,8 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
-    {
-     "date": "2026-12-02",
-     "verdict": "keep",
-     "reason": "The Diamond Dragon is confirmed as a Dungeons of Gielinor boss, but no drop table has been revealed, so uncut gem supply is still unconfirmed."
-    },
     {
      "date": "2026-12-03",
      "verdict": "update",
@@ -2657,6 +2449,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Drop table not yet revealed. Dungeons of Gielinor is still scheduled for spring 2027."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for the Dungeons of Gielinor. Drop tables are still unannounced."
     }
    ]
   },
@@ -2772,7 +2569,7 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-03",
@@ -2828,6 +2625,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Still depends on the Deep Sea Diving release blog. Rune demand effect is small."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Shark-eater Clam still requires 83 Thieving and Entangle. Clam rates are still unannounced, so the rune-demand link is unchanged."
     }
    ]
   },
@@ -2951,7 +2753,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-04",
@@ -3002,6 +2804,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Rework details are still due Jan/Feb 2027. Direction is uncertain."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Jagex still says the Tumeken's shadow rework is due Jan/Feb 2027 and will buff some uses and nerf others. Direction remains uncertain."
     }
    ]
   },
@@ -3076,9 +2883,9 @@
    "what_would_kill_it": "The price already rose on Dec 1-2, or further TFA nerfs to Zorya's tome.",
    "recheck_when": "TFA weekly tweaks, Zorya's tome price and volume",
    "id": "i61",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-06",
@@ -3119,8 +2926,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Nothing new since the Dec 1 changelog."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Zorya's flow tweak is a minor changelog line with no demand evidence. It is too small to move the uncharged tome's price."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Zorya's flow tweak is a minor changelog line with no demand evidence. It is too small to move the uncharged tome's price."
   },
   {
    "title": "Exotic gem rocks flood opal, jade and red topaz",
@@ -3162,7 +2976,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-06",
@@ -3203,6 +3017,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Exotic gem rocks are confirmed but rates are unknown. Release is not until early 2027."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining, giving opal, jade and red topaz, are still confirmed in the blog and wiki. Rates are still unannounced."
     }
    ]
   },
@@ -3237,9 +3056,9 @@
    "what_would_kill_it": "The patch is restricted to rare trees or has a very long growth time.",
    "recheck_when": "Deep Sea Diving release-date or farming details blog",
    "id": "i63",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-06",
@@ -3280,8 +3099,15 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "The hardwood patch is confirmed. Tree types and yields are unknown."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "Hardwood tree types, growth times and yields are still unconfirmed. Without those details there is no price-moving mechanism."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "Hardwood tree types, growth times and yields are still unconfirmed. Without those details there is no price-moving mechanism."
   },
   {
    "title": "Abyssal rock slugs may need salt to finish",
@@ -3467,7 +3293,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-08",
@@ -3498,6 +3324,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Campfire poll results are still not confirmed for the Firemaking upgrade question."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Campfire log upgrades are still poll-stage with higher tiers giving better bonuses. The Chosen Commander poll results are still pending."
     }
    ]
   },
@@ -3527,7 +3358,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-09",
@@ -3553,6 +3384,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Menaphos is on the spring 2027 schedule. No rate details."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "The true Soul Altar still needs 90 Runecraft for soul runes, and Menaphos is still listed as passed for spring 2027. Release details are still pending."
     }
    ]
   },
@@ -3560,7 +3396,7 @@
    "title": "Throne Room statues and golembane weapons",
    "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
    "release": "Early 2027, expected with The Chosen Commander",
-   "evidence": "Unconfirmed: whether Ourg statues carry the golem attribute. Jagex's post-quest blog suggests dusting off golembane weapons for the statues. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "evidence": "Jagex Nov 19 blog: Throne Room statues are a good time to dust off golembane weapons. Ourg golem attribute still unconfirmed. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
    "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
    "direction": "up",
    "items": [
@@ -3582,7 +3418,7 @@
    "id": "i69",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-11",
@@ -3598,6 +3434,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Q1 passed, so the statue fights are coming. Whether statues carry a golem attribute is still unconfirmed."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "update",
+     "reason": "Jagex's Nov 19 blog explicitly suggests golembane weapons for the Throne Room statues. The Ourg golem attribute is still unconfirmed, so confidence stays low."
     }
    ]
   },
@@ -3674,7 +3515,7 @@
    "id": "i71",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-12",
@@ -3685,6 +3526,11 @@
      "date": "2026-12-13",
      "verdict": "keep",
      "reason": "Poll closed but the campfire question result is not clearly visible. Jagex says campfires are bonfire-like with no rest option, which weakens the thesis."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Campfire Run Energy sites are still poll-stage. Poll 290 closed 8 Dec with no published result, so this stays unconfirmed."
     }
    ]
   },
@@ -3714,12 +3560,17 @@
    "id": "i72",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are still listed as a new underwater Slayer variant. Rockslugs still require a bag of salt or brine sabre, so salt demand is plausible."
     }
    ]
   },
@@ -3747,16 +3598,23 @@
    "what_would_kill_it": "A very rare gland, or repairs are mainly done by the free Dark Mage.",
    "recheck_when": "Deep Sea Diving release blog with the gland drop rate",
    "id": "i73",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Abyssal Gland blog confirms the durability boost only. The Astral rune repair link is unverified, so the item mapping is unsupported."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Abyssal Gland blog confirms the durability boost only. The Astral rune repair link is unverified, so the item mapping is unsupported."
   },
   {
    "title": "Soul tiara crafting could lift tiara demand",
@@ -3784,12 +3642,17 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Wiki upcoming updates still list soul talisman, soul runes at 90 Runecraft and soul tiara crafting for the true Soul Altar. Release timing is still pending."
     }
    ]
   },
@@ -3824,17 +3687,24 @@
    "what_would_kill_it": "A cosmetic-only rework, or changes that raise supply.",
    "recheck_when": "Mining and Smithing Reforged blog",
    "id": "i75",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-13",
+   "last_reviewed": "2026-12-14",
    "history": [
     {
      "date": "2026-12-13",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "drop",
+     "reason": "The Mining and Smithing rework is slated for Summer 2027 with no details. It is too distant and too vague to trade on."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-14",
+   "drop_reason": "The Mining and Smithing rework is slated for Summer 2027 with no details. It is too distant and too vague to trade on."
   }
  ],
- "updated": "2026-12-13T14:11+00:00"
+ "updated": "2026-12-14T23:09+00:00"
 }

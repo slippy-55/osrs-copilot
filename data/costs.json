@@ -424,6 +424,15 @@
    "searches": 6,
    "usd": 0.4893,
    "model": "claude-sonnet-5-5"
+  },
+  {
+   "date": "2026-12-14T23:09+00:00",
+   "mode": "quick",
+   "in": 167171,
+   "out": 9273,
+   "searches": 4,
+   "usd": 0.1468,
+   "model": "claude-haiku-5-5"
   }
  ]
 }
