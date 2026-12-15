@@ -1364,6 +1364,21 @@
      "low_then": 142
     }
    ]
+  },
+  {
+   "date": "2026-12-15T16:56+00:00",
+   "title": "Mining and Smithing rework could move ore and bar prices",
+   "idea": "i76",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Coal",
+     "id": 453,
+     "limit": 13000,
+     "high_then": 147,
+     "low_then": 144
+    }
+   ]
   }
  ]
 }

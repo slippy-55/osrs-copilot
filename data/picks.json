@@ -1,105 +1,8 @@
 {
- "generated": "2026-12-14T23:09+00:00",
+ "generated": "2026-12-15T16:56+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
-  {
-   "title": "Graveyard marks flood amylase and stamina",
-   "trigger": "The Graveyard master quest unlocks a 65+ Agility course. Jagex says it will be the best Marks of Grace source.",
-   "release": "November 2026 (exact day not confirmed)",
-   "evidence": "Graveyard live 25 Nov; Prison of Ræun high intensity gives 30+ Marks/hr. Dec 1 tweaks add Marks restores and GP duplicates, so Marks go to amylase (https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1)",
-   "mechanism": "More marks per hour means more amylase packs, since 10 marks buy 100 crystals. That adds amylase supply and lowers Stamina potion costs. The effect is gradual.",
-   "direction": "down",
-   "substitutes": "Existing rooftop courses already supply marks. Jagex says Ardougne beats the Graveyard's low-intensity option.",
-   "confidence": "medium",
-   "action": "Sell if holding",
-   "action_detail": "Sell amylase or stamina stock before or at the Nov 25 launch. Watch first-week Marks of Grace flow.",
-   "exit_plan": "Buy back after the price drops 10-15% and the post-launch flood stabilises.",
-   "what_would_kill_it": "The master quest gate limits early participation. Or Jagex nerfs mark rates after launch feedback.",
-   "id": "i2",
-   "status": "open",
-   "first_seen": "2026-11-05",
-   "items": [
-    {
-     "name": "Amylase crystal",
-     "id": 12640,
-     "limit": 11000,
-     "high_then": 400,
-     "low_then": 386
-    },
-    {
-     "name": "Stamina potion(4)",
-     "id": 12625,
-     "limit": 2000,
-     "high_then": 2271,
-     "low_then": 2104
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "keep",
-     "reason": "The Graveyard has been live since 25 Nov and Dec 1 feedback tweaks may change Marks/hr. No new Marks or amylase price data yet."
-    },
-    {
-     "date": "2026-12-04",
-     "verdict": "update",
-     "reason": "Graveyard is live, but the Dec 1 Graveyard feedback tweaks could change Marks rates. Re-check before acting on the sell thesis."
-    },
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "The 1 Dec Graveyard tweaks covered Graceful duplicates and TFA fixes, not Marks or Stamina. No new price or Marks/hr data yet, so the thesis stands."
-    },
-    {
-     "date": "2026-12-06",
-     "verdict": "update",
-     "reason": "Dec 1 tweaks add GP duplicate purchases for green-loggers and Marks restores. Marks supply stays high and nothing disproves the thesis, though the move is probably partly priced in."
-    },
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Prison of Ræun clickbox improvements are still scheduled for December 9 on the wiki update schedule. No price evidence yet, so the thesis stands unchanged."
-    },
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Graveyard tweaks on 1 Dec and the 9 Dec Prison of Ræun clickbox fix still point to more Marks supply. Recheck the amylase and stamina price trend before the 9 Dec change."
-    },
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Graveyard Marks supply thesis still holds. Dec 1 tweaks and the Dec 9 Prison of Ræun clickbox fix are the live drivers to watch."
-    },
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Graveyard Marks flow is still live and the Dec 1 Marks restore and GP duplicate tweaks support the amylase and stamina thesis. Prison of Ræun clickbox fixes target Dec 9, so volume and price data are still needed."
-    },
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Graveyard is live and the Dec 1 tweaks add Marks restores, so the Marks-to-Amylase route still holds. Nothing new on Amylase or Stamina prices yet."
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Dec 9 Prison of Ræun clickbox fixes were announced in the Gazette, so faster runs may add Marks/hr. Marks restores and GP duplicates are still unpriced, so the amylase and stamina supply thesis holds."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Dec 9 clickbox fix is out and the 30+ Marks/hr rate stands. Graceful is now a one-time unlock, so spare Marks have to go elsewhere, such as amylase. No price evidence yet."
-    },
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Graveyard and Dec 1 TFA tweak facts still stand. No new Marks, amylase or stamina price data this scan, so the sell-if-holding call is unchanged."
-    }
-   ],
-   "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
-   "last_reviewed": "2026-12-14"
-  },
   {
    "title": "Underwater farming patches lift rare seeds",
    "trigger": "The Deep Sea Diving expansion adds underwater Spirit Tree, Celastrus, Mushroom and Hardwood farming patches.",
@@ -137,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "keep",
-     "reason": "The Wiki still lists underwater farming for early 2027 with no firm date. Seed demand thesis unchanged."
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -196,10 +94,15 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Underwater farming patches are still confirmed for early 2027 on the Deep Sea Diving blog. No release date or seed yield detail has appeared yet."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Underwater farming patches are still unconfirmed for date. Jagex has not given a release date; the wiki's early 2027 is wiki-only."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-14"
+   "last_reviewed": "2026-12-15"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -234,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "keep",
-     "reason": "Jewellery site details are confirmed, but mining rates and jewellery XP are still unannounced. Low confidence stays."
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -295,6 +193,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Underwater jewellery and gold rock activity is still confirmed for early 2027. Mining rates and jewellery XP remain unannounced."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Jewellery production and courier banking are confirmed in the blog, but mining rates are still unannounced, so the size of the gold supply effect is unknown."
     }
    ]
   },
@@ -331,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are confirmed and the poll passed. Yield and respawn figures are still missing."
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -392,6 +290,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still confirmed in the Deep Sea Diving blog. Respawn and yield are still unknown."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. Respawn and yield are still unpublished, and no release date has been given."
     }
    ]
   },
@@ -428,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "update",
-     "reason": "Gasworks uses Crafting and Firemaking is now confirmed by a poll explainer. Sand and high-tier log inputs are still unconfirmed."
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -489,6 +387,11 @@
      "date": "2026-12-14",
      "verdict": "update",
      "reason": "The Gasworks and Robust Flask v6 recipe is now detailed on the wiki and Jagex blog. It is still poll-stage, and the flask poll result is still unseen."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Still poll-stage. The Throne Room statues now have a confirmed link to Luminous Mineral Clusters, which feed the Robust Flask, so this idea is partly superseded."
     }
    ]
   },
@@ -518,13 +421,8 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "update",
-     "reason": "Gemstone dragon Slayer family and Diamond Dragon are confirmed. Existing Dragonstone dragons already drop uncut diamonds, so new-dragon drops are the open question."
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -579,6 +477,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for the Dungeons of Gielinor. Drop tables are still unannounced."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Diamond Dragon and gemstone dragons are confirmed for the spring 2027 Dungeons of Gielinor update. The drop table is still unrevealed, so the uncut diamond effect remains speculative."
     }
    ]
   },
@@ -622,13 +525,8 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
-    {
-     "date": "2026-12-03",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-12-04",
      "verdict": "keep",
@@ -683,6 +581,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Shark-eater Clam still requires 83 Thieving and Entangle. Clam rates are still unannounced, so the rune-demand link is unchanged."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams need Entangle at 83 Thieving, but the release is undated and clam rates are unpublished."
     }
    ]
   },
@@ -712,7 +615,7 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-04",
@@ -768,6 +671,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Jagex still says the Tumeken's shadow rework is due Jan/Feb 2027 and will buff some uses and nerf others. Direction remains uncertain."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "The Tumeken's shadow rework is still promised for Jan/Feb 2027. Direction is unknown until details are published."
     }
    ]
   },
@@ -811,7 +719,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-06",
@@ -857,6 +765,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining, giving opal, jade and red topaz, are still confirmed in the blog and wiki. Rates are still unannounced."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining are confirmed. Rates are unpublished, so the Avoid holding call stands."
     }
    ]
   },
@@ -893,7 +806,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-08",
@@ -929,6 +842,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Campfire log upgrades are still poll-stage with higher tiers giving better bonuses. The Chosen Commander poll results are still pending."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Campfires and Gasworks are poll-stage. The poll 290 result has not been published yet, so the log upgrade link stays low-confidence."
     }
    ]
   },
@@ -958,7 +876,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-09",
@@ -989,56 +907,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "The true Soul Altar still needs 90 Runecraft for soul runes, and Menaphos is still listed as passed for spring 2027. Release details are still pending."
-    }
-   ]
-  },
-  {
-   "title": "Throne Room statues and golembane weapons",
-   "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
-   "release": "Early 2027, expected with The Chosen Commander",
-   "evidence": "Jagex Nov 19 blog: Throne Room statues are a good time to dust off golembane weapons. Ourg golem attribute still unconfirmed. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
-   "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Granite hammer",
-     "id": 21742,
-     "limit": 8,
-     "high_then": 6720284,
-     "low_then": 6457554
-    }
-   ],
-   "substitutes": "Other golembane-capable weapons are untradeable or not confirmed; check before acting.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the poll result and the Throne Room release blog. Check the Ourg attribute on the wiki before buying.",
-   "exit_plan": "Sell within two weeks if the statues are not golems or the poll fails.",
-   "what_would_kill_it": "Ourg statues not being golems, or the re-fight poll failing.",
-   "recheck_when": "Chosen Commander poll 290 results and Throne Room release blog",
-   "id": "i69",
-   "status": "open",
-   "first_seen": "2026-12-11",
-   "last_reviewed": "2026-12-14",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-15",
      "verdict": "keep",
-     "reason": "Throne Room re-fights are still under poll, and Ourg statues are not confirmed as golems. Golembane demand remains unproven."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Q1 passed, so the statue fights are coming. Whether statues carry a golem attribute is still unconfirmed."
-    },
-    {
-     "date": "2026-12-14",
-     "verdict": "update",
-     "reason": "Jagex's Nov 19 blog explicitly suggests golembane weapons for the Throne Room statues. The Ourg golem attribute is still unconfirmed, so confidence stays low."
+     "reason": "Menaphos and the true Soul Altar are listed as passed for spring 2027. The 90 Runecraft soul rune route is still unreleased."
     }
    ]
   },
@@ -1068,7 +941,7 @@
    "id": "i71",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-12",
@@ -1084,6 +957,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Campfire Run Energy sites are still poll-stage. Poll 290 closed 8 Dec with no published result, so this stays unconfirmed."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Poll 290 closed 8 Dec with campfires that boost Run Energy restoration, but the result is still unpublished, so the Stamina potion link stays unconfirmed."
     }
    ]
   },
@@ -1113,7 +991,7 @@
    "id": "i72",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-13",
@@ -1124,6 +1002,11 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Abyssal rock slugs are still listed as a new underwater Slayer variant. Rockslugs still require a bag of salt or brine sabre, so salt demand is plausible."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are a confirmed variant in the underwater Slayer areas, but the release is undated."
     }
    ]
   },
@@ -1153,7 +1036,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-14",
+   "last_reviewed": "2026-12-15",
    "history": [
     {
      "date": "2026-12-13",
@@ -1164,11 +1047,207 @@
      "date": "2026-12-14",
      "verdict": "keep",
      "reason": "Wiki upcoming updates still list soul talisman, soul runes at 90 Runecraft and soul tiara crafting for the true Soul Altar. Release timing is still pending."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "The soul talisman and soul tiara crafting are listed for Menaphos. Release is still pending, so no new fact changes the thesis."
+    }
+   ]
+  },
+  {
+   "title": "Mining and Smithing rework could move ore and bar prices",
+   "trigger": "Mining and Smithing Reforged details",
+   "release": "Summer 2027",
+   "evidence": "Unconfirmed: Jagex plans a Mining and Smithing rework for Summer 2027, with details still to be determined. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "A skill rework could change training methods and ore or bar demand, but the direction depends on the unpublished design.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Coal",
+     "id": 453,
+     "limit": 13000,
+     "high_then": 147,
+     "low_then": 144
+    }
+   ],
+   "substitutes": "Other ores and bars, depending on the rework",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the rework blog. Do not position before the training methods and item requirements are published.",
+   "exit_plan": "Drop if the rework keeps existing training methods and item costs.",
+   "what_would_kill_it": "The rework changes only cosmetics or XP rates, leaving item demand unchanged.",
+   "recheck_when": "Mining and Smithing Reforged blog or poll",
+   "id": "i76",
+   "status": "open",
+   "first_seen": "2026-12-15",
+   "last_reviewed": "2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "verdict": "new",
+     "reason": "First raised"
     }
    ]
   }
  ],
  "dropped": [
+  {
+   "title": "Graveyard marks flood amylase and stamina",
+   "trigger": "The Graveyard master quest unlocks a 65+ Agility course. Jagex says it will be the best Marks of Grace source.",
+   "release": "November 2026 (exact day not confirmed)",
+   "evidence": "Graveyard live 25 Nov; Prison of Ræun high intensity gives 30+ Marks/hr. Dec 1 tweaks add Marks restores and GP duplicates, so Marks go to amylase (https://secure.runescape.com/m=news/the-graveyard-and-tfa-tweaks?oldschool=1)",
+   "mechanism": "More marks per hour means more amylase packs, since 10 marks buy 100 crystals. That adds amylase supply and lowers Stamina potion costs. The effect is gradual.",
+   "direction": "down",
+   "substitutes": "Existing rooftop courses already supply marks. Jagex says Ardougne beats the Graveyard's low-intensity option.",
+   "confidence": "medium",
+   "action": "Sell if holding",
+   "action_detail": "Sell amylase or stamina stock before or at the Nov 25 launch. Watch first-week Marks of Grace flow.",
+   "exit_plan": "Buy back after the price drops 10-15% and the post-launch flood stabilises.",
+   "what_would_kill_it": "The master quest gate limits early participation. Or Jagex nerfs mark rates after launch feedback.",
+   "id": "i2",
+   "status": "dropped",
+   "first_seen": "2026-11-05",
+   "items": [
+    {
+     "name": "Amylase crystal",
+     "id": 12640,
+     "limit": 11000,
+     "high_then": 400,
+     "low_then": 386
+    },
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 2271,
+     "low_then": 2104
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "verdict": "update",
+     "reason": "Graveyard is live, but the Dec 1 Graveyard feedback tweaks could change Marks rates. Re-check before acting on the sell thesis."
+    },
+    {
+     "date": "2026-12-05",
+     "verdict": "keep",
+     "reason": "The 1 Dec Graveyard tweaks covered Graceful duplicates and TFA fixes, not Marks or Stamina. No new price or Marks/hr data yet, so the thesis stands."
+    },
+    {
+     "date": "2026-12-06",
+     "verdict": "update",
+     "reason": "Dec 1 tweaks add GP duplicate purchases for green-loggers and Marks restores. Marks supply stays high and nothing disproves the thesis, though the move is probably partly priced in."
+    },
+    {
+     "date": "2026-12-07",
+     "verdict": "keep",
+     "reason": "Prison of Ræun clickbox improvements are still scheduled for December 9 on the wiki update schedule. No price evidence yet, so the thesis stands unchanged."
+    },
+    {
+     "date": "2026-12-08",
+     "verdict": "keep",
+     "reason": "Graveyard tweaks on 1 Dec and the 9 Dec Prison of Ræun clickbox fix still point to more Marks supply. Recheck the amylase and stamina price trend before the 9 Dec change."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Graveyard Marks supply thesis still holds. Dec 1 tweaks and the Dec 9 Prison of Ræun clickbox fix are the live drivers to watch."
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "keep",
+     "reason": "Graveyard Marks flow is still live and the Dec 1 Marks restore and GP duplicate tweaks support the amylase and stamina thesis. Prison of Ræun clickbox fixes target Dec 9, so volume and price data are still needed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "Graveyard is live and the Dec 1 tweaks add Marks restores, so the Marks-to-Amylase route still holds. Nothing new on Amylase or Stamina prices yet."
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Dec 9 Prison of Ræun clickbox fixes were announced in the Gazette, so faster runs may add Marks/hr. Marks restores and GP duplicates are still unpriced, so the amylase and stamina supply thesis holds."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Dec 9 clickbox fix is out and the 30+ Marks/hr rate stands. Graceful is now a one-time unlock, so spare Marks have to go elsewhere, such as amylase. No price evidence yet."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Graveyard and Dec 1 TFA tweak facts still stand. No new Marks, amylase or stamina price data this scan, so the sell-if-holding call is unchanged."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "drop",
+     "reason": "The Graveyard launched 25 Nov, about three weeks ago, so the supply shock is likely priced in. I could not confirm the Dec 9 Prison of Ræun fix or the Dec 1 Marks changes."
+    }
+   ],
+   "recheck_when": "Dec 9 Prison of Ræun clickbox fix (smoother runs, more Marks/hr), Marks restores, Amylase crystal and Stamina potion prices",
+   "last_reviewed": "2026-12-15",
+   "dropped_on": "2026-12-15",
+   "drop_reason": "The Graveyard launched 25 Nov, about three weeks ago, so the supply shock is likely priced in. I could not confirm the Dec 9 Prison of Ræun fix or the Dec 1 Marks changes."
+  },
+  {
+   "title": "Throne Room statues and golembane weapons",
+   "trigger": "Poll result on re-fighting Bandos Throne Room statues after The Chosen Commander",
+   "release": "Early 2027, expected with The Chosen Commander",
+   "evidence": "Jagex Nov 19 blog: Throne Room statues are a good time to dust off golembane weapons. Ourg golem attribute still unconfirmed. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "mechanism": "If the statues are golems, repeatable fights raise golembane demand. The granite hammer is the only tradeable golembane weapon, so demand concentrates there.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Granite hammer",
+     "id": 21742,
+     "limit": 8,
+     "high_then": 6720284,
+     "low_then": 6457554
+    }
+   ],
+   "substitutes": "Other golembane-capable weapons are untradeable or not confirmed; check before acting.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the poll result and the Throne Room release blog. Check the Ourg attribute on the wiki before buying.",
+   "exit_plan": "Sell within two weeks if the statues are not golems or the poll fails.",
+   "what_would_kill_it": "Ourg statues not being golems, or the re-fight poll failing.",
+   "recheck_when": "Chosen Commander poll 290 results and Throne Room release blog",
+   "id": "i69",
+   "status": "dropped",
+   "first_seen": "2026-12-11",
+   "last_reviewed": "2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Throne Room re-fights are still under poll, and Ourg statues are not confirmed as golems. Golembane demand remains unproven."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Q1 passed, so the statue fights are coming. Whether statues carry a golem attribute is still unconfirmed."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "update",
+     "reason": "Jagex's Nov 19 blog explicitly suggests golembane weapons for the Throne Room statues. The Ourg golem attribute is still unconfirmed, so confidence stays low."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "drop",
+     "reason": "The golem link is unfounded. The Ourg golem attribute is unconfirmed and the statues' reward is unpolled. The confirmed fact is Luminous Mineral Clusters, which I replaced with a new idea."
+    }
+   ],
+   "dropped_on": "2026-12-15",
+   "drop_reason": "The golem link is unfounded. The Ourg golem attribute is unconfirmed and the statues' reward is unpolled. The confirmed fact is Luminous Mineral Clusters, which I replaced with a new idea."
+  },
   {
    "title": "Zorya's flow now benefits from Longrange range",
    "trigger": "Dec 1 TFA fix: Zorya's flow now gets the +2 range from the Longrange attack style",
@@ -3513,63 +3592,6 @@
    "drop_reason": "The black honey buzzard is a wiki monster with no confirmed new-content date or change. Nothing ties it to a dated supply shock, so the idea is unfounded."
   },
   {
-   "title": "Ascension shard supply up, Obligator demand per charge down",
-   "trigger": "Quest Month Week Two patch raised the shard mining chance and tripled Obligator charges per shard",
-   "release": "Live since Nov 11, 2026",
-   "evidence": "Wiki Update:Quest Month Week Two confirms 3x Obligator charges per shard, +20% raid shards and mining chance 1/3 to 1/2. Wiki Obligator page: 1 shard, 60 nature, 60 death = 30 charges. https://oldschool.runescape.wiki/w/Obligator",
-   "mechanism": "More mining output and three times the Obligator charges per shard cut the shard demand per charge while raising supply, pushing the price down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Ascension shards",
-     "id": 34669,
-     "limit": 30000,
-     "high_then": 669,
-     "low_then": 650
-    }
-   ],
-   "substitutes": "No tradeable substitute for Obligator charges or Ascension bolts. Mining supply is the main lever.",
-   "confidence": "medium",
-   "action": "Sell if holding",
-   "action_detail": "Sell stock over the next few days while buy-limit volume is high. Wiki and third-party price sources conflict (671 vs about 2,000 gp), so check the live GE price first.",
-   "exit_plan": "If price stays below the Oct 28 buy-limit change level for a week, stop selling and re-evaluate.",
-   "what_would_kill_it": "Jagex raising shard demand, such as new Ascension sinks, or a mining nerf to Ascension rocks.",
-   "recheck_when": "Fractured Archive patch notes or a Quest Month week three update changing shard rates or sinks",
-   "id": "i27",
-   "status": "dropped",
-   "first_seen": "2026-11-13",
-   "last_reviewed": "2026-11-17",
-   "history": [
-    {
-     "date": "2026-11-13",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "update",
-     "reason": "Wiki now confirms the 3x Obligator charges per shard, the 20% raid shard increase and the 1/2 mining chance. Shard supply is up and shard use per charge is down."
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "keep",
-     "reason": "The 11 Nov shard changes are live. Nothing new has replaced them and the thesis holds."
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "keep",
-     "reason": "Quest Month week two confirms cheaper Obligator charges and better Ascension shard rates, so the shard supply-up thesis holds."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "drop",
-     "reason": "Shards already fell about 31% after the 11 Nov balance change, so the supply shock is largely priced in. Remaining downside is too small to justify a call."
-    }
-   ],
-   "dropped_on": "2026-11-17",
-   "drop_reason": "Shards already fell about 31% after the 11 Nov balance change, so the supply shock is largely priced in. Remaining downside is too small to justify a call."
-  },
-  {
    "title": "Jagex Account migration may remove botted supply",
    "trigger": "The full transition to Jagex Accounts begins 17 Nov. Players still on legacy logins must migrate, and some bot farms may not.",
    "release": "2026-11-17",
@@ -3622,92 +3644,6 @@
    ],
    "dropped_on": "2026-11-17",
    "drop_reason": "The 17 Nov Jagex Accounts migration is confirmed, but there is no confirmed effect on bots or item supply. The thesis was never well founded."
-  },
-  {
-   "date": "2026-11-05T15:58+00:00",
-   "title": "Menaphos soul altar increases soul rune supply",
-   "direction": "down",
-   "id": "i9",
-   "status": "dropped",
-   "first_seen": "2026-11-05T15:58+00:00",
-   "items": [
-    {
-     "name": "Soul rune",
-     "id": 566,
-     "limit": 25000,
-     "high_then": 303,
-     "low_then": 293
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-11-05",
-     "verdict": "update",
-     "reason": "Wiki confirms soul rune crafting at 90 Runecraft in Menaphos. Rune rates are not announced and the release is Spring 2027, so this is a low-confidence Watch."
-    },
-    {
-     "date": "2026-11-06",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar with soul runes at 90 Runecraft are confirmed on the Wiki. Runes per hour and the release date remain unknown."
-    },
-    {
-     "date": "2026-11-07",
-     "verdict": "keep",
-     "reason": "Menaphos passed the RuneFest poll and includes the true Soul Altar with soul runes at 90 Runecraft. Runes-per-hour rates are still unannounced."
-    },
-    {
-     "date": "2026-11-08",
-     "verdict": "keep",
-     "reason": "Menaphos is still Spring 2027 and the Soul Altar rates are unannounced."
-    },
-    {
-     "date": "2026-11-09",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar are confirmed for Spring 2027. Soul rune output and XP rates are still unannounced."
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar are confirmed as passed-poll content, but soul rune rates and volumes are still unknown."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "keep",
-     "reason": "The Wiki confirms the Menaphos true Soul Altar and soul runes craftable at 90 Runecraft. Runes per hour and XP rates are still unknown."
-    },
-    {
-     "date": "2026-11-12",
-     "verdict": "keep",
-     "reason": "Menaphos passed the Summit poll and is on the roadmap for Spring 2027. Soul rune rates are still unannounced, so the idea stays low confidence."
-    },
-    {
-     "date": "2026-11-13",
-     "verdict": "update",
-     "reason": "Wiki confirms the true Soul Altar and soul runes at 90 Runecraft. Rune rates are still unannounced, so it stays Watch."
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar are still roadmap items, with the Wiki confirming soul runes at 90 Runecraft. Runes per hour remain unannounced."
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "keep",
-     "reason": "Menaphos is still listed for Spring 2027 and no Soul Altar rates have been announced."
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "drop",
-     "reason": "The Wiki says soul runes at 90 Runecraft are already craftable via the Abyss. Menaphos adds a location, and the faster method is only proposal-stage, so supply impact is weak."
-    }
-   ],
-   "action": "Watch",
-   "confidence": "low",
-   "evidence": "Wiki confirms Menaphos adds the true Soul Altar, with soul runes craftable at 90 Runecraft. Unconfirmed: runes per hour and XP rates. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "recheck_when": "Menaphos rewards or Soul Altar blog",
-   "last_reviewed": "2026-11-16",
-   "dropped_on": "2026-11-16",
-   "drop_reason": "The Wiki says soul runes at 90 Runecraft are already craftable via the Abyss. Menaphos adds a location, and the faster method is only proposal-stage, so supply impact is weak."
   }
  ],
  "last_deep": "2026-12-13"
