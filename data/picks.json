@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:53+00:00",
+ "generated": "2026-12-17T14:00+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -40,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Wiki still lists underwater patches for Early 2027 with no firmer date. Thesis is unchanged."
-    },
     {
      "date": "2026-12-06",
      "verdict": "update",
@@ -99,10 +94,15 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Underwater patches are still poll-stage content with no release date. Burial at Sea and Deep Sea Diving remain unreleased, so the seed thesis stays a Watch."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Deep Sea Diving is still a proposal with no Jagex release date; the wiki's early 2027 timing is unconfirmed. Farming patch details are unchanged."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-16"
+   "last_reviewed": "2026-12-17"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -137,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving is still Early 2027 with no mining rates announced. Thesis is unchanged."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -198,6 +193,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Jewellery production and gold rocks are still poll-stage. Mining rates and jewellery XP remain unannounced, so the supply thesis is unchanged."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Jewellery production and courier details are unchanged. Rates and release date remain unannounced, so the thesis stays low confidence."
     }
    ]
   },
@@ -234,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still the only confirmed gem source. Release still Early 2027."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Precious gem rock details are still in the Deep Sea Diving proposal with no release date. The supply risk to uncut gems is unchanged."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Precious gem rock details are unchanged. The proposal still needs a release date and respawn or yield numbers."
     }
    ]
   },
@@ -302,7 +302,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Robust Flask v6 needs 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs. Poll 290 closed 8 Dec; Gasworks result not yet published. https://secure.runescape.com/m=news/the-chosen-commander---post-quest-activities-poll-blog?oldschool=1",
+   "evidence": "Chosen Commander poll blog confirms Gasworks and six-dose Robust Flask v6. Poll 290 results are unpublished. https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -322,7 +322,7 @@
     }
    ],
    "substitutes": "Sand comes from free daily deliveries and ordinary glassblowing. Rosewood logs also satisfy the log requirement.",
-   "confidence": "low",
+   "confidence": "medium",
    "action": "Watch",
    "action_detail": "Wait for poll results and consumption rates. Don't buy before the Gasworks passes. Consider logs only if per-player use is large.",
    "exit_plan": "Sell into the first-week spike after launch.",
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "The Chosen Commander's Gasworks and Crafting content is still pending. Poll explainer supports the link, but no release blog yet."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -392,6 +387,11 @@
      "date": "2026-12-16",
      "verdict": "update",
      "reason": "Chosen Commander post-quest poll 290 closed 8 Dec with the Gasworks question, but no result is published yet. The Robust Flask v6 inputs still stand."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "update",
+     "reason": "The Chosen Commander poll blog confirms Gasworks and a six-dose Robust Flask v6, which strengthens the sand and log demand case."
     }
    ]
   },
@@ -399,7 +399,7 @@
    "title": "Gemstone Dragon drops may add uncut gem supply",
    "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Gemstone dragons and Diamond Dragon confirmed (https://oldschool.runescape.wiki/w/Update:RuneFest_2026_Summit_Overview). Existing Dragonstone dragons already drop uncut diamonds; new Varlamore drop tables unknown.",
+   "evidence": "Dungeons blog (17 Dec 2026) proposes a whole-family Gemstone Dragon task and a regular-dragon drop exchangeable for pages. The drop is not named. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
    "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
    "direction": "down",
    "items": [
@@ -421,13 +421,8 @@
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Gemstone Dragons task and Diamond Dragon are confirmed for the Varlamore dungeon. Drop table for the new dragons is still unrevealed."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Ripgut, the Diamond Dragon and Gemstone Dragons are confirmed for Dungeons of Gielinor. The drop tables still have not been revealed, so the uncut diamond supply case is unproven."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "update",
+     "reason": "The 17 Dec Dungeons blog proposes Gemstone Dragon tasks and a drop exchangeable for pages. It does not name the drop, so the uncut diamond link is weaker."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Omnivorous Clams still confirmed for Early 2027 with Entangle requirement. Clam rates not yet published."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Omnivorous Clams still depend on the Deep Sea Diving poll outcome. Entangle rune demand from the Shark-eater Clam stays a plausible but unreleased link."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Omnivorous Clams are still poll-stage with no release date. Entangle rune demand thesis is unchanged."
     }
    ]
   },
@@ -615,13 +615,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
-    {
-     "date": "2026-12-05",
-     "verdict": "keep",
-     "reason": "Wiki and Gazette still place the Tumeken's shadow rework details in Jan/Feb 2027. Thesis unchanged."
-    },
     {
      "date": "2026-12-06",
      "verdict": "keep",
@@ -676,6 +671,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Tumeken's shadow rework details are still scheduled for Jan/Feb 2027. Direction for the uncharged staff remains uncertain."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Gazette still says Tumeken's shadow rework plans come in January or February 2027. Nothing new changes the thesis."
     }
    ]
   },
@@ -719,7 +719,7 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
     {
      "date": "2026-12-06",
@@ -775,6 +775,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Exotic gem rock supply (opal, jade, red topaz) is still poll-stage content. The Avoid holding call remains a low-confidence supply thesis."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Exotic gem rock details are unchanged. The Avoid holding stance still applies while the poll-stage proposal is pending."
     }
    ]
   },
@@ -782,7 +787,7 @@
    "title": "Campfire log upgrades lift higher-tier log demand",
    "trigger": "Chosen Commander post-quest poll: campfire sites upgraded with logs",
    "release": "Early 2027 or later; poll closes 8 Dec 2026 (unconfirmed release)",
-   "evidence": "Campfire upgrades use logs of the needed Firemaking level. Nov 27 blog update: Forester's Campfires will not restore run energy, only act as bonfires. Poll 290 closed 8 Dec. https://oldschool.runescape.wiki/w/Update:The_Chosen_Commander_-_Post-Quest_Activities_Poll_Blog",
+   "evidence": "Chosen Commander poll proposes campfires with run energy scaling by log tier. Nov 27 blog says Forester's Campfires won't restore run energy. Poll results unpublished. https://accountshark.net/blog/osrs-the-chosen-commander-poll-blog-gasworks-campfires-robust-flask-v6-throne-room-agility-gielinor-gazette-november-2026",
    "mechanism": "Each upgraded site consumes five logs, and players may bring several logs, so higher-tier log demand rises slightly.",
    "direction": "up",
    "items": [
@@ -811,7 +816,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
     {
      "date": "2026-12-08",
@@ -857,6 +862,11 @@
      "date": "2026-12-16",
      "verdict": "update",
      "reason": "Campfire upgrades are still poll-stage. A Nov 27 blog update said Forester's Campfires will act like bonfires without rest, which weakens the Firemaking-log demand case."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "update",
+     "reason": "The Chosen Commander poll proposes campfires with run energy that scales with higher-tier logs, supporting the log demand idea. The Nov 27 blog conflicts, and results are unpublished."
     }
    ]
   },
@@ -886,7 +896,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
     {
      "date": "2026-12-09",
@@ -927,61 +937,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Menaphos and its true Soul Altar are passed for spring 2027, with soul runes at 90 Runecraft. The supply-side soul rune thesis still holds."
-    }
-   ]
-  },
-  {
-   "title": "Campfires may cut Stamina potion demand",
-   "trigger": "Chosen Commander poll 290 results (campfires restore Run Energy)",
-   "release": "Early 2027 (post-quest), unconfirmed",
-   "evidence": "Unconfirmed: poll 1772 (closed 8 Dec) proposes campfires restoring Run Energy, and the Nov 27 blog update says Forester's Campfires will not do this. No result published. https://oldschool.runescape.com/polls/2026/1772",
-   "mechanism": "Free Run Energy from campfires could substitute for Stamina potion use, lowering sustained demand for Stamina potions.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Stamina potion(4)",
-     "id": 12625,
-     "limit": 2000,
-     "high_then": 3000,
-     "low_then": 2990
-    }
-   ],
-   "substitutes": "Energy potions, Run energy restore from other sources; campfire effect may be modest.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Watch poll 290 results and any campfire release blog. Only act if campfires ship with strong run energy restores.",
-   "exit_plan": "Drop the idea if the poll fails or campfire restores are minor.",
-   "what_would_kill_it": "Poll rejects campfires, or restore values are too small to matter to potion users.",
-   "recheck_when": "Chosen Commander poll 290 results blog and campfire release blog",
-   "id": "i71",
-   "status": "open",
-   "first_seen": "2026-12-12",
-   "last_reviewed": "2026-12-16",
-   "history": [
-    {
-     "date": "2026-12-12",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-12-13",
+     "date": "2026-12-17",
      "verdict": "keep",
-     "reason": "Poll closed but the campfire question result is not clearly visible. Jagex says campfires are bonfire-like with no rest option, which weakens the thesis."
-    },
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Campfire Run Energy sites are still poll-stage. Poll 290 closed 8 Dec with no published result, so this stays unconfirmed."
-    },
-    {
-     "date": "2026-12-15",
-     "verdict": "keep",
-     "reason": "Poll 290 closed 8 Dec with campfires that boost Run Energy restoration, but the result is still unpublished, so the Stamina potion link stays unconfirmed."
-    },
-    {
-     "date": "2026-12-16",
-     "verdict": "update",
-     "reason": "Poll 1772 closed 8 Dec and campfire run-energy restoration remains a proposal. The Nov 27 blog update narrowed Forester's Campfires, so the Stamina demand case is weaker."
+     "reason": "Menaphos true Soul Altar and 90 Runecraft soul runes are unchanged. Release is still listed as spring 2027 by the wiki."
     }
    ]
   },
@@ -1011,7 +971,7 @@
    "id": "i72",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
     {
      "date": "2026-12-13",
@@ -1032,6 +992,11 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Abyssal rock slugs are listed as a Deep Sea Diving Slayer variant. Their drop table and salt drops remain unconfirmed, so the thesis stays low."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs remain listed as a poll-stage variant in the underwater Slayer areas. No new drop data has been published."
     }
    ]
   },
@@ -1061,7 +1026,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-16",
+   "last_reviewed": "2026-12-17",
    "history": [
     {
      "date": "2026-12-13",
@@ -1082,11 +1047,78 @@
      "date": "2026-12-16",
      "verdict": "keep",
      "reason": "Soul tiara crafting is part of the planned true Soul Altar with Menaphos. It is still a planned update, so the thesis stays low."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Soul tiara crafting is still tied to the Menaphos true Soul Altar. No new details have been published."
     }
    ]
   }
  ],
  "dropped": [
+  {
+   "title": "Campfires may cut Stamina potion demand",
+   "trigger": "Chosen Commander poll 290 results (campfires restore Run Energy)",
+   "release": "Early 2027 (post-quest), unconfirmed",
+   "evidence": "Unconfirmed: poll 1772 (closed 8 Dec) proposes campfires restoring Run Energy, and the Nov 27 blog update says Forester's Campfires will not do this. No result published. https://oldschool.runescape.com/polls/2026/1772",
+   "mechanism": "Free Run Energy from campfires could substitute for Stamina potion use, lowering sustained demand for Stamina potions.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 3000,
+     "low_then": 2990
+    }
+   ],
+   "substitutes": "Energy potions, Run energy restore from other sources; campfire effect may be modest.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch poll 290 results and any campfire release blog. Only act if campfires ship with strong run energy restores.",
+   "exit_plan": "Drop the idea if the poll fails or campfire restores are minor.",
+   "what_would_kill_it": "Poll rejects campfires, or restore values are too small to matter to potion users.",
+   "recheck_when": "Chosen Commander poll 290 results blog and campfire release blog",
+   "id": "i71",
+   "status": "dropped",
+   "first_seen": "2026-12-12",
+   "last_reviewed": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Poll closed but the campfire question result is not clearly visible. Jagex says campfires are bonfire-like with no rest option, which weakens the thesis."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Campfire Run Energy sites are still poll-stage. Poll 290 closed 8 Dec with no published result, so this stays unconfirmed."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Poll 290 closed 8 Dec with campfires that boost Run Energy restoration, but the result is still unpublished, so the Stamina potion link stays unconfirmed."
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "update",
+     "reason": "Poll 1772 closed 8 Dec and campfire run-energy restoration remains a proposal. The Nov 27 blog update narrowed Forester's Campfires, so the Stamina demand case is weaker."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "drop",
+     "reason": "The Nov 27 blog says Forester's Campfires won't restore run energy, which undercuts the Stamina potion demand cut. The poll result is unpublished."
+    }
+   ],
+   "dropped_on": "2026-12-17",
+   "drop_reason": "The Nov 27 blog says Forester's Campfires won't restore run energy, which undercuts the Stamina potion demand cut. The poll result is unpublished."
+  },
   {
    "title": "Mining and Smithing rework could move ore and bar prices",
    "trigger": "Mining and Smithing Reforged details",
@@ -3575,58 +3607,6 @@
    ],
    "dropped_on": "2026-11-20",
    "drop_reason": "Quest Month supply bag contents and whether it consumes leather or headless arrows remain unconfirmed. No basis to hold the thesis."
-  },
-  {
-   "title": "Black honey buzzards flood black feathers",
-   "trigger": "Black honey buzzards give 10-24 black feathers per catch using a bird snare at 17 Hunter. This is a new drop source live since 11 Nov.",
-   "release": "2026-11-11 (live)",
-   "evidence": "Wiki lists black honey buzzard at Hunter 17, 87.4 XP, with a guaranteed 10-24 black feathers. https://oldschool.runescape.wiki/w/Black_Honey_Buzzard",
-   "mechanism": "A new, easy, guaranteed bulk drop raises black feather supply and lowers its price. Low-level Hunter training will produce them continuously.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Black feather",
-     "id": 34785,
-     "limit": null,
-     "high_then": 10,
-     "low_then": 5
-    }
-   ],
-   "substitutes": "Few. Supply is elastic because the method is skilled and botable. Price is already only a few gp each, so profit is small.",
-   "confidence": "low",
-   "action": "Avoid holding",
-   "action_detail": "Do not stockpile black feathers. Check the GE price trend. If it has already dropped, treat the idea as priced in.",
-   "exit_plan": "Drop the idea once the price stabilises at a new floor.",
-   "what_would_kill_it": "Low XP or loot rates make the method unpopular, or the price has already collapsed.",
-   "recheck_when": "GE price check on black feather in a few days",
-   "id": "i32",
-   "status": "dropped",
-   "first_seen": "2026-11-15",
-   "last_reviewed": "2026-11-18",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "keep",
-     "reason": "No new evidence this scan. The thesis still depends on a black feather price check after the buzzard's drop rate."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "keep",
-     "reason": "Wiki creature data was not re-checked this scan. Thesis still rests on a new Hunter 17 source of black feathers; confidence stays low."
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "drop",
-     "reason": "The black honey buzzard is a wiki monster with no confirmed new-content date or change. Nothing ties it to a dated supply shock, so the idea is unfounded."
-    }
-   ],
-   "dropped_on": "2026-11-18",
-   "drop_reason": "The black honey buzzard is a wiki monster with no confirmed new-content date or change. Nothing ties it to a dated supply shock, so the idea is unfounded."
   }
  ],
  "last_deep": "2026-12-13"
