@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:00+00:00",
+ "generated": "2026-12-18T07:53+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -40,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "update",
-     "reason": "The same confirmed patch list includes a Spirit tree patch, so Spirit seed demand belongs here. No release date yet."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -99,10 +94,15 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Deep Sea Diving is still a proposal with no Jagex release date; the wiki's early 2027 timing is unconfirmed. Farming patch details are unchanged."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "No new date or patch details in today's news. Wiki still lists early 2027 for the underwater farming patches."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-17"
+   "last_reviewed": "2026-12-18"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -137,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "Silver and gold rocks plus a banking courier are confirmed. Rates and release date are still unannounced."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -198,6 +193,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Jewellery production and courier details are unchanged. Rates and release date remain unannounced, so the thesis stays low confidence."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Dec 17 Dungeons blog does not cover jewellery rates. Deep Sea Diving remains early 2027 with no mining-rate announcement."
     }
    ]
   },
@@ -234,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "Precious gem rocks (65 Mining) are confirmed and the poll passed. Yield and respawn rates are still unknown."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Precious gem rock details are unchanged. The proposal still needs a release date and respawn or yield numbers."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Precious gem rock details and the Early 2027 schedule are unchanged. Yield and respawn numbers are still unannounced."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "Gasworks (bucket of sand to Crafting XP and GP, 46 Crafting and 46 Firemaking) is in the poll blog. The poll was expected the week of Dec 1, so wait for results."
-    },
     {
      "date": "2026-12-07",
      "verdict": "update",
@@ -392,6 +387,11 @@
      "date": "2026-12-17",
      "verdict": "update",
      "reason": "The Chosen Commander poll blog confirms Gasworks and a six-dose Robust Flask v6, which strengthens the sand and log demand case."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Chosen Commander poll results are still unpublished. Gasworks and flask details have not changed."
     }
    ]
   },
@@ -399,7 +399,7 @@
    "title": "Gemstone Dragon drops may add uncut gem supply",
    "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dungeons blog (17 Dec 2026) proposes a whole-family Gemstone Dragon task and a regular-dragon drop exchangeable for pages. The drop is not named. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "evidence": "Dec 17 2026 Dungeons blog: Tome of wind charging pages come from the Diamond Dragon and other gem dragon caverns. Named Gemstone Dragon drop still unannounced. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
    "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
    "direction": "down",
    "items": [
@@ -417,17 +417,12 @@
    "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
    "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
    "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
-   "recheck_when": "Dungeons of Gielinor boss blog and drop table reveal",
+   "recheck_when": "Dungeons of Gielinor poll on rewards and the drop table reveal",
    "id": "i55",
    "status": "open",
    "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "Gemstone dragons are confirmed for Dungeons of Gielinor (Spring 2027). The drop table is not revealed."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-17",
      "verdict": "update",
      "reason": "The 17 Dec Dungeons blog proposes Gemstone Dragon tasks and a drop exchangeable for pages. It does not name the drop, so the uncut diamond link is weaker."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "update",
+     "reason": "The Dec 17 blog confirms Tome of wind pages come from the Diamond Dragon and will also be available across other gem dragon caverns. Regular-dragon drop still unnamed."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "Shark-eater Clam needing Entangle is confirmed. Rune demand is minor and the release is early 2027."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Omnivorous Clams are still poll-stage with no release date. Entangle rune demand thesis is unchanged."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Omnivorous Clam rates and Entangle demand are unchanged. Release is still Early 2027."
     }
    ]
   },
@@ -615,13 +615,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "keep",
-     "reason": "The Tumeken's shadow rework is confirmed for a Jan/Feb 2027 reveal, with buffs in some uses and nerfs in others. Direction is still unclear."
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -676,6 +671,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Gazette still says Tumeken's shadow rework plans come in January or February 2027. Nothing new changes the thesis."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "No new Tumeken's shadow rework detail in today's news. Jan/Feb 2027 blog still pending."
     }
    ]
   },
@@ -719,13 +719,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
-    {
-     "date": "2026-12-06",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-12-07",
      "verdict": "keep",
@@ -780,6 +775,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Exotic gem rock details are unchanged. The Avoid holding stance still applies while the poll-stage proposal is pending."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Exotic gem rock details are unchanged. Still awaiting rates. Avoid holding stance stays until the release-date blog."
     }
    ]
   },
@@ -816,7 +816,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
     {
      "date": "2026-12-08",
@@ -867,6 +867,11 @@
      "date": "2026-12-17",
      "verdict": "update",
      "reason": "The Chosen Commander poll proposes campfires with run energy that scales with higher-tier logs, supporting the log demand idea. The Nov 27 blog conflicts, and results are unpublished."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Chosen Commander poll results still unpublished. Campfire log-tier idea still unconfirmed."
     }
    ]
   },
@@ -896,7 +901,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
     {
      "date": "2026-12-09",
@@ -942,6 +947,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Menaphos true Soul Altar and 90 Runecraft soul runes are unchanged. Release is still listed as spring 2027 by the wiki."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Menaphos remains passed for spring 2027. Rates and Vault details are still pending."
     }
    ]
   },
@@ -971,7 +981,7 @@
    "id": "i72",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
     {
      "date": "2026-12-13",
@@ -997,6 +1007,11 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Abyssal rock slugs remain listed as a poll-stage variant in the underwater Slayer areas. No new drop data has been published."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Abyssal rock slug variant is still only listed on the wiki. Salt drop and rate remain unconfirmed."
     }
    ]
   },
@@ -1026,7 +1041,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-17",
+   "last_reviewed": "2026-12-18",
    "history": [
     {
      "date": "2026-12-13",
@@ -1052,6 +1067,124 @@
      "date": "2026-12-17",
      "verdict": "keep",
      "reason": "Soul tiara crafting is still tied to the Menaphos true Soul Altar. No new details have been published."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Soul tiara crafting is still only on the wiki upcoming updates page. Menaphos release blog pending."
+    }
+   ]
+  },
+  {
+   "title": "Hexwood staff upgrade consumes Slayer's staff",
+   "trigger": "King Horror rewards and the Hexwood staff upgrade",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Dec 17 2026 Dungeons blog proposes a Hexwood staff that upgrades the Slayer's staff, made by combining a King Horror component with the existing staff. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "mechanism": "Upgrading consumes Slayer's staffs, reducing supply of the base staff. Hexwood staff demand from Slayer users may lift the base item.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Slayer's staff",
+     "id": 4170,
+     "limit": 70,
+     "high_then": 21812,
+     "low_then": 21055
+    },
+    {
+     "name": "Hexwood staff",
+     "id": null
+    }
+   ],
+   "substitutes": "Other Slayer-tier staves and the Magic staff for Slayer users",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the King Horror reward poll and the component's drop rate before buying Slayer's staff.",
+   "exit_plan": "Sell Slayer's staff into the upgrade rush if the price spikes.",
+   "what_would_kill_it": "Upgrade rewards cut from the poll or the King Horror component is common.",
+   "recheck_when": "King Horror drop table and reward poll",
+   "id": "i77",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_reviewed": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Prismatic amulet from Diamond Dragon component",
+   "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Dec 17 2026 Dungeons blog says the Diamond Dragon would drop a component combined with an Elemental amulet to make a tradeable Prismatic amulet. Power concerns are open. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Elemental amulet",
+     "id": 34428,
+     "limit": null,
+     "high_then": 1384464,
+     "low_then": 1302471
+    },
+    {
+     "name": "Prismatic amulet",
+     "id": null
+    }
+   ],
+   "substitutes": "Amulet of fury and other magic amulets for elemental spell users",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch the amulet reward poll and any Elemental amulet changes. Only buy if the nerf is not proposed.",
+   "exit_plan": "Sell within weeks of release if the boss component proves easy to farm.",
+   "what_would_kill_it": "Elemental amulet nerf or a high Diamond Dragon drop rate.",
+   "recheck_when": "Dungeons of Gielinor reward poll and Elemental amulet balance blog",
+   "id": "i78",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_reviewed": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Super antifire potions for gem dragon Slayer task",
+   "trigger": "Gemstone Dragons Slayer task and new dragon bosses",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Wiki poll summary says Dungeons of Gielinor includes a Gemstone Dragons Slayer task. Sapphire, emerald, ruby and diamond dragons are confirmed in Varlamore. https://oldschool.runescape.wiki/w/Update:RuneFest_2026_Summit_Overview",
+   "mechanism": "A new dragon Slayer task and bosses increases the number of fights that need antifire protection, lifting demand for antifire potions.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Super antifire potion(4)",
+     "id": 21978,
+     "limit": 2000,
+     "high_then": 20711,
+     "low_then": 19534
+    }
+   ],
+   "substitutes": "Dragonfire shield, anti-dragon shield and Dragon Slayer gear",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch for the Gemstone Dragon task release. Only buy if antifire is still cheap after the announcement.",
+   "exit_plan": "Sell within a few weeks of the task release as demand peaks.",
+   "what_would_kill_it": "Dragonfire shield or antifire-free gear becomes the preferred route.",
+   "recheck_when": "Gemstone Dragon Slayer task release blog",
+   "id": "i79",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_reviewed": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "verdict": "new",
+     "reason": "First raised"
     }
    ]
   }

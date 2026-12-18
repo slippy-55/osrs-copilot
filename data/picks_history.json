@@ -1379,6 +1379,59 @@
      "low_then": 144
     }
    ]
+  },
+  {
+   "date": "2026-12-18T07:53+00:00",
+   "title": "Hexwood staff upgrade consumes Slayer's staff",
+   "idea": "i77",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Slayer's staff",
+     "id": 4170,
+     "limit": 70,
+     "high_then": 21812,
+     "low_then": 21055
+    },
+    {
+     "name": "Hexwood staff",
+     "id": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18T07:53+00:00",
+   "title": "Prismatic amulet from Diamond Dragon component",
+   "idea": "i78",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Elemental amulet",
+     "id": 34428,
+     "limit": null,
+     "high_then": 1384464,
+     "low_then": 1302471
+    },
+    {
+     "name": "Prismatic amulet",
+     "id": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18T07:53+00:00",
+   "title": "Super antifire potions for gem dragon Slayer task",
+   "idea": "i79",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Super antifire potion(4)",
+     "id": 21978,
+     "limit": 2000,
+     "high_then": 20711,
+     "low_then": 19534
+    }
+   ]
   }
  ]
 }
