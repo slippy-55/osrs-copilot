@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:53+00:00",
+ "generated": "2026-12-19T08:26+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -40,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Underwater farming patches remain poll-passed with no firm release date. Rare-seed supply thesis is still unverified on price."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -99,10 +94,15 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "No new date or patch details in today's news. Wiki still lists early 2027 for the underwater farming patches."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches remain in the Deep Sea Diving plan. Release is still early 2027 with no firm date."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-18"
+   "last_reviewed": "2026-12-19"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -137,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Underwater jewellery production is still early 2027 with rates unannounced. Thesis is unchanged."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -198,6 +193,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Dec 17 Dungeons blog does not cover jewellery rates. Deep Sea Diving remains early 2027 with no mining-rate announcement."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Silver and gold rocks and the jewellery courier are confirmed. The poll passed and release is early 2027. Mining rates are still unannounced."
     }
    ]
   },
@@ -234,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Precious gem rock details are unchanged in the Deep Sea Diving blog. Release is still early 2027."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Precious gem rock details and the Early 2027 schedule are unchanged. Yield and respawn numbers are still unannounced."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. The poll passed. Respawn and yield numbers are still missing."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "update",
-     "reason": "The Robust Flask v6 is now detailed: 80 Crafting, 20 buckets of sand, a Luminous Mineral Cluster and Ironwood-or-higher logs. It remains poll-stage."
-    },
     {
      "date": "2026-12-08",
      "verdict": "update",
@@ -392,96 +387,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Chosen Commander poll results are still unpublished. Gasworks and flask details have not changed."
-    }
-   ]
-  },
-  {
-   "title": "Gemstone Dragon drops may add uncut gem supply",
-   "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
-   "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dec 17 2026 Dungeons blog: Tome of wind charging pages come from the Diamond Dragon and other gem dragon caverns. Named Gemstone Dragon drop still unannounced. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
-   "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
-   "direction": "down",
-   "items": [
+    },
     {
-     "name": "Uncut diamond",
-     "id": 1617,
-     "limit": 10000,
-     "high_then": 2343,
-     "low_then": 2286
-    }
-   ],
-   "substitutes": "Mining gem rocks and existing gem drops",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
-   "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
-   "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
-   "recheck_when": "Dungeons of Gielinor poll on rewards and the drop table reveal",
-   "id": "i55",
-   "status": "open",
-   "first_seen": "2026-12-01",
-   "last_reviewed": "2026-12-18",
-   "history": [
-    {
-     "date": "2026-12-07",
+     "date": "2026-12-19",
      "verdict": "keep",
-     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for Spring 2027. Drop tables are still unrevealed."
-    },
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Gemstone Dragons and the Diamond Dragon passed the RuneFest poll for Spring 2027. Drop tables are still unannounced, so the uncut diamond thesis remains speculative."
-    },
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Gemstone Dragons are confirmed for the Varlamore dungeon, but the drop table is not yet revealed."
-    },
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Dungeons of Gielinor passed the RuneFest poll and says the Diamond Dragon is coming. Its drop table is still unrevealed, so the uncut diamond supply effect is unconfirmed."
-    },
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "The Diamond Dragon and Gemstone Dragon family are confirmed for Varlamore. Uncut diamond drops from the new dragons are still unannounced."
-    },
-    {
-     "date": "2026-12-12",
-     "verdict": "keep",
-     "reason": "Diamond Dragon and gemstone dragons are confirmed for Dungeons of Gielinor, but drop tables are not yet revealed."
-    },
-    {
-     "date": "2026-12-13",
-     "verdict": "keep",
-     "reason": "Drop table not yet revealed. Dungeons of Gielinor is still scheduled for spring 2027."
-    },
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for the Dungeons of Gielinor. Drop tables are still unannounced."
-    },
-    {
-     "date": "2026-12-15",
-     "verdict": "keep",
-     "reason": "Diamond Dragon and gemstone dragons are confirmed for the spring 2027 Dungeons of Gielinor update. The drop table is still unrevealed, so the uncut diamond effect remains speculative."
-    },
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Ripgut, the Diamond Dragon and Gemstone Dragons are confirmed for Dungeons of Gielinor. The drop tables still have not been revealed, so the uncut diamond supply case is unproven."
-    },
-    {
-     "date": "2026-12-17",
-     "verdict": "update",
-     "reason": "The 17 Dec Dungeons blog proposes Gemstone Dragon tasks and a drop exchangeable for pages. It does not name the drop, so the uncut diamond link is weaker."
-    },
-    {
-     "date": "2026-12-18",
-     "verdict": "update",
-     "reason": "The Dec 17 blog confirms Tome of wind pages come from the Diamond Dragon and will also be available across other gem dragon caverns. Regular-dragon drop still unnamed."
+     "reason": "Gasworks and Robust Flask v6 are still confirmed for The Chosen Commander. Poll 290 results remain unpublished, so the sand and log demand is still unproven."
     }
    ]
   },
@@ -525,13 +435,8 @@
    "id": "i57",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Omnivorous Clams are still poll-passed with thieving tiers and Entangle requirements, release early 2027. Rune demand thesis is unchanged."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -586,6 +491,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Omnivorous Clam rates and Entangle demand are unchanged. Release is still Early 2027."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Shark-eater Clam at 83 Thieving with Entangle is confirmed. Clam rates are still unannounced, so the rune demand effect is unmeasured."
     }
    ]
   },
@@ -615,13 +525,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Tumeken's shadow rework details are still expected January or February 2027. Direction is mixed."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -676,6 +581,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "No new Tumeken's shadow rework detail in today's news. Jan/Feb 2027 blog still pending."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Tumeken's shadow rework is still slated for Jan/Feb 2027 with buffs and nerfs. Specific changes remain unannounced."
     }
    ]
   },
@@ -719,13 +629,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
-    {
-     "date": "2026-12-07",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining remain poll-passed with uncut opal, jade and red topaz rewards. Avoid holding still fits."
-    },
     {
      "date": "2026-12-08",
      "verdict": "keep",
@@ -780,6 +685,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Exotic gem rock details are unchanged. Still awaiting rates. Avoid holding stance stays until the release-date blog."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining are confirmed. The poll passed and the release is still pending, so the supply-up call holds."
     }
    ]
   },
@@ -816,7 +726,7 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-08",
@@ -872,6 +782,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Chosen Commander poll results still unpublished. Campfire log-tier idea still unconfirmed."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "The Chosen Commander poll proposal on campfire run energy by log tier is still unconfirmed. Poll results remain unpublished, so the idea stays open."
     }
    ]
   },
@@ -901,7 +816,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-09",
@@ -952,66 +867,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Menaphos remains passed for spring 2027. Rates and Vault details are still pending."
-    }
-   ]
-  },
-  {
-   "title": "Abyssal rock slugs may revive salt demand",
-   "trigger": "Deep Sea Diving adds Abyssal rock slugs as a higher-level rock slug variant",
-   "release": "Early 2027",
-   "evidence": "Wiki upcoming updates lists Abyssal rock slugs as a variant of rock slugs in the new underwater Slayer areas. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "If the variant also needs salt to finish, new tasks would add bag of salt demand on top of the existing rock slug task.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Bag of salt",
-     "id": 4161,
-     "limit": 8000,
-     "high_then": 44,
-     "low_then": 33
-    }
-   ],
-   "substitutes": "Unknown. Existing salt supply is plentiful and cheap.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Unconfirmed: whether the variant needs salt and how many tasks it adds. Check the monster page when the blog arrives, then decide.",
-   "exit_plan": "Sell into any first-week spike.",
-   "what_would_kill_it": "The variant dies normally, or salt is already abundant.",
-   "recheck_when": "Deep Sea Diving release blog or Abyssal rock slug wiki page",
-   "id": "i72",
-   "status": "open",
-   "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-18",
-   "history": [
-    {
-     "date": "2026-12-13",
-     "verdict": "new",
-     "reason": "First raised"
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-19",
      "verdict": "keep",
-     "reason": "Abyssal rock slugs are still listed as a new underwater Slayer variant. Rockslugs still require a bag of salt or brine sabre, so salt demand is plausible."
-    },
-    {
-     "date": "2026-12-15",
-     "verdict": "keep",
-     "reason": "Abyssal rock slugs are a confirmed variant in the underwater Slayer areas, but the release is undated."
-    },
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Abyssal rock slugs are listed as a Deep Sea Diving Slayer variant. Their drop table and salt drops remain unconfirmed, so the thesis stays low."
-    },
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Abyssal rock slugs remain listed as a poll-stage variant in the underwater Slayer areas. No new drop data has been published."
-    },
-    {
-     "date": "2026-12-18",
-     "verdict": "keep",
-     "reason": "Abyssal rock slug variant is still only listed on the wiki. Salt drop and rate remain unconfirmed."
+     "reason": "The true Soul Altar needing 90 Runecraft for soul runes is still listed as passed for Spring 2027. The Menaphos release date is unchanged."
     }
    ]
   },
@@ -1041,7 +901,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-13",
@@ -1072,6 +932,11 @@
      "date": "2026-12-18",
      "verdict": "keep",
      "reason": "Soul tiara crafting is still only on the wiki upcoming updates page. Menaphos release blog pending."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "Soul talisman and soul tiara crafting are still listed for Menaphos. Tiara demand remains unquantified, so confidence stays low."
     }
    ]
   },
@@ -1079,7 +944,7 @@
    "title": "Hexwood staff upgrade consumes Slayer's staff",
    "trigger": "King Horror rewards and the Hexwood staff upgrade",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dec 17 2026 Dungeons blog proposes a Hexwood staff that upgrades the Slayer's staff, made by combining a King Horror component with the existing staff. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "evidence": "Wiki confirms King Horror drops the Hexwood staff and icon. The Dec 17 blog says two Slayer equipment pieces get upgrades, but the Slayer's staff link is unverified. https://oldschool.runescape.wiki/w/Upcoming_updates",
    "mechanism": "Upgrading consumes Slayer's staffs, reducing supply of the base staff. Hexwood staff demand from Slayer users may lift the base item.",
    "direction": "up",
    "items": [
@@ -1105,12 +970,17 @@
    "id": "i77",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-18",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "update",
+     "reason": "King Horror's Hexwood staff and icon are confirmed on the wiki. The blog's Slayer-equipment upgrade is confirmed but the staff link is not yet verified."
     }
    ]
   },
@@ -1118,7 +988,7 @@
    "title": "Prismatic amulet from Diamond Dragon component",
    "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dec 17 2026 Dungeons blog says the Diamond Dragon would drop a component combined with an Elemental amulet to make a tradeable Prismatic amulet. Power concerns are open. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "evidence": "Diamond Dragon proposed rewards are the Prismatic amulet and Tome of wind for elemental spell users. Elemental amulet combination not confirmed. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
    "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
    "direction": "up",
    "items": [
@@ -1144,12 +1014,17 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-18",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "update",
+     "reason": "The wiki and press confirm the Diamond Dragon proposes Prismatic amulet and Tome of wind for elemental spell users. The Elemental amulet combination is not confirmed."
     }
    ]
   },
@@ -1179,17 +1054,181 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-18",
+   "last_reviewed": "2026-12-19",
    "history": [
     {
      "date": "2026-12-18",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "keep",
+     "reason": "The Gemstone Dragon Slayer task is still a proposal, and sapphire, emerald and ruby dragons remain planned. Antifire demand is unchanged."
     }
    ]
   }
  ],
  "dropped": [
+  {
+   "title": "Gemstone Dragon drops may add uncut gem supply",
+   "trigger": "Dungeons of Gielinor: Diamond Dragon boss in a new Varlamore dungeon with Gemstone Dragons",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Dec 17 2026 Dungeons blog: Tome of wind charging pages come from the Diamond Dragon and other gem dragon caverns. Named Gemstone Dragon drop still unannounced. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "mechanism": "If Gemstone Dragons drop uncut gems, the new source would add supply and push uncut gem prices down.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Uncut diamond",
+     "id": 1617,
+     "limit": 10000,
+     "high_then": 2343,
+     "low_then": 2286
+    }
+   ],
+   "substitutes": "Mining gem rocks and existing gem drops",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Dungeons of Gielinor boss blog and drop tables before acting.",
+   "exit_plan": "Drop the idea if the boss blog gives no gem drops.",
+   "what_would_kill_it": "Drop tables show no gem output, or gem supply is already saturated by mining.",
+   "recheck_when": "Dungeons of Gielinor poll on rewards and the drop table reveal",
+   "id": "i55",
+   "status": "dropped",
+   "first_seen": "2026-12-01",
+   "last_reviewed": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "verdict": "keep",
+     "reason": "Gemstone Dragons and the Diamond Dragon passed the RuneFest poll for Spring 2027. Drop tables are still unannounced, so the uncut diamond thesis remains speculative."
+    },
+    {
+     "date": "2026-12-09",
+     "verdict": "keep",
+     "reason": "Gemstone Dragons are confirmed for the Varlamore dungeon, but the drop table is not yet revealed."
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "keep",
+     "reason": "Dungeons of Gielinor passed the RuneFest poll and says the Diamond Dragon is coming. Its drop table is still unrevealed, so the uncut diamond supply effect is unconfirmed."
+    },
+    {
+     "date": "2026-12-11",
+     "verdict": "keep",
+     "reason": "The Diamond Dragon and Gemstone Dragon family are confirmed for Varlamore. Uncut diamond drops from the new dragons are still unannounced."
+    },
+    {
+     "date": "2026-12-12",
+     "verdict": "keep",
+     "reason": "Diamond Dragon and gemstone dragons are confirmed for Dungeons of Gielinor, but drop tables are not yet revealed."
+    },
+    {
+     "date": "2026-12-13",
+     "verdict": "keep",
+     "reason": "Drop table not yet revealed. Dungeons of Gielinor is still scheduled for spring 2027."
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Gemstone dragons and the Diamond Dragon remain confirmed for the Dungeons of Gielinor. Drop tables are still unannounced."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Diamond Dragon and gemstone dragons are confirmed for the spring 2027 Dungeons of Gielinor update. The drop table is still unrevealed, so the uncut diamond effect remains speculative."
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "keep",
+     "reason": "Ripgut, the Diamond Dragon and Gemstone Dragons are confirmed for Dungeons of Gielinor. The drop tables still have not been revealed, so the uncut diamond supply case is unproven."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "update",
+     "reason": "The 17 Dec Dungeons blog proposes Gemstone Dragon tasks and a drop exchangeable for pages. It does not name the drop, so the uncut diamond link is weaker."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "update",
+     "reason": "The Dec 17 blog confirms Tome of wind pages come from the Diamond Dragon and will also be available across other gem dragon caverns. Regular-dragon drop still unnamed."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "drop",
+     "reason": "Gem dragon drops beyond the proposed rewards are unconfirmed. The uncut diamond supply angle duplicates i25, so the idea adds nothing new."
+    }
+   ],
+   "dropped_on": "2026-12-19",
+   "drop_reason": "Gem dragon drops beyond the proposed rewards are unconfirmed. The uncut diamond supply angle duplicates i25, so the idea adds nothing new."
+  },
+  {
+   "title": "Abyssal rock slugs may revive salt demand",
+   "trigger": "Deep Sea Diving adds Abyssal rock slugs as a higher-level rock slug variant",
+   "release": "Early 2027",
+   "evidence": "Wiki upcoming updates lists Abyssal rock slugs as a variant of rock slugs in the new underwater Slayer areas. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "If the variant also needs salt to finish, new tasks would add bag of salt demand on top of the existing rock slug task.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Bag of salt",
+     "id": 4161,
+     "limit": 8000,
+     "high_then": 44,
+     "low_then": 33
+    }
+   ],
+   "substitutes": "Unknown. Existing salt supply is plentiful and cheap.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Unconfirmed: whether the variant needs salt and how many tasks it adds. Check the monster page when the blog arrives, then decide.",
+   "exit_plan": "Sell into any first-week spike.",
+   "what_would_kill_it": "The variant dies normally, or salt is already abundant.",
+   "recheck_when": "Deep Sea Diving release blog or Abyssal rock slug wiki page",
+   "id": "i72",
+   "status": "dropped",
+   "first_seen": "2026-12-13",
+   "last_reviewed": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are still listed as a new underwater Slayer variant. Rockslugs still require a bag of salt or brine sabre, so salt demand is plausible."
+    },
+    {
+     "date": "2026-12-15",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are a confirmed variant in the underwater Slayer areas, but the release is undated."
+    },
+    {
+     "date": "2026-12-16",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs are listed as a Deep Sea Diving Slayer variant. Their drop table and salt drops remain unconfirmed, so the thesis stays low."
+    },
+    {
+     "date": "2026-12-17",
+     "verdict": "keep",
+     "reason": "Abyssal rock slugs remain listed as a poll-stage variant in the underwater Slayer areas. No new drop data has been published."
+    },
+    {
+     "date": "2026-12-18",
+     "verdict": "keep",
+     "reason": "Abyssal rock slug variant is still only listed on the wiki. Salt drop and rate remain unconfirmed."
+    },
+    {
+     "date": "2026-12-19",
+     "verdict": "drop",
+     "reason": "No confirmed salt demand. Rock slug variants would more likely add salt supply, so the up call was never well founded."
+    }
+   ],
+   "dropped_on": "2026-12-19",
+   "drop_reason": "No confirmed salt demand. Rock slug variants would more likely add salt supply, so the up call was never well founded."
+  },
   {
    "title": "Campfires may cut Stamina potion demand",
    "trigger": "Chosen Commander poll 290 results (campfires restore Run Energy)",
@@ -3406,160 +3445,6 @@
    ],
    "dropped_on": "2026-11-22",
    "drop_reason": "The wiki's confirmed new underwater Slayer monster list has no Abyssal Demons, so the whip supply thesis is unsupported."
-  },
-  {
-   "title": "Fairytale III runecraft method may lift nature rune demand",
-   "trigger": "Fairytale III - Nexus of Power release and its new Runecraft method details",
-   "release": "Summer 2027",
-   "evidence": "Unconfirmed: whether the new Runecraft method uses nature runes, and its XP rates. Roadmap confirms a master quest, a Runecraft method and a boss for Summer 2027. https://mypvm.com/blog/osrs-roadmap-no",
-   "mechanism": "A new Runecraft method that consumes nature runes would add steady demand for them, if the method uses them.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Nature rune",
-     "id": 561,
-     "limit": 18000,
-     "high_then": 167,
-     "low_then": 164
-    }
-   ],
-   "substitutes": "Other elemental and combination runes, and runes from existing Runecraft altars.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Do nothing until the method's required runes are published. Only act if it consumes nature runes at scale.",
-   "exit_plan": "Sell any position once the release notes show the method uses other runes or the spike fades.",
-   "what_would_kill_it": "The method yields nature runes instead of consuming them, or uses a different rune type entirely.",
-   "recheck_when": "Fairytale III blog or patch notes listing Runecraft method requirements",
-   "id": "i24",
-   "status": "dropped",
-   "first_seen": "2026-11-09",
-   "last_reviewed": "2026-11-20",
-   "history": [
-    {
-     "date": "2026-11-09",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-10",
-     "verdict": "update",
-     "reason": "The roadmap now places Fairytale III in Summer 2027, with its Runecraft method confirmed but its rewards still to be polled."
-    },
-    {
-     "date": "2026-11-11",
-     "verdict": "keep",
-     "reason": "Fairytale III is poll-passed for Summer 2027 with a new Runecraft method. Runes used and XP rates are still unannounced."
-    },
-    {
-     "date": "2026-11-12",
-     "verdict": "keep",
-     "reason": "Fairytale III is still on the roadmap for Summer 2027 with a new Runecraft method. Runes used and XP rates are still unannounced."
-    },
-    {
-     "date": "2026-11-13",
-     "verdict": "update",
-     "reason": "Fairytale III is confirmed on the roadmap for Summer 2027 with a new Runecraft method. Nothing confirms that the method uses nature runes, so the evidence now says so."
-    },
-    {
-     "date": "2026-11-14",
-     "verdict": "keep",
-     "reason": "The Fairytale III Runecraft method is confirmed on the roadmap for Summer 2027, but its rune requirements are still unannounced."
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "keep",
-     "reason": "Fairytale III is still Summer 2027 and its Runecraft method is still undetailed."
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "keep",
-     "reason": "Fairytale III is confirmed for Summer 2027 with a new Runecraft method, but its rune requirements are still unpublished."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "keep",
-     "reason": "Fairytale III is still a Summer 2027 roadmap item. Whether the new Runecraft method uses nature runes is unconfirmed."
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "Fairytale III is still Summer 2027 with a Runecraft method. Rune type and XP rates remain unconfirmed."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Fairytale III remains a Summer 2027 item. Runecraft method requirements and nature rune use are still unannounced."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "drop",
-     "reason": "Nature rune link was a guess. Fairytale III's Runecraft method is still undetailed and sits in Summer 2027, too far off to trade on."
-    }
-   ],
-   "dropped_on": "2026-11-20",
-   "drop_reason": "Nature rune link was a guess. Fairytale III's Runecraft method is still undetailed and sits in Summer 2027, too far off to trade on."
-  },
-  {
-   "title": "Chosen Commander crossbow may consume Dorgeshuun crossbow",
-   "trigger": "Chosen Commander backport adds Zanik's Modified Crossbow, an upgrade of the Dorgeshuun crossbow's defence-drain special.",
-   "release": "Early 2027",
-   "evidence": "Unconfirmed: whether Zanik's Modified Crossbow is tradeable or made from a Dorgeshuun crossbow. Wiki confirms the quest and the reward, a stronger version of the Dorgeshuun crossbow's special. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "If the reward is a recipe or upgrade consuming the Dorgeshuun crossbow, demand spikes. If it is a free untradeable reward, the effect is nil or slightly negative.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Dorgeshuun crossbow",
-     "id": 8880,
-     "limit": 70,
-     "high_then": 3965,
-     "low_then": 2534
-    }
-   ],
-   "substitutes": "Other defence-drain specials (Dragon warhammer, Bandos godsword, Arclight) cover most use cases, so the upside is limited.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Do not buy yet. Wait for the Chosen Commander rewards blog to show whether the new crossbow is tradeable or an upgrade.",
-   "exit_plan": "If an upgrade consumes the crossbow, buy on the blog and sell into release-day hype.",
-   "what_would_kill_it": "The reward is untradeable and free, or the special is too weak to matter.",
-   "recheck_when": "Chosen Commander rewards or poll blog",
-   "id": "i31",
-   "status": "dropped",
-   "first_seen": "2026-11-15",
-   "last_reviewed": "2026-11-20",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "keep",
-     "reason": "The Chosen Commander is still unreleased. Whether Zanik's Modified Crossbow is tradeable or made from a Dorgeshuun crossbow is unconfirmed."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "keep",
-     "reason": "Quest and reward are confirmed, but whether Zanik's Modified Crossbow is tradeable or consumes a Dorgeshuun crossbow is still unannounced."
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "Quest and reward are confirmed. Whether Zanik's crossbow is tradeable or built from a Dorgeshuun crossbow is still unconfirmed."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Chosen Commander remains an early 2027 release. Zanik's crossbow tradeability and recipe remain unconfirmed."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "drop",
-     "reason": "Zanik's Modified Crossbow is only a proposed reward with unknown tradeability. Wiki shows the quest crossbow is untradeable and no Dorgeshuun crossbow consumption is confirmed."
-    }
-   ],
-   "dropped_on": "2026-11-20",
-   "drop_reason": "Zanik's Modified Crossbow is only a proposed reward with unknown tradeability. Wiki shows the quest crossbow is untradeable and no Dorgeshuun crossbow consumption is confirmed."
   },
   {
    "title": "Graveyard's 65 Sailing requirement may lift ship repair demand",
