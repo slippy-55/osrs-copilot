@@ -1,5 +1,5 @@
 {
- "next": 80,
+ "next": 81,
  "ideas": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -138,11 +138,6 @@
    ],
    "history": [
     {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Underwater farming patches are still confirmed for the early 2027 Deep Sea Diving expansion, with no date set yet. The seed-supply thesis still holds."
-    },
-    {
      "date": "2026-12-09",
      "verdict": "update",
      "reason": "Irit seed is not in the confirmed underwater patch list (Spirit Tree, Celastrus, Mushroom, Hardwood). Swapped in Spirit seed, which the confirmed patch supports."
@@ -196,10 +191,15 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches remain in the Deep Sea Diving plan. Release is still early 2027 with no firm date."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Underwater patches are still confirmed for the Jan 2027 Diving expansion. Seed quantities and patch rates are still unknown."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-19"
+   "last_reviewed": "2026-12-20"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -321,13 +321,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "The Deep Sea Diving poll passed and the release is still early 2027. Mining rates and jewellery XP remain unannounced, so the thesis stays low confidence."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -382,6 +377,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Silver and gold rocks and the jewellery courier are confirmed. The poll passed and release is early 2027. Mining rates are still unannounced."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Silver and gold rocks plus the jewellery courier are still confirmed for January. Mining rates are still unannounced."
     }
    ]
   },
@@ -418,13 +418,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. Yield, respawn and release date are still unknown, so the thesis stays on watch."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -479,6 +474,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. The poll passed. Respawn and yield numbers are still missing."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Precious gem rocks are still confirmed and the poll passed. The Diving expansion is due in January, so there is still time to watch for yields."
     }
    ]
   },
@@ -656,127 +656,6 @@
    ],
    "dropped_on": "2026-11-22",
    "drop_reason": "Week 3 lowered the duo unique chance to 1/17, which trims supply. That contradicts the down thesis, which was never well founded."
-  },
-  {
-   "title": "Graveyard's 65 Sailing requirement may lift ship repair demand",
-   "trigger": "The Graveyard needs 65 Sailing, and unusual volume is appearing on rosewood planks and mahogany repair kits ahead of release.",
-   "release": "Rest of November 2026",
-   "evidence": "Unconfirmed: whether the quest consumes planks or repair kits, and the exact release date. Wiki confirms 65 Sailing is required. https://oldschool.runescape.wiki/w/The_Graveyard",
-   "mechanism": "Players short of 65 Sailing may train it, using boats and repair kits. Mahogany repair kits and rosewood planks are Sailing consumables.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Mahogany repair kit",
-     "id": 31973,
-     "limit": 13000,
-     "high_then": 1179,
-     "low_then": 1107
-    },
-    {
-     "name": "Rosewood plank",
-     "id": 31438,
-     "limit": null,
-     "high_then": 4827,
-     "low_then": 4650
-    }
-   ],
-   "substitutes": "Other plank tiers and repair kits serve for training. Sailing XP is also earned from many other sources.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "The volume spike may be early buyers. Wait for the release date and a quest-items list before buying.",
-   "exit_plan": "If prices rise before release, sell into the release-day spike.",
-   "what_would_kill_it": "The quest uses no Sailing consumables, or the volume proves to be noise.",
-   "recheck_when": "The Graveyard release next week, and its patch notes for plank or repair kit consumption",
-   "id": "i33",
-   "status": "dropped",
-   "first_seen": "2026-11-15",
-   "last_reviewed": "2026-11-20",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "keep",
-     "reason": "The 65 Sailing requirement is confirmed, but the Graveyard release date and whether it consumes planks or repair kits are still unannounced."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "keep",
-     "reason": "Sailing 65 requirement is confirmed for the Graveyard. Whether it consumes planks or repair kits remains unannounced."
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "65 Sailing requirement is wiki-confirmed. Whether the quest consumes planks or repair kits is still unknown."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "update",
-     "reason": "The Graveyard is now reported as releasing next week, so this idea moves from a distant check to an imminent one. Consumption of planks or repair kits is still unconfirmed."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "drop",
-     "reason": "Sailing 65 is a confirmed requirement, but plank or repair-kit consumption is still unannounced. A requirement alone does not move prices."
-    }
-   ],
-   "dropped_on": "2026-11-20",
-   "drop_reason": "Sailing 65 is a confirmed requirement, but plank or repair-kit consumption is still unannounced. A requirement alone does not move prices."
-  },
-  {
-   "title": "Zeal unlock lifts Horn of Bran demand",
-   "trigger": "Zeal confirmed as a Piety upgrade unlocked by a tradeable item",
-   "release": "Live since The Fractured Archive, 20 Oct 2026",
-   "evidence": "Fractured Archive guide: Zeal is unlocked by bringing the tradeable Horn of Bran to Camelot Castle, and it adds +5% Attack and Strength to Piety. https://osrstoolkit.com/osrs-fractured-archive-raid-rewards-2026/",
-   "mechanism": "Each melee account needs one Horn of Bran for Zeal, so one-off demand meets a raid-only drop rate of 3/15 uniques, which the group-size scaling changes.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Horn of Bran",
-     "id": 34679,
-     "limit": null,
-     "high_then": 221999999,
-     "low_then": 216000006
-    }
-   ],
-   "substitutes": "None. Zeal has no alternative unlock item.",
-   "confidence": "low",
-   "action": "Buy now",
-   "action_detail": "Check GE price against its launch-week level first. Buy only if it is near or below that level. Keep the buy small because raid supply is elastic.",
-   "exit_plan": "Sell into any spike once Zeal demand clears, or if the price rises past its launch-week level plus about 30%.",
-   "what_would_kill_it": "A Horn of Bran price already elevated since launch, or a patch making Zeal available without the horn.",
-   "recheck_when": "Fractured Archive patch notes or a Horn of Bran price check on the GE",
-   "id": "i35",
-   "status": "dropped",
-   "first_seen": "2026-11-17",
-   "last_reviewed": "2026-11-20",
-   "history": [
-    {
-     "date": "2026-11-17",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "Zeal unlock via Horn of Bran is from a guide, not a Jagex post, and the raid is already live. Keep at low confidence and verify with a GE price check."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "No new Zeal or Horn of Bran information this scan. Thesis stays as it was, but the buy-now call is low confidence."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "drop",
-     "reason": "Horn of Bran unlock belongs to Fractured Archive, released in October, so any Zeal demand is likely priced in. No new catalyst; 'Buy now' was not justified."
-    }
-   ],
-   "dropped_on": "2026-11-20",
-   "drop_reason": "Horn of Bran unlock belongs to Fractured Archive, released in October, so any Zeal demand is likely priced in. No new catalyst; 'Buy now' was not justified."
   },
   {
    "title": "Quest Month supply bag may tie up leather and headless arrows",
@@ -1707,13 +1586,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "update",
-     "reason": "The Chosen Commander lock-in poll runs 1 to 8 Dec, and the flask recipe is now detailed. Throne Room statue repeats are a poll item that may supply the flask's unique component."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -1768,6 +1642,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Gasworks and Robust Flask v6 are still confirmed for The Chosen Commander. Poll 290 results remain unpublished, so the sand and log demand is still unproven."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Gasworks and Robust Flask v6 are still pending. No new Chosen Commander details this scan."
     }
    ]
   },
@@ -2168,15 +2047,10 @@
    "what_would_kill_it": "Low cast counts per clam, or Nature runes being produced in bulk by runecrafting.",
    "recheck_when": "Deep Sea Diving release-date blog with Omnivorous Clam rates",
    "id": "i57",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-03",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Omnivorous Clams are confirmed with Entangle requirements for the Shark-eater Clam. Release is still early 2027, and rune demand is modest, so keep on watch."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -2231,8 +2105,15 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Shark-eater Clam at 83 Thieving with Entangle is confirmed. Clam rates are still unannounced, so the rune demand effect is unmeasured."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "drop",
+     "reason": "Entangle rune use is trivial next to the huge, botted supply of runes. The chance of a real price move is too small."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-20",
+   "drop_reason": "Entangle rune use is trivial next to the huge, botted supply of runes. The chance of a real price move is too small."
   },
   {
    "title": "Diamond Dragon fight lifts antifire potion demand",
@@ -2354,13 +2235,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Jagex confirmed the Tumeken's shadow rework will buff and nerf different uses, with details due Jan or Feb 2027. Direction for the uncharged staff is still unclear."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -2415,6 +2291,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Tumeken's shadow rework is still slated for Jan/Feb 2027 with buffs and nerfs. Specific changes remain unannounced."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "The shadow rework details are still due in Jan/Feb 2027. Nothing new."
     }
    ]
   },
@@ -2582,13 +2463,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining are confirmed with uncut opal, jade and red topaz, and the poll passed. Supply rises when the expansion lands, so avoiding holding remains right."
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -2643,6 +2519,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining are confirmed. The poll passed and the release is still pending, so the supply-up call holds."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks are still confirmed for the Diving expansion. Rates are still unknown."
     }
    ]
   },
@@ -2914,13 +2795,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
-    {
-     "date": "2026-12-08",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-12-09",
      "verdict": "keep",
@@ -2975,6 +2851,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "The Chosen Commander poll proposal on campfire run energy by log tier is still unconfirmed. Poll results remain unpublished, so the idea stays open."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "The campfire proposal has no published poll result. Still a low-confidence watch."
     }
    ]
   },
@@ -3004,7 +2885,7 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
     {
      "date": "2026-12-09",
@@ -3060,6 +2941,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "The true Soul Altar needing 90 Runecraft for soul runes is still listed as passed for Spring 2027. The Menaphos release date is unchanged."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "The Menaphos Soul Altar is still listed for Spring 2027. No new details."
     }
    ]
   },
@@ -3364,7 +3250,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
     {
      "date": "2026-12-13",
@@ -3400,6 +3286,11 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "Soul talisman and soul tiara crafting are still listed for Menaphos. Tiara demand remains unquantified, so confidence stays low."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "Soul tiara crafting is still on the Menaphos list. No new details."
     }
    ]
   },
@@ -3522,9 +3413,9 @@
    "what_would_kill_it": "Upgrade rewards cut from the poll or the King Horror component is common.",
    "recheck_when": "King Horror drop table and reward poll",
    "id": "i77",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
     {
      "date": "2026-12-18",
@@ -3535,14 +3426,21 @@
      "date": "2026-12-19",
      "verdict": "update",
      "reason": "King Horror's Hexwood staff and icon are confirmed on the wiki. The blog's Slayer-equipment upgrade is confirmed but the staff link is not yet verified."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "drop",
+     "reason": "The Dec 17 blog confirms the Hexwood staff upgrades the Slayer's staff using a King Horror component. But the Slayer's staff is sold by Slayer Masters, so supply is elastic and the upside is capped. The component is not yet tradeable."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-20",
+   "drop_reason": "The Dec 17 blog confirms the Hexwood staff upgrades the Slayer's staff using a King Horror component. But the Slayer's staff is sold by Slayer Masters, so supply is elastic and the upside is capped. The component is not yet tradeable."
   },
   {
    "title": "Prismatic amulet from Diamond Dragon component",
    "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Diamond Dragon proposed rewards are the Prismatic amulet and Tome of wind for elemental spell users. Elemental amulet combination not confirmed. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
+   "evidence": "Dec 17 blog: Prismatic amulet gives +12 Magic accuracy and +3 elemental max hit, replacing the Elemental amulet's +2. Unconfirmed: whether the Elemental amulet is consumed. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
    "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
    "direction": "up",
    "items": [
@@ -3564,11 +3462,11 @@
    "action_detail": "Watch the amulet reward poll and any Elemental amulet changes. Only buy if the nerf is not proposed.",
    "exit_plan": "Sell within weeks of release if the boss component proves easy to farm.",
    "what_would_kill_it": "Elemental amulet nerf or a high Diamond Dragon drop rate.",
-   "recheck_when": "Dungeons of Gielinor reward poll and Elemental amulet balance blog",
+   "recheck_when": "Dungeons of Gielinor reward poll with Prismatic amulet recipe",
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
     {
      "date": "2026-12-18",
@@ -3579,6 +3477,11 @@
      "date": "2026-12-19",
      "verdict": "update",
      "reason": "The wiki and press confirm the Diamond Dragon proposes Prismatic amulet and Tome of wind for elemental spell users. The Elemental amulet combination is not confirmed."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "update",
+     "reason": "The blog confirms the Prismatic amulet is a stronger replacement for the Elemental amulet's bonus. Third-party sites say it upgrades the Elemental amulet, but Jagex hasn't confirmed the recipe."
     }
    ]
   },
@@ -3608,7 +3511,7 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-19",
+   "last_reviewed": "2026-12-20",
    "history": [
     {
      "date": "2026-12-18",
@@ -3619,9 +3522,70 @@
      "date": "2026-12-19",
      "verdict": "keep",
      "reason": "The Gemstone Dragon Slayer task is still a proposal, and sapphire, emerald and ruby dragons remain planned. Antifire demand is unchanged."
+    },
+    {
+     "date": "2026-12-20",
+     "verdict": "keep",
+     "reason": "The gem dragon Slayer task is still unconfirmed in detail, including whether the dragons breathe fire. Keep as a low-confidence watch."
+    }
+   ]
+  },
+  {
+   "title": "Christmas 2026 event floods partyhats and crackers",
+   "trigger": "Christmas event 'A Change of Claus' hands every completing account noted rares",
+   "release": "Live since 16 Dec 2026; ends 13 Jan 2027",
+   "evidence": "Wiki lists rewards of two of each colour of noted partyhat, two noted Santa hats and two noted Christmas crackers per completion. https://oldschool.runescape.wiki/w/2026_Christmas_event",
+   "mechanism": "Every finisher adds noted rares to supply, and some will be sold. Supply keeps growing until Jan 13.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Santa hat",
+     "id": 1050,
+     "limit": 5,
+     "high_then": 20699,
+     "low_then": 20997
+    },
+    {
+     "name": "Christmas cracker",
+     "id": 962,
+     "limit": 4,
+     "high_then": 50000,
+     "low_then": 33612
+    },
+    {
+     "name": "Red partyhat",
+     "id": 1038,
+     "limit": 5,
+     "high_then": 9885,
+     "low_then": 7000
+    },
+    {
+     "name": "Blue partyhat",
+     "id": 1042,
+     "limit": 5,
+     "high_then": 12661,
+     "low_then": 11565
+    }
+   ],
+   "substitutes": "Other partyhat colours trade similarly. Holders may hold and not sell, which would blunt the drop. Some of the dip may already be priced in after 4 days.",
+   "confidence": "medium",
+   "action": "Sell if holding",
+   "action_detail": "Sell inventory into any bounce now. Don't buy the dip until the event ends and sell pressure fades after Jan 13.",
+   "exit_plan": "Re-enter after Jan 13 once new supply stops and prices stabilise.",
+   "what_would_kill_it": "Reward is account-locked or needs long playtime so few rares reach the market, or prices already crashed and recovered.",
+   "recheck_when": "Live GE prices and any Christmas hotfix",
+   "id": "i80",
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_reviewed": "2026-12-20",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "verdict": "new",
+     "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-19T08:26+00:00"
+ "updated": "2026-12-20T11:41+00:00"
 }

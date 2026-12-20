@@ -1432,6 +1432,42 @@
      "low_then": 19534
     }
    ]
+  },
+  {
+   "date": "2026-12-20T11:41+00:00",
+   "title": "Christmas 2026 event floods partyhats and crackers",
+   "idea": "i80",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Santa hat",
+     "id": 1050,
+     "limit": 5,
+     "high_then": 20699,
+     "low_then": 20997
+    },
+    {
+     "name": "Christmas cracker",
+     "id": 962,
+     "limit": 4,
+     "high_then": 50000,
+     "low_then": 33612
+    },
+    {
+     "name": "Red partyhat",
+     "id": 1038,
+     "limit": 5,
+     "high_then": 9885,
+     "low_then": 7000
+    },
+    {
+     "name": "Blue partyhat",
+     "id": 1042,
+     "limit": 5,
+     "high_then": 12661,
+     "low_then": 11565
+    }
+   ]
   }
  ]
 }
