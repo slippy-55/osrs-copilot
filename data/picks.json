@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T11:41+00:00",
- "mode": "deep",
- "model": "claude-sonnet-5-5",
+ "generated": "2026-12-21T12:11+00:00",
+ "mode": "quick",
+ "model": "claude-haiku-5-5",
  "theses": [
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -40,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "update",
-     "reason": "Irit seed is not in the confirmed underwater patch list (Spirit Tree, Celastrus, Mushroom, Hardwood). Swapped in Spirit seed, which the confirmed patch supports."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -99,10 +94,15 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Underwater patches are still confirmed for the Jan 2027 Diving expansion. Seed quantities and patch rates are still unknown."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Underwater farming patches remain in the Deep Sea Diving proposal with the Spirit Tree, Celastrus, Mushroom and Hardwood patches. No release date or seed-demand data has changed."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-20"
+   "last_reviewed": "2026-12-21"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -137,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Jewellery activity and courier banking are confirmed. Release is still early 2027 and rates are unannounced."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -198,6 +193,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Silver and gold rocks plus the jewellery courier are still confirmed for January. Mining rates are still unannounced."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Silver and gold rocks and the jewellery courier are still in the proposal. Mining rates remain unannounced, so the bar and ore supply thesis stays low confidence."
     }
    ]
   },
@@ -234,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are confirmed. Respawn and yield are still unknown."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Precious gem rocks are still confirmed and the poll passed. The Diving expansion is due in January, so there is still time to watch for yields."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining still give uncut sapphires, emeralds, rubies and diamonds. Respawn and yield are still unannounced."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Chosen Commander lock-in poll runs to 8 Dec, so the Flask and Gasworks demand thesis is still pending."
-    },
     {
      "date": "2026-12-10",
      "verdict": "update",
@@ -392,6 +387,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Gasworks and Robust Flask v6 are still pending. No new Chosen Commander details this scan."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "The Chosen Commander is still unreleased and Gasworks is still proposed. The poll 290 flask result has not appeared, so the thesis is unchanged."
     }
    ]
   },
@@ -421,13 +421,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Tumeken's shadow rework is confirmed for Jan/Feb 2027, with buffs and nerfs in different uses. Direction is still unclear."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "The shadow rework details are still due in Jan/Feb 2027. Nothing new."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "No new Tumeken's shadow rework information was found this scan. The rework is still expected in early 2027, so the watch stays open."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks (75 Mining) are confirmed with opal, jade and red topaz outputs. Poll passed."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Exotic gem rocks are still confirmed for the Diving expansion. Rates are still unknown."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining remain in the proposal, giving uncut opal, jade and red topaz. The rates are still unannounced."
     }
    ]
   },
@@ -622,13 +622,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "keep",
-     "reason": "Campfire upgrades are poll-stage and use logs at the required Firemaking level. No release date yet."
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -683,6 +678,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "The campfire proposal has no published poll result. Still a low-confidence watch."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Chosen Commander campfire poll results are still unpublished, so the log-tier demand idea is unchanged. It stays a low-confidence watch."
     }
    ]
   },
@@ -712,13 +712,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
-    {
-     "date": "2026-12-09",
-     "verdict": "new",
-     "reason": "First raised"
-    },
     {
      "date": "2026-12-10",
      "verdict": "keep",
@@ -773,6 +768,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "The Menaphos Soul Altar is still listed for Spring 2027. No new details."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Menaphos and the true Soul Altar remain on the spring 2027 schedule with soul runes at 90 Runecraft. No release date or Vault rates have been published."
     }
    ]
   },
@@ -802,7 +802,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
     {
      "date": "2026-12-13",
@@ -843,6 +843,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "Soul tiara crafting is still on the Menaphos list. No new details."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "keep",
+     "reason": "Soul tiara crafting is still listed for the true Soul Altar. The tiara demand effect is small and unquantified, so confidence stays low."
     }
    ]
   },
@@ -850,7 +855,7 @@
    "title": "Prismatic amulet from Diamond Dragon component",
    "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dec 17 blog: Prismatic amulet gives +12 Magic accuracy and +3 elemental max hit, replacing the Elemental amulet's +2. Unconfirmed: whether the Elemental amulet is consumed. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
+   "evidence": "Dungeons blog lists Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. Stats and Elemental amulet recipe still unverified. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
    "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
    "direction": "up",
    "items": [
@@ -876,7 +881,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
     {
      "date": "2026-12-18",
@@ -892,6 +897,11 @@
      "date": "2026-12-20",
      "verdict": "update",
      "reason": "The blog confirms the Prismatic amulet is a stronger replacement for the Elemental amulet's bonus. Third-party sites say it upgrades the Elemental amulet, but Jagex hasn't confirmed the recipe."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "update",
+     "reason": "The Dungeons blog confirms Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. The stat figures and Elemental amulet consumption are still unverified."
     }
    ]
   },
@@ -899,7 +909,7 @@
    "title": "Super antifire potions for gem dragon Slayer task",
    "trigger": "Gemstone Dragons Slayer task and new dragon bosses",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Wiki poll summary says Dungeons of Gielinor includes a Gemstone Dragons Slayer task. Sapphire, emerald, ruby and diamond dragons are confirmed in Varlamore. https://oldschool.runescape.wiki/w/Update:RuneFest_2026_Summit_Overview",
+   "evidence": "Upcoming updates lists a new Slayer task for gem dragons in general, plus sapphire, emerald and ruby dragons in Dungeons of Gielinor. https://oldschool.runescape.wiki/w/Upcoming_updates",
    "mechanism": "A new dragon Slayer task and bosses increases the number of fights that need antifire protection, lifting demand for antifire potions.",
    "direction": "up",
    "items": [
@@ -921,7 +931,7 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
     {
      "date": "2026-12-18",
@@ -937,6 +947,11 @@
      "date": "2026-12-20",
      "verdict": "keep",
      "reason": "The gem dragon Slayer task is still unconfirmed in detail, including whether the dragons breathe fire. Keep as a low-confidence watch."
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "update",
+     "reason": "The wiki upcoming updates page confirms a new Slayer task for gem dragons in general, which supports the antifire demand thesis. Release date is still unannounced."
     }
    ]
   },
@@ -944,7 +959,7 @@
    "title": "Christmas 2026 event floods partyhats and crackers",
    "trigger": "Christmas event 'A Change of Claus' hands every completing account noted rares",
    "release": "Live since 16 Dec 2026; ends 13 Jan 2027",
-   "evidence": "Wiki lists rewards of two of each colour of noted partyhat, two noted Santa hats and two noted Christmas crackers per completion. https://oldschool.runescape.wiki/w/2026_Christmas_event",
+   "evidence": "Event runs 16 Dec 2026 to 13 Jan 2027. Wiki lists two of each colour of noted partyhat, two noted Santa hats and two noted Christmas crackers. https://oldschool.runescape.wiki/w/2026_Christmas_event",
    "mechanism": "Every finisher adds noted rares to supply, and some will be sold. Supply keeps growing until Jan 13.",
    "direction": "down",
    "items": [
@@ -987,12 +1002,17 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-20",
+   "last_reviewed": "2026-12-21",
    "history": [
     {
      "date": "2026-12-20",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-21",
+     "verdict": "update",
+     "reason": "The event is confirmed for 16 Dec 2026 to 13 Jan 2027, with partyhats, Santa hats and crackers as rewards. Wiki wording on partyhat count varies, so supply size is uncertain."
     }
    ]
   }
