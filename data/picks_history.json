@@ -1468,6 +1468,43 @@
      "low_then": 11565
     }
    ]
+  },
+  {
+   "date": "2026-12-22T09:52+00:00",
+   "title": "Salarin rework adds law and nature rune supply",
+   "idea": "i81",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Law rune",
+     "id": 563,
+     "limit": 18000,
+     "high_then": 117,
+     "low_then": 115
+    },
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 136,
+     "low_then": 135
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22T09:52+00:00",
+   "title": "Zanik's crossbow could undercut Dorgeshuun crossbow",
+   "idea": "i82",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Dorgeshuun crossbow",
+     "id": 8880,
+     "limit": 70,
+     "high_then": 2871,
+     "low_then": 2703
+    }
+   ]
   }
  ]
 }

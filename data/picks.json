@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:11+00:00",
+ "generated": "2026-12-22T09:52+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -40,11 +40,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Underwater Celastrus, mushroom and hardwood patches are still only poll-stage with an early 2027 target. No new farming detail has been published, so the thesis stands as a low-confidence watch."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -99,16 +94,21 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Underwater farming patches remain in the Deep Sea Diving proposal with the Spirit Tree, Celastrus, Mushroom and Hardwood patches. No release date or seed-demand data has changed."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Wiki schedule still lists underwater farming patches under Early 2027 (January), with the poll passed. No new patch details yet, so the Watch stands."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-21"
+   "last_reviewed": "2026-12-22"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
    "trigger": "Deep Sea Diving jewellery production sites with faster-respawn gold and silver rocks and vent furnaces",
    "release": "Early 2027",
-   "evidence": "Blog confirms silver and gold rocks plus a courier that banks smelted jewellery. Wiki schedule: poll passed Nov 16, release Early 2027. Rates unannounced. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
+   "evidence": "Blog confirms silver and gold rocks and a Mermaid courier banking smelted jewellery. Poll passed; wiki places release in January 2027. Rates unannounced. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1",
    "mechanism": "A faster, semi-automated source of gold and silver and of cut jewellery raises supply and lowers prices.",
    "direction": "down",
    "items": [
@@ -137,13 +137,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Jewellery sites and the courier banking feature are still poll-stage with an early 2027 target. Mining rates remain unannounced, so the thesis is unchanged."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -198,6 +193,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Silver and gold rocks and the jewellery courier are still in the proposal. Mining rates remain unannounced, so the bar and ore supply thesis stays low confidence."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "update",
+     "reason": "Wiki schedule confirms the poll passed and release sits in Early 2027. Mining rates and jewellery XP remain unannounced. Evidence link was truncated, so it is corrected here."
     }
    ]
   },
@@ -234,13 +234,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still unreleased. The Deep Sea Diving poll passed but gives no respawn or yield numbers."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -295,6 +290,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining still give uncut sapphires, emeralds, rubies and diamonds. Respawn and yield are still unannounced."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Precious gem rocks (65 Mining) still appear in the blog and the poll passed. Respawn rates and yields remain unannounced."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "update",
-     "reason": "Chosen Commander lock-in poll (ID 290) ran 1–8 Dec with 10 questions. Robust Flask v6 and Gasworks still await results and a release date."
-    },
     {
      "date": "2026-12-11",
      "verdict": "update",
@@ -392,6 +387,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "The Chosen Commander is still unreleased and Gasworks is still proposed. The poll 290 flask result has not appeared, so the thesis is unchanged."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Gasworks and Robust Flask v6 are still verified only through the poll blog. Poll 290 results are not yet published."
     }
    ]
   },
@@ -421,13 +421,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "The November Gazette still says the Tumeken's shadow rework details come in Jan/Feb 2027. Direction stays uncertain because it buffs some uses and nerfs others."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "No new Tumeken's shadow rework information was found this scan. The rework is still expected in early 2027, so the watch stays open."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "No new Tumeken's shadow detail was found. The rework is still slated for Jan/Feb 2027, so the Watch stands at low confidence."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining are still poll-stage. The supply risk to opal, jade and red topaz remains the same, so holding stays a bad idea."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining remain in the proposal, giving uncut opal, jade and red topaz. The rates are still unannounced."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks (75 Mining) giving opal, jade and red topaz remain in the blog and wiki. Supply-up thesis unchanged."
     }
    ]
   },
@@ -622,13 +622,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Campfire upgrades still use five logs of the matching Firemaking level. The post-quest poll is not yet resolved, so the higher-tier log demand thesis is unchanged."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -683,6 +678,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Chosen Commander campfire poll results are still unpublished, so the log-tier demand idea is unchanged. It stays a low-confidence watch."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Campfire log scaling is still only a poll proposal. Results remain unpublished, so the thesis stays a low-confidence Watch."
     }
    ]
   },
@@ -712,13 +712,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
-    {
-     "date": "2026-12-10",
-     "verdict": "keep",
-     "reason": "Menaphos is still listed as passed for spring 2027. The 90 Runecraft soul rune route is wiki-confirmed, but its release and rates are not yet detailed."
-    },
     {
      "date": "2026-12-11",
      "verdict": "keep",
@@ -773,6 +768,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Menaphos and the true Soul Altar remain on the spring 2027 schedule with soul runes at 90 Runecraft. No release date or Vault rates have been published."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Wiki still says the true Soul Altar needs 90 Runecraft for soul runes, and Menaphos is listed as passed for Spring 2027. Access gating keeps supply modest."
     }
    ]
   },
@@ -802,7 +802,7 @@
    "id": "i74",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
     {
      "date": "2026-12-13",
@@ -848,6 +848,11 @@
      "date": "2026-12-21",
      "verdict": "keep",
      "reason": "Soul tiara crafting is still listed for the true Soul Altar. The tiara demand effect is small and unquantified, so confidence stays low."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Wiki still lists soul tiara crafting alongside the Menaphos soul altar. No release detail yet, so it stays a low-confidence Watch."
     }
    ]
   },
@@ -855,7 +860,7 @@
    "title": "Prismatic amulet from Diamond Dragon component",
    "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Dungeons blog lists Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. Stats and Elemental amulet recipe still unverified. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
+   "evidence": "Dec 17 rewards blog is pre-poll feedback and lists Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. Stats and Elemental amulet recipe unverified. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
    "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
    "direction": "up",
    "items": [
@@ -881,7 +886,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
     {
      "date": "2026-12-18",
@@ -902,6 +907,11 @@
      "date": "2026-12-21",
      "verdict": "update",
      "reason": "The Dungeons blog confirms Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. The stat figures and Elemental amulet consumption are still unverified."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "update",
+     "reason": "The Dec 17 rewards blog is explicitly pre-poll feedback. Prismatic amulet is a proposed reward only, and the stats and Elemental amulet recipe remain unverified."
     }
    ]
   },
@@ -931,7 +941,7 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
     {
      "date": "2026-12-18",
@@ -952,6 +962,11 @@
      "date": "2026-12-21",
      "verdict": "update",
      "reason": "The wiki upcoming updates page confirms a new Slayer task for gem dragons in general, which supports the antifire demand thesis. Release date is still unannounced."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "keep",
+     "reason": "Wiki still lists a new Slayer task for gem dragons in general and sapphire, emerald and ruby dragons in Dungeons of Gielinor. Task release is unannounced."
     }
    ]
   },
@@ -959,7 +974,7 @@
    "title": "Christmas 2026 event floods partyhats and crackers",
    "trigger": "Christmas event 'A Change of Claus' hands every completing account noted rares",
    "release": "Live since 16 Dec 2026; ends 13 Jan 2027",
-   "evidence": "Event runs 16 Dec 2026 to 13 Jan 2027. Wiki lists two of each colour of noted partyhat, two noted Santa hats and two noted Christmas crackers. https://oldschool.runescape.wiki/w/2026_Christmas_event",
+   "evidence": "Event live from 16 Dec 2026; most sites say it ends 13 Jan 2027, though one wiki lists 3 Jan. Wiki lists noted partyhats, Santa hats and Christmas crackers as rewards. https://oldschool.runescape.wiki/w/2026_Christmas_event",
    "mechanism": "Every finisher adds noted rares to supply, and some will be sold. Supply keeps growing until Jan 13.",
    "direction": "down",
    "items": [
@@ -1002,7 +1017,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-21",
+   "last_reviewed": "2026-12-22",
    "history": [
     {
      "date": "2026-12-20",
@@ -1013,6 +1028,88 @@
      "date": "2026-12-21",
      "verdict": "update",
      "reason": "The event is confirmed for 16 Dec 2026 to 13 Jan 2027, with partyhats, Santa hats and crackers as rewards. Wiki wording on partyhat count varies, so supply size is uncertain."
+    },
+    {
+     "date": "2026-12-22",
+     "verdict": "update",
+     "reason": "Event is live. Sources disagree on the end date: osrstoolkit and Bloxodes say 13 Jan 2027, while the RuneScape Wiki lists 3 Jan 2027. Partyhat and cracker rewards are already in circulation."
+    }
+   ]
+  },
+  {
+   "title": "Salarin rework adds law and nature rune supply",
+   "trigger": "Dungeons of Gielinor Salarin the Twisted rework",
+   "release": "Spring 2027",
+   "evidence": "Unconfirmed: wiki says Salarin's reworked drop table adds herbs, seeds, law runes and nature runes. Drop rates unannounced. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "Extra law and nature rune drops add supply to a high-volume rune market, pushing prices down modestly.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Law rune",
+     "id": 563,
+     "limit": 18000,
+     "high_then": 117,
+     "low_then": 115
+    },
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 136,
+     "low_then": 135
+    }
+   ],
+   "substitutes": "Many existing rune sources (Abyssal demons, bulk buyers). Salarin is a small share of total supply.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Watch for the Salarin rework blog with drop rates. Only act if the expected extra supply is large relative to current daily volume.",
+   "exit_plan": "Drop if rates are small or the rework slips beyond Spring 2027.",
+   "what_would_kill_it": "Rune supply is already huge, so the drop is likely too small to move price.",
+   "recheck_when": "Dungeons of Gielinor poll results or Salarin rework blog with drop tables",
+   "id": "i81",
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_reviewed": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "verdict": "new",
+     "reason": "First raised"
+    }
+   ]
+  },
+  {
+   "title": "Zanik's crossbow could undercut Dorgeshuun crossbow",
+   "trigger": "The Chosen Commander quest release",
+   "release": "January 2027 (Early 2027 schedule)",
+   "evidence": "Unconfirmed: wiki says Zanik's Modified Crossbow has a stronger defence-draining special than the Dorgeshuun crossbow. Trade status of both still needs checking. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "A stronger reward crossbow could reduce demand for the older Dorgeshuun crossbow if both are tradeable.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Dorgeshuun crossbow",
+     "id": 8880,
+     "limit": 70,
+     "high_then": 2871,
+     "low_then": 2703
+    }
+   ],
+   "substitutes": "Other crossbows and the Dorgeshuun crossbow's niche use cases. Upgrade may matter only to niche players.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Confirm trade status and Zanik's stats at release. Avoid acting until the quest is out and the reward is confirmed tradeable.",
+   "exit_plan": "Drop if Zanik's crossbow is untradeable or the Dorgeshuun crossbow is not on the GE.",
+   "what_would_kill_it": "Zanik's crossbow is bound or niche, so no demand shift.",
+   "recheck_when": "The Chosen Commander release blog and quest reward details",
+   "id": "i82",
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_reviewed": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "verdict": "new",
+     "reason": "First raised"
     }
    ]
   }
