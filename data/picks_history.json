@@ -1505,6 +1505,21 @@
      "low_then": 2703
     }
    ]
+  },
+  {
+   "date": "2026-12-23T09:36+00:00",
+   "title": "Kroakar's tradeable Ring of Leaping eases run-energy demand for early players",
+   "idea": "i83",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 2148,
+     "low_then": 2041
+    }
+   ]
   }
  ]
 }

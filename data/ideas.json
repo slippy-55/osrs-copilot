@@ -1,5 +1,5 @@
 {
- "next": 83,
+ "next": 84,
  "ideas": [
   {
    "title": "Graveyard marks flood amylase and stamina",
@@ -138,11 +138,6 @@
    ],
    "history": [
     {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Underwater farming patches are still announced for early 2027 with no date. Seed demand thesis unchanged."
-    },
-    {
      "date": "2026-12-12",
      "verdict": "keep",
      "reason": "Underwater farming patches are still listed for early 2027 with no release date. Seed supply effect remains unpriced and unannounced in detail."
@@ -196,10 +191,15 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Wiki schedule still lists underwater farming patches under Early 2027 (January), with the poll passed. No new patch details yet, so the Watch stands."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Diving expansion poll passed and the wiki still lists early 2027 with the underwater farming patches. No new date or seed rates announced."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-22"
+   "last_reviewed": "2026-12-23"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -321,13 +321,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Underwater jewellery is still poll-passed for early 2027, with mining rates unannounced. Thesis unchanged."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -382,6 +377,11 @@
      "date": "2026-12-22",
      "verdict": "update",
      "reason": "Wiki schedule confirms the poll passed and release sits in Early 2027. Mining rates and jewellery XP remain unannounced. Evidence link was truncated, so it is corrected here."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Jewellery activity is still unpriced. Release is still listed for January 2027 and mining and jewellery rates are not yet published."
     }
    ]
   },
@@ -418,13 +418,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Precious gem rock details are unchanged. Yield and respawn rates still unannounced."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -479,6 +474,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Precious gem rocks (65 Mining) still appear in the blog and the poll passed. Respawn rates and yields remain unannounced."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Precious gem rocks and their 65 Mining requirement are still the confirmed details. Yield and respawn rates remain unannounced."
     }
    ]
   },
@@ -656,65 +656,6 @@
    ],
    "dropped_on": "2026-11-22",
    "drop_reason": "Week 3 lowered the duo unique chance to 1/17, which trims supply. That contradicts the down thesis, which was never well founded."
-  },
-  {
-   "title": "Quest Month supply bag may tie up leather and headless arrows",
-   "trigger": "Birds and the Wasps supply bag purchase unlocked by quest-made items",
-   "release": "Live since 11 Nov 2026 (Quest Month Week Two)",
-   "evidence": "Unconfirmed: which items the supply bag requires and whether it consumes leather or headless arrows. Wiki lists bag contents as coins plus darts, arrowheads, headless arrows and leather. https://oldschool.runescape.wiki/w/Update:Quest_Month:_Week_Two_%26_TFA_Changes",
-   "mechanism": "If the bag is bought with quest-made items, demand for the bag's supply materials may rise slightly, but only if the bag draws on the market.",
-   "direction": "up",
-   "items": [
-    {
-     "name": "Leather",
-     "id": 1741,
-     "limit": 13000,
-     "high_then": 175,
-     "low_then": 160
-    },
-    {
-     "name": "Headless arrow",
-     "id": 53,
-     "limit": 11000,
-     "high_then": 11,
-     "low_then": 10
-    }
-   ],
-   "substitutes": "Many low-level supplies with similar uses.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Do nothing until the supply bag's purchase requirements are published on the Wiki. Expect small demand effects at most.",
-   "exit_plan": "No position planned. Drop the idea if the requirement uses no market-tradeable items.",
-   "what_would_kill_it": "Bag requirements that use only untradeable or quest-only items.",
-   "recheck_when": "Birds and the Wasps Wiki page or a Quest Month week three post",
-   "id": "i36",
-   "status": "dropped",
-   "first_seen": "2026-11-17",
-   "last_reviewed": "2026-11-20",
-   "history": [
-    {
-     "date": "2026-11-17",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "Quest Month supply bag contents are wiki-listed, but whether it consumes leather or headless arrows is still unconfirmed."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "keep",
-     "reason": "Week 3 quests were named, but the Quest Month supply bag's contents and whether it consumes leather or headless arrows remain unconfirmed."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "drop",
-     "reason": "Quest Month supply bag contents and whether it consumes leather or headless arrows remain unconfirmed. No basis to hold the thesis."
-    }
-   ],
-   "dropped_on": "2026-11-20",
-   "drop_reason": "Quest Month supply bag contents and whether it consumes leather or headless arrows remain unconfirmed. No basis to hold the thesis."
   },
   {
    "title": "Menaphos true Soul Altar may add soul rune supply",
@@ -1586,13 +1527,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "update",
-     "reason": "The Robust Flask v6 requirements are now confirmed. The Chosen Commander poll closed 8 Dec, and I found no published results yet."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -1647,6 +1583,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Gasworks and Robust Flask v6 are still verified only through the poll blog. Poll 290 results are not yet published."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Gasworks and Robust Flask v6 remain confirmed. Poll 290 flask result is still unpublished, so the thesis stays open."
     }
    ]
   },
@@ -2235,13 +2176,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "The Tumeken's shadow rework is still due Jan or Feb 2027 with no detail. Thesis still depends on that blog."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -2296,6 +2232,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "No new Tumeken's shadow detail was found. The rework is still slated for Jan/Feb 2027, so the Watch stands at low confidence."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Tumeken's shadow rework is still slated for Jan/Feb 2027 with no new details. Thesis remains low confidence."
     }
    ]
   },
@@ -2463,13 +2404,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks (75 Mining) are confirmed for opal, jade and red topaz. Still poll-stage, so supply has not arrived."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -2524,6 +2460,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Exotic gem rocks (75 Mining) giving opal, jade and red topaz remain in the blog and wiki. Supply-up thesis unchanged."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Exotic gem rock details are unchanged. Opal, jade and red topaz supply plan is still only a proposal awaiting release-date detail."
     }
    ]
   },
@@ -2795,13 +2736,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Campfires are still poll-stage. Log upgrade mechanics remain tied to the Chosen Commander poll result."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -2856,6 +2792,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Campfire log scaling is still only a poll proposal. Results remain unpublished, so the thesis stays a low-confidence Watch."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Campfire log-tier scaling is still only a poll proposal. No results have been published, so it stays a low-confidence watch."
     }
    ]
   },
@@ -2885,13 +2826,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
-    {
-     "date": "2026-12-11",
-     "verdict": "keep",
-     "reason": "Menaphos is passed for spring 2027, and the true Soul Altar still needs 90 Runecraft. Soul rune supply thesis unchanged."
-    },
     {
      "date": "2026-12-12",
      "verdict": "keep",
@@ -2946,6 +2882,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Wiki still says the true Soul Altar needs 90 Runecraft for soul runes, and Menaphos is listed as passed for Spring 2027. Access gating keeps supply modest."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "True Soul Altar 90 Runecraft requirement is still listed for Menaphos. Release date and Vault rates remain unannounced."
     }
    ]
   },
@@ -3248,9 +3189,9 @@
    "what_would_kill_it": "Soul tiaras don't use a plain tiara, or XP is low.",
    "recheck_when": "Menaphos release blog or Soul Altar wiki page",
    "id": "i74",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-13",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-13",
@@ -3301,8 +3242,15 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Wiki still lists soul tiara crafting alongside the Menaphos soul altar. No release detail yet, so it stays a low-confidence Watch."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "drop",
+     "reason": "Item named only as generic Tiara, which is not a tradeable item name. Soul tiara itself is unnamed, so the idea has no verifiable item to trade."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-23",
+   "drop_reason": "Item named only as generic Tiara, which is not a tradeable item name. Soul tiara itself is unnamed, so the idea has no verifiable item to trade."
   },
   {
    "title": "Mining and Smithing rework may reprice ores and bars",
@@ -3476,7 +3424,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-18",
@@ -3502,6 +3450,11 @@
      "date": "2026-12-22",
      "verdict": "update",
      "reason": "The Dec 17 rewards blog is explicitly pre-poll feedback. Prismatic amulet is a proposed reward only, and the stats and Elemental amulet recipe remain unverified."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Prismatic amulet is still a proposed Diamond Dragon reward and the reward blog is pre-poll feedback. Recipe and stats remain unverified."
     }
    ]
   },
@@ -3531,7 +3484,7 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-18",
@@ -3557,6 +3510,11 @@
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Wiki still lists a new Slayer task for gem dragons in general and sapphire, emerald and ruby dragons in Dungeons of Gielinor. Task release is unannounced."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Gem dragon Slayer task and sapphire, emerald and ruby dragons are still confirmed as planned. Task details are unannounced."
     }
    ]
   },
@@ -3607,7 +3565,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-20",
@@ -3623,6 +3581,11 @@
      "date": "2026-12-22",
      "verdict": "update",
      "reason": "Event is live. Sources disagree on the end date: osrstoolkit and Bloxodes say 13 Jan 2027, while the RuneScape Wiki lists 3 Jan 2027. Partyhat and cracker rewards are already in circulation."
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Christmas event is live and partyhats, crackers and Santa hats remain listed rewards. Event end date still varies by source."
     }
    ]
   },
@@ -3659,12 +3622,17 @@
    "id": "i81",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Salarin rework drop table with law and nature runes remains an unconfirmed wiki claim. Drop rates still unannounced."
     }
    ]
   },
@@ -3694,15 +3662,55 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-22",
+   "last_reviewed": "2026-12-23",
    "history": [
     {
      "date": "2026-12-22",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-23",
+     "verdict": "keep",
+     "reason": "Zanik's crossbow special is still unconfirmed against the Dorgeshuun crossbow. Trade status of both still needs checking."
+    }
+   ]
+  },
+  {
+   "title": "Kroakar's tradeable Ring of Leaping eases run-energy demand for early players",
+   "trigger": "Dungeons of Gielinor rewards blog and poll results confirming the Ring of Leaping drop",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Wiki: Kroakar's proposed reward is the tradeable Ring of Leaping, which cuts carried weight and boosts run energy regen. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
+   "mechanism": "A no-requirement ring that adds run-energy regen and weight reduction could replace stamina potions for early accounts, cutting their demand. Supply from Kroakar also adds to ring stock.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Stamina potion(4)",
+     "id": 12625,
+     "limit": 2000,
+     "high_then": 2148,
+     "low_then": 2041
+    }
+   ],
+   "substitutes": "Stamina potions remain the main run-energy option. Ring of Endurance is late-game and not a direct early substitute.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the reward poll and Kroakar drop-rate details. Do not trade on the proposal alone; re-check Stamina potion(4) volume in the spring.",
+   "exit_plan": "Exit any short if Stamina potion(4) volume rises before release.",
+   "what_would_kill_it": "Ring is changed to a non-tradeable reward, or Kroakar drop rates are very low.",
+   "recheck_when": "Dungeons of Gielinor reward poll results or Kroakar boss blog",
+   "id": "i83",
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_reviewed": "2026-12-23",
+   "history": [
+    {
+     "date": "2026-12-23",
      "verdict": "new",
      "reason": "First raised"
     }
    ]
   }
  ],
- "updated": "2026-12-22T09:52+00:00"
+ "updated": "2026-12-23T09:36+00:00"
 }
