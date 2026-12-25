@@ -1520,6 +1520,21 @@
      "low_then": 2041
     }
    ]
+  },
+  {
+   "date": "2026-12-25T09:55+00:00",
+   "title": "Gem dragon mid-game drops add dragon bone supply",
+   "idea": "i84",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Dragon bones",
+     "id": 536,
+     "limit": 7500,
+     "high_then": 3821,
+     "low_then": 3791
+    }
+   ]
   }
  ]
 }
