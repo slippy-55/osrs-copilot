@@ -131,11 +131,6 @@
    ],
    "history": [
     {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Underwater farming patches are still confirmed for early 2027 on the Deep Sea Diving blog. No release date or seed yield detail has appeared yet."
-    },
-    {
      "date": "2026-12-15",
      "verdict": "keep",
      "reason": "Underwater farming patches are still unconfirmed for date. Jagex has not given a release date; the wiki's early 2027 is wiki-only."
@@ -189,10 +184,15 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Blog and wiki still confirm the underwater Spirit tree, Celastrus, Bittercap and Hardwood patches. Release timing is still unconfirmed, so it stays Watch."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Jagex blog still lists underwater Spirit tree, Celastrus, Bittercap and Hardwood patches, with no Irit patch. Wiki still places the expansion in early 2027."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-25"
+   "last_reviewed": "2026-12-26"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -314,13 +314,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Underwater jewellery and gold rock activity is still confirmed for early 2027. Mining rates and jewellery XP remain unannounced."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -375,6 +370,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Burial at Sea and the diving rewards are now confirmed, but jewellery rates and the Mermaid courier fee are still unannounced."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Poll passed and the blog confirms gold rocks and a Mermaid courier. Release is January 2027 per the wiki. Jewellery and bar rates are still unannounced."
     }
    ]
   },
@@ -411,13 +411,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are still confirmed in the Deep Sea Diving blog. Respawn and yield are still unknown."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -472,106 +467,13 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still in the blog and poll. Respawn and yield details are still missing."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Blog confirms precious gem rocks at 65 Mining giving uncut sapphires, emeralds, rubies and diamonds. Gem rock respawn and yield remain unannounced."
     }
    ]
-  },
-  {
-   "title": "Groups of 3+ lift Fractured Archive unique supply",
-   "trigger": "TFA loot scaling rebalance on 11 Nov 2026",
-   "release": "Live since 11 Nov 2026 patch",
-   "evidence": "Week 3 cuts the base duo unique chance from 1 in 16 to 1 in 17, easing duo supply; group scaling still raises rates for larger teams. https://secure.runescape.com/m=news/quest-month-week-3--tfa-practice-mode?oldschool=1",
-   "mechanism": "Larger, more frequent groups should generate more uniques, adding supply to the tradeable uniques and pushing their prices down.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Obligator (uncharged)",
-     "id": 34717,
-     "limit": 8,
-     "high_then": 2463840000,
-     "low_then": 2462000000
-    },
-    {
-     "name": "Ascension crossbows",
-     "id": 34681,
-     "limit": null,
-     "high_then": 238000000,
-     "low_then": 229521135
-    },
-    {
-     "name": "Zorya's tome (uncharged)",
-     "id": 34727,
-     "limit": 8,
-     "high_then": 27801555,
-     "low_then": 26766120
-    },
-    {
-     "name": "Rondache",
-     "id": 34719,
-     "limit": 8,
-     "high_then": 13314541,
-     "low_then": 13012355
-    }
-   ],
-   "substitutes": "Each unique competes with the others in the same loot split, and the Obligator is the only crush megarare in the set.",
-   "confidence": "low",
-   "action": "Sell if holding",
-   "action_detail": "Sell unique stock gradually while the group-size effect is testing. Prices have already fallen sharply since launch, so do not chase.",
-   "exit_plan": "Exit if unique prices stabilise for two weeks after group-size data appears.",
-   "what_would_kill_it": "Group sizes do not grow, or unique prices already reflect the new supply.",
-   "recheck_when": "Fractured Archive loot-rate data or the next TFA balance post",
-   "id": "i30",
-   "status": "dropped",
-   "first_seen": "2026-11-14",
-   "last_reviewed": "2026-11-22",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-15",
-     "verdict": "keep",
-     "reason": "The group-scaling balance changes are live. Loot data is still thin, so confidence stays low."
-    },
-    {
-     "date": "2026-11-16",
-     "verdict": "update",
-     "reason": "Week two sets a fixed base unique rate by group size, from 1/16 for solos and duos up to 1/7.5 for eight players. The group-size thesis strengthens."
-    },
-    {
-     "date": "2026-11-17",
-     "verdict": "keep",
-     "reason": "Accountshark confirms new hard-coded unique rates by group size in TFA, so the larger-group supply effect is confirmed. Price effect still unmeasured."
-    },
-    {
-     "date": "2026-11-18",
-     "verdict": "keep",
-     "reason": "Group-size loot-rate change still stands per the Quest Month week two source. Loot-rate data is still needed to size the effect."
-    },
-    {
-     "date": "2026-11-19",
-     "verdict": "update",
-     "reason": "Week 3 lowers the base duo unique chance from 1 in 16 to 1 in 17, which trims duo supply and partly offsets the group-size effect. The sell-side direction is weaker."
-    },
-    {
-     "date": "2026-11-20",
-     "verdict": "keep",
-     "reason": "Week 3 duo unique-rate change still eases duo supply, and group scaling still raises rates for larger teams. No newer balance post found."
-    },
-    {
-     "date": "2026-11-21",
-     "verdict": "keep",
-     "reason": "Week 3 duo unique cut is the latest balance change found. No new Fractured Archive loot data has appeared."
-    },
-    {
-     "date": "2026-11-22",
-     "verdict": "drop",
-     "reason": "Week 3 lowered the duo unique chance to 1/17, which trims supply. That contradicts the down thesis, which was never well founded."
-    }
-   ],
-   "dropped_on": "2026-11-22",
-   "drop_reason": "Week 3 lowered the duo unique chance to 1/17, which trims supply. That contradicts the down thesis, which was never well founded."
   },
   {
    "title": "Menaphos true Soul Altar may add soul rune supply",
@@ -1436,13 +1338,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "update",
-     "reason": "The Gasworks and Robust Flask v6 recipe is now detailed on the wiki and Jagex blog. It is still poll-stage, and the flask poll result is still unseen."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -1497,6 +1394,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Gasworks and Chosen Commander are still roadmap items. Robust Flask inputs remain unconfirmed."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "No new Gasworks or Robust Flask detail found. Chosen Commander still targets early 2027, so the sand thesis still waits on release."
     }
    ]
   },
@@ -2085,13 +1987,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Jagex still says the Tumeken's shadow rework is due Jan/Feb 2027 and will buff some uses and nerf others. Direction remains uncertain."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -2146,6 +2043,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "No new rework details found. The rework is still due in early 2027 with no confirmed numbers."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Not rechecked this scan and no new rework detail found. The Jan/Feb 2027 rework blog is still the trigger."
     }
    ]
   },
@@ -2313,13 +2215,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining, giving opal, jade and red topaz, are still confirmed in the blog and wiki. Rates are still unannounced."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -2374,6 +2271,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Exotic gem rocks at 75 Mining still give uncut opals, jades and red topazes. Overlaps with i14, so it stays low confidence."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Exotic gem rock details (75 Mining, opal, jade, red topaz) unchanged. Overlaps i25, so the two should be sized together."
     }
    ]
   },
@@ -2645,13 +2547,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "Campfire log upgrades are still poll-stage with higher tiers giving better bonuses. The Chosen Commander poll results are still pending."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -2706,6 +2603,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Campfire run-energy poll results are still unpublished, so the log-tier link stays unconfirmed."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "No Chosen Commander poll results or campfire log scaling were published in this scan. Idea still rests on an unpublished poll."
     }
    ]
   },
@@ -2735,13 +2637,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
-    {
-     "date": "2026-12-14",
-     "verdict": "keep",
-     "reason": "The true Soul Altar still needs 90 Runecraft for soul runes, and Menaphos is still listed as passed for spring 2027. Release details are still pending."
-    },
     {
      "date": "2026-12-15",
      "verdict": "keep",
@@ -2796,6 +2693,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Menaphos is still a passed spring 2027 update. The 90 Runecraft soul rune requirement is still the only confirmed link."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Wiki confirms soul runes need 90 Runecraft at the true Soul Altar. No drop or supply rate detail yet, so the direction remains a guess."
     }
    ]
   },
@@ -3333,7 +3235,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-18",
@@ -3374,6 +3276,11 @@
      "date": "2026-12-25",
      "verdict": "update",
      "reason": "Prismatic amulet as a proposed Diamond Dragon reward is confirmed. The Elemental amulet combination is not confirmed by the sources I checked."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Diamond Dragon prismatic amulet reward still proposed. Elemental amulet recipe remains unverified, so the chain is still incomplete."
     }
    ]
   },
@@ -3403,7 +3310,7 @@
    "id": "i79",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-18",
@@ -3444,6 +3351,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "A shared gem dragon Slayer task with medium weighting is in the proposal. Antifire demand is still an inference."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Gem dragon Slayer task and sapphire, emerald and ruby dragons are confirmed. The link to super antifire demand is still unverified."
     }
    ]
   },
@@ -3494,7 +3406,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-20",
@@ -3525,6 +3437,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Christmas 2026 is live, so the partyhat and cracker supply pressure still applies. Check the end date before acting."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "Event is live and sites still list partyhats, Santa hats and crackers as rewards. Most sources give an end date of 13 Jan 2027, so the sell timing still holds."
     }
    ]
   },
@@ -3615,7 +3532,7 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-22",
@@ -3636,6 +3553,11 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "Zanik's crossbow's ammo range is still from the wiki. Trade status is still unchecked."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "keep",
+     "reason": "No new Zanik's crossbow trade status or quest reward detail found. Chosen Commander release is still pending."
     }
    ]
   },
@@ -3663,9 +3585,9 @@
    "what_would_kill_it": "Ring is changed to a non-tradeable reward, or Kroakar drop rates are very low.",
    "recheck_when": "Dungeons of Gielinor reward poll results or Kroakar boss blog",
    "id": "i83",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-23",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-23",
@@ -3681,14 +3603,21 @@
      "date": "2026-12-25",
      "verdict": "keep",
      "reason": "The Ring of Leaping is still the proposed Kroakar reward. It remains a proposal until the poll."
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "drop",
+     "reason": "Proposed reward is a Ring of leaping, not a potion. The run-energy and Stamina potion link is unverified, so the chain is too weak to keep."
     }
-   ]
+   ],
+   "dropped_on": "2026-12-26",
+   "drop_reason": "Proposed reward is a Ring of leaping, not a potion. The run-energy and Stamina potion link is unverified, so the chain is too weak to keep."
   },
   {
    "title": "Gem dragon mid-game drops add dragon bone supply",
    "trigger": "Sapphire, emerald and ruby dragons are added in Varlamore with a new gem dragon Slayer task",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Proposal says sapphire, ruby and emerald dragons are mid-game creatures that drop dragon bones and gems, and a shared gem dragon Slayer task is proposed. https://mmohuts.com/news/old-school-runescape-lays-out-proposed-dungeons-of-gielinor-bosses-and-rewards",
+   "evidence": "Dec 17 blog and coverage confirm sapphire, emerald and ruby dragons in Varlamore, mid-game, dropping dragon bones and gems. https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1",
    "mechanism": "A new mid-game kill source and Slayer task add dragon bone supply. Dragon bones are already high-volume, so the effect may be small.",
    "direction": "down",
    "items": [
@@ -3710,15 +3639,20 @@
    "id": "i84",
    "status": "open",
    "first_seen": "2026-12-25",
-   "last_reviewed": "2026-12-25",
+   "last_reviewed": "2026-12-26",
    "history": [
     {
      "date": "2026-12-25",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-26",
+     "verdict": "update",
+     "reason": "Blog now confirms sapphire, emerald and ruby dragons in Varlamore drop dragon bones and gems. Supply effect on bones is still unquantified."
     }
    ]
   }
  ],
- "updated": "2026-12-25T09:55+00:00"
+ "updated": "2026-12-26T09:28+00:00"
 }
