@@ -1535,6 +1535,80 @@
      "low_then": 3791
     }
    ]
+  },
+  {
+   "date": "2026-12-27T09:51+00:00",
+   "title": "Hexwood staff would consume Slayer's staffs",
+   "idea": "i85",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Slayer's staff",
+     "id": 4170,
+     "limit": 70,
+     "high_then": 24000,
+     "low_then": 21055
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27T09:51+00:00",
+   "title": "Underwater hardwood patch adds hardwood log supply",
+   "idea": "i86",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Mahogany logs",
+     "id": 6332,
+     "limit": 11000,
+     "high_then": 62,
+     "low_then": 58
+    },
+    {
+     "name": "Teak logs",
+     "id": 6333,
+     "limit": 13000,
+     "high_then": 72,
+     "low_then": 71
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27T09:51+00:00",
+   "title": "Mining and Smithing Reforged could reprice ores and bars",
+   "idea": "i87",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Runite ore",
+     "id": 451,
+     "limit": 4500,
+     "high_then": 10299,
+     "low_then": 10251
+    },
+    {
+     "name": "Adamantite bar",
+     "id": 2361,
+     "limit": 10000,
+     "high_then": 1824,
+     "low_then": 1820
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27T09:51+00:00",
+   "title": "Fairytale III runecrafting method may change rune demand",
+   "idea": "i88",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Pure essence",
+     "id": 7936,
+     "limit": 30000,
+     "high_then": 3,
+     "low_then": 2
+    }
+   ]
   }
  ]
 }
