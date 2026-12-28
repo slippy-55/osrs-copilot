@@ -1609,6 +1609,21 @@
      "low_then": 2
     }
    ]
+  },
+  {
+   "date": "2026-12-28T08:45+00:00",
+   "title": "Salarin rework adds nature and law rune supply",
+   "idea": "i89",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 140,
+     "low_then": 139
+    }
+   ]
   }
  ]
 }

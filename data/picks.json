@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T09:51+00:00",
- "mode": "deep",
- "model": "claude-sonnet-5-5",
+ "generated": "2026-12-28T08:45+00:00",
+ "mode": "quick",
+ "model": "claude-haiku-5-5",
  "theses": [
   {
    "title": "Underwater farming patches lift rare seeds",
@@ -33,11 +33,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Underwater patches are still poll-stage content with no release date. Burial at Sea and Deep Sea Diving remain unreleased, so the seed thesis stays a Watch."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -92,10 +87,15 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Underwater Spirit tree, Celastrus, Mushroom and Hardwood patches are still confirmed. No release date or patch details yet."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The Dec 17 blog still lists underwater Spirit tree, Celastrus, Bittercap and Hardwood patches, and Irit seed is still absent. Release timing unchanged."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-27"
+   "last_reviewed": "2026-12-28"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -130,13 +130,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Jewellery production and gold rocks are still poll-stage. Mining rates and jewellery XP remain unannounced, so the supply thesis is unchanged."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -191,6 +186,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Silver and gold rocks plus the Mermaid courier are confirmed and the update is due in January. Rates are still unannounced."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Silver and gold rocks and the Mermaid courier are still confirmed. Mining rates and jewellery XP remain unannounced, so the supply effect is still unsized."
     }
    ]
   },
@@ -241,13 +241,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Precious gem rock details are still in the Deep Sea Diving proposal with no release date. The supply risk to uncut gems is unchanged."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -302,6 +297,11 @@
      "date": "2026-12-27",
      "verdict": "update",
      "reason": "The blog says precious gem rocks also give uncut emeralds and rubies. Gem dragons will drop gems too. Both are added to the items."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Precious gem rock details (65 Mining, uncut sapphire, emerald, ruby, diamond) are unchanged. Respawn and yield are still unpublished."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "update",
-     "reason": "Chosen Commander post-quest poll 290 closed 8 Dec with the Gasworks question, but no result is published yet. The Robust Flask v6 inputs still stand."
-    },
     {
      "date": "2026-12-17",
      "verdict": "update",
@@ -392,6 +387,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Chosen Commander is still due in early 2027 and the Gasworks sand use is unchanged. Flask inputs are still unconfirmed."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Gasworks and Chosen Commander timing (early 2027) is unchanged. Robust Flask inputs are still unconfirmed."
     }
    ]
   },
@@ -421,13 +421,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Tumeken's shadow rework details are still scheduled for Jan/Feb 2027. Direction for the uncharged staff remains uncertain."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Rework details are still expected in Jan/Feb 2027. No new information."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "No new detail since the Gazette. The rework still has no published buff or nerf specifics."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Exotic gem rock supply (opal, jade, red topaz) is still poll-stage content. The Avoid holding call remains a low-confidence supply thesis."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Exotic gem rocks (75 Mining) are confirmed and the poll passed. Rates are unknown and the release is still pending."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks (75 Mining, opal, jade, red topaz) are unchanged. Rates remain unannounced, so the Avoid holding call stands at low confidence."
     }
    ]
   },
@@ -622,13 +622,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "update",
-     "reason": "Campfire upgrades are still poll-stage. A Nov 27 blog update said Forester's Campfires will act like bonfires without rest, which weakens the Firemaking-log demand case."
-    },
     {
      "date": "2026-12-17",
      "verdict": "update",
@@ -683,6 +678,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "The campfire proposal results are still unpublished."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Campfire poll results are still unpublished. The Chosen Commander release blog has not appeared, so the thesis is still unconfirmed."
     }
    ]
   },
@@ -712,13 +712,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
-    {
-     "date": "2026-12-16",
-     "verdict": "keep",
-     "reason": "Menaphos and its true Soul Altar are passed for spring 2027, with soul runes at 90 Runecraft. The supply-side soul rune thesis still holds."
-    },
     {
      "date": "2026-12-17",
      "verdict": "keep",
@@ -773,6 +768,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Menaphos and the true Soul Altar are still listed for spring 2027. No new details."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Menaphos is still listed for spring 2027 with the 90 Runecraft true Soul Altar. Vault rates are unannounced."
     }
    ]
   },
@@ -806,7 +806,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-18",
@@ -857,6 +857,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "The Diamond Dragon's prismatic amulet is still only proposed. The recipe is unverified and a reward poll is pending."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The Dec 17 blog still proposes the Prismatic amulet as a Diamond Dragon drop. The Elemental amulet recipe remains unverified."
     }
    ]
   },
@@ -907,7 +912,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-20",
@@ -948,6 +953,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "The Christmas event is still live and supply is still entering. The sell-the-flood logic holds."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The Christmas event is live and ends in January. Reward items are still unchanged, and partyhat and cracker supply is the main driver."
     }
    ]
   },
@@ -984,7 +994,7 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-22",
@@ -1015,6 +1025,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Zanik's crossbow is still pending the Chosen Commander release. Trade status is unverified."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Zanik's crossbow remains unreleased. Trade status of its ammo is still unchecked."
     }
    ]
   },
@@ -1044,7 +1059,7 @@
    "id": "i84",
    "status": "open",
    "first_seen": "2026-12-25",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-25",
@@ -1060,6 +1075,11 @@
      "date": "2026-12-27",
      "verdict": "keep",
      "reason": "Mid-game gem dragons dropping dragon bones are still confirmed in the Dec 17 blog. Drop rates are not announced."
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Gem dragons in Varlamore are still confirmed as mid-game with dragon bone drops. Drop tables are unpublished."
     }
    ]
   },
@@ -1089,12 +1109,17 @@
    "id": "i85",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-27",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The Hexwood staff upgrade of the Slayer's staff is still a proposal. Reward poll and King Horror drop rates are still pending."
     }
    ]
   },
@@ -1131,12 +1156,17 @@
    "id": "i86",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-27",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The underwater hardwood patch is still listed. Which hardwood trees it grows remains unconfirmed."
     }
    ]
   },
@@ -1173,12 +1203,17 @@
    "id": "i87",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-27",
      "verdict": "new",
      "reason": "First raised"
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "Mining and Smithing Reforged is still only a passed poll for summer 2027. No ore or bar changes have been published."
     }
    ]
   },
@@ -1208,10 +1243,50 @@
    "id": "i88",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-27",
+   "last_reviewed": "2026-12-28",
    "history": [
     {
      "date": "2026-12-27",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-28",
+     "verdict": "keep",
+     "reason": "The Fairytale III runecrafting method is still undetailed. Inputs and rune types are unannounced."
+    }
+   ]
+  },
+  {
+   "title": "Salarin rework adds nature and law rune supply",
+   "trigger": "Dungeons of Gielinor blog says Salarin's drop table will be reworked to add herbs, seeds, and law and nature runes",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Dec 17 2026 Dungeons blog says Salarin the twisted's drop table is reworked to give more herbs and seeds plus law and nature runes. Current nature rune drop is 3 runes at 1/128. https://oldschool.runescape.wiki/w/Salarin_the_twisted",
+   "mechanism": "A mid-game demi-boss rework adds steady nature rune supply. The current 1/128 rate is slow, so the effect is modest unless the new rate is high.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 140,
+     "low_then": 139
+    }
+   ],
+   "substitutes": "Other nature rune sources such as Magic stall, king kurask, and cockatrice. Many alternative sources already exist, so the effect is limited.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Salarin drop-rate blog. Only act if the new rune rate is clearly higher than the current 1/128.",
+   "exit_plan": "No position recommended until rates are known.",
+   "what_would_kill_it": "Rework keeps nature runes at the same rarity, or the change only affects herbs and seeds.",
+   "recheck_when": "Dungeons of Gielinor Salarin rework drop-table blog",
+   "id": "i89",
+   "status": "open",
+   "first_seen": "2026-12-28",
+   "last_reviewed": "2026-12-28",
+   "history": [
+    {
+     "date": "2026-12-28",
      "verdict": "new",
      "reason": "First raised"
     }
