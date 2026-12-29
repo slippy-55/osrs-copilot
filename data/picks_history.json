@@ -1624,6 +1624,21 @@
      "low_then": 139
     }
    ]
+  },
+  {
+   "date": "2026-12-29T10:28+00:00",
+   "title": "Elemental amulet demand if the Prismatic amulet passes",
+   "idea": "i90",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Elemental amulet",
+     "id": 34428,
+     "limit": null,
+     "high_then": 1207500,
+     "low_then": 1156138
+    }
+   ]
   }
  ]
 }

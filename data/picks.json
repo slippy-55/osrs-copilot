@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T08:45+00:00",
+ "generated": "2026-12-29T10:28+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -33,11 +33,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Deep Sea Diving is still a proposal with no Jagex release date; the wiki's early 2027 timing is unconfirmed. Farming patch details are unchanged."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -92,10 +87,15 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The Dec 17 blog still lists underwater Spirit tree, Celastrus, Bittercap and Hardwood patches, and Irit seed is still absent. Release timing unchanged."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Blog and wiki still list the underwater Spirit tree, Celastrus, Bittercap and Hardwood patches with no Irit seed; release still Early 2027. Nothing new."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-28"
+   "last_reviewed": "2026-12-29"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -130,13 +130,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Jewellery production and courier details are unchanged. Rates and release date remain unannounced, so the thesis stays low confidence."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -191,6 +186,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Silver and gold rocks and the Mermaid courier are still confirmed. Mining rates and jewellery XP remain unannounced, so the supply effect is still unsized."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Mining rates and jewellery XP are still unannounced, so the bar and ore supply thesis remains unconfirmed."
     }
    ]
   },
@@ -241,13 +241,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Precious gem rock details are unchanged. The proposal still needs a release date and respawn or yield numbers."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -302,6 +297,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Precious gem rock details (65 Mining, uncut sapphire, emerald, ruby, diamond) are unchanged. Respawn and yield are still unpublished."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Precious gem rock details still come from the Deep Sea Diving blog; respawn and yield remain unannounced."
     }
    ]
   },
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "update",
-     "reason": "The Chosen Commander poll blog confirms Gasworks and a six-dose Robust Flask v6, which strengthens the sand and log demand case."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -392,6 +387,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Gasworks and Chosen Commander timing (early 2027) is unchanged. Robust Flask inputs are still unconfirmed."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Gasworks and Chosen Commander are still early 2027 and the Robust Flask inputs are still unconfirmed."
     }
    ]
   },
@@ -421,13 +421,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Gazette still says Tumeken's shadow rework plans come in January or February 2027. Nothing new changes the thesis."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "No new detail since the Gazette. The rework still has no published buff or nerf specifics."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "No new Tumeken's shadow rework details found; the rework is still expected in early 2027."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Exotic gem rock details are unchanged. The Avoid holding stance still applies while the poll-stage proposal is pending."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Exotic gem rocks (75 Mining, opal, jade, red topaz) are unchanged. Rates remain unannounced, so the Avoid holding call stands at low confidence."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Exotic gem rock rates are still unpublished, so the supply-up thesis stands at low confidence."
     }
    ]
   },
@@ -622,13 +622,8 @@
    "id": "i67",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "update",
-     "reason": "The Chosen Commander poll proposes campfires with run energy that scales with higher-tier logs, supporting the log demand idea. The Nov 27 blog conflicts, and results are unpublished."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -683,6 +678,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Campfire poll results are still unpublished. The Chosen Commander release blog has not appeared, so the thesis is still unconfirmed."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Chosen Commander campfire poll results are still unpublished."
     }
    ]
   },
@@ -712,13 +712,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
-    {
-     "date": "2026-12-17",
-     "verdict": "keep",
-     "reason": "Menaphos true Soul Altar and 90 Runecraft soul runes are unchanged. Release is still listed as spring 2027 by the wiki."
-    },
     {
      "date": "2026-12-18",
      "verdict": "keep",
@@ -773,6 +768,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Menaphos is still listed for spring 2027 with the 90 Runecraft true Soul Altar. Vault rates are unannounced."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Menaphos is still a passed spring 2027 update; no new Soul Altar rune rate information found."
     }
    ]
   },
@@ -780,7 +780,7 @@
    "title": "Prismatic amulet from Diamond Dragon component",
    "trigger": "Diamond Dragon drop component combined with an Elemental amulet",
    "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Diamond Dragon proposes the Prismatic amulet as a reward, per Dec 17 blog coverage. Elemental amulet recipe unverified. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
+   "evidence": "Dec 17 2026 blog proposes a Diamond Dragon component plus an Elemental amulet to make the Prismatic amulet (75 Magic, +12 Magic accuracy, +3 base max hit). Rewards are proposals, not final. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
    "mechanism": "Creating Prismatic amulets consumes Elemental amulets. The component is a boss-only drop, so Prismatic amulets start scarce. A power nerf would reverse this.",
    "direction": "up",
    "items": [
@@ -806,7 +806,7 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-18",
@@ -862,6 +862,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The Dec 17 blog still proposes the Prismatic amulet as a Diamond Dragon drop. The Elemental amulet recipe remains unverified."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "update",
+     "reason": "Dec 17 blog coverage gives the Prismatic amulet stats and says the rewards are proposals, pending feedback and a poll. Still low confidence."
     }
    ]
   },
@@ -912,7 +917,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-20",
@@ -958,6 +963,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The Christmas event is live and ends in January. Reward items are still unchanged, and partyhat and cracker supply is the main driver."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Christmas event is live; end date is still reported inconsistently across sources, but the thesis holds."
     }
    ]
   },
@@ -994,7 +1004,7 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-22",
@@ -1030,6 +1040,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Zanik's crossbow remains unreleased. Trade status of its ammo is still unchecked."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Quest reward details and crossbow trade status are still unverified until The Chosen Commander release blog."
     }
    ]
   },
@@ -1059,7 +1074,7 @@
    "id": "i84",
    "status": "open",
    "first_seen": "2026-12-25",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-25",
@@ -1080,6 +1095,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Gem dragons in Varlamore are still confirmed as mid-game with dragon bone drops. Drop tables are unpublished."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Gem dragon drop tables are still not published; Dec 17 blog only confirms the dragons and their mid-game placement."
     }
    ]
   },
@@ -1109,7 +1129,7 @@
    "id": "i85",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-27",
@@ -1120,6 +1140,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The Hexwood staff upgrade of the Slayer's staff is still a proposal. Reward poll and King Horror drop rates are still pending."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Hexwood staff is still a proposed reward pending poll; the King Horror drop rate is still unpublished."
     }
    ]
   },
@@ -1156,7 +1181,7 @@
    "id": "i86",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-27",
@@ -1167,6 +1192,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The underwater hardwood patch is still listed. Which hardwood trees it grows remains unconfirmed."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Underwater hardwood patch tree types are still unconfirmed."
     }
    ]
   },
@@ -1203,7 +1233,7 @@
    "id": "i87",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-27",
@@ -1214,6 +1244,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "Mining and Smithing Reforged is still only a passed poll for summer 2027. No ore or bar changes have been published."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Mining and Smithing Reforged details still unpublished; the item impact is unknown."
     }
    ]
   },
@@ -1243,7 +1278,7 @@
    "id": "i88",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-27",
@@ -1254,6 +1289,11 @@
      "date": "2026-12-28",
      "verdict": "keep",
      "reason": "The Fairytale III runecrafting method is still undetailed. Inputs and rune types are unannounced."
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Fairytale III runecrafting method inputs and rune types are still unannounced."
     }
    ]
   },
@@ -1283,10 +1323,50 @@
    "id": "i89",
    "status": "open",
    "first_seen": "2026-12-28",
-   "last_reviewed": "2026-12-28",
+   "last_reviewed": "2026-12-29",
    "history": [
     {
      "date": "2026-12-28",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Dec 17 blog confirms a Salarin rework with more herbs, seeds, law and nature runes, but drop rates remain unpublished."
+    }
+   ]
+  },
+  {
+   "title": "Elemental amulet demand if the Prismatic amulet passes",
+   "trigger": "Prismatic amulet poll passes and is crafted from an Elemental amulet",
+   "release": "Spring 2027 at the earliest (Dungeons of Gielinor, proposal stage)",
+   "evidence": "Unconfirmed: Dec 17 blog proposes making the Prismatic amulet from a Diamond Dragon component and an Elemental amulet, which is not final. Elemental amulet trade status unverified. https://oldschool.runescape.wiki/w/Update:Dungeons_of_Gielinor:_Rewards_and_Bosses",
+   "mechanism": "If the Prismatic amulet needs an Elemental amulet input, demand for the Elemental amulet rises as players craft upgrades.",
+   "direction": "up",
+   "items": [
+    {
+     "name": "Elemental amulet",
+     "id": 34428,
+     "limit": null,
+     "high_then": 1207500,
+     "low_then": 1156138
+    }
+   ],
+   "substitutes": "Other magic amulets and stronger spell-based options.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Confirm the Elemental amulet is tradeable and the recipe in the reward poll before buying.",
+   "exit_plan": "Sell into the poll result or release if demand does not appear.",
+   "what_would_kill_it": "The Prismatic amulet is redesigned without the Elemental amulet input or the poll fails.",
+   "recheck_when": "Dungeons of Gielinor reward poll or the new-year rewards blog",
+   "id": "i90",
+   "status": "open",
+   "first_seen": "2026-12-29",
+   "last_reviewed": "2026-12-29",
+   "history": [
+    {
+     "date": "2026-12-29",
      "verdict": "new",
      "reason": "First raised"
     }
