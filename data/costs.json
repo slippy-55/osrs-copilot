@@ -568,6 +568,15 @@
    "searches": 2,
    "usd": 0.0284,
    "model": "claude-haiku-5-5"
+  },
+  {
+   "date": "2026-12-30T13:02+00:00",
+   "mode": "quick",
+   "in": 116590,
+   "out": 11594,
+   "searches": 3,
+   "usd": 0.1173,
+   "model": "claude-haiku-5-5"
   }
  ]
 }
