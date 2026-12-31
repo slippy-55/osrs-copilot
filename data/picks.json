@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:02+00:00",
+ "generated": "2026-12-31T08:21+00:00",
  "mode": "quick",
  "model": "claude-haiku-5-5",
  "theses": [
@@ -7,7 +7,7 @@
    "title": "Underwater farming patches lift rare seeds",
    "trigger": "The Deep Sea Diving expansion adds underwater Spirit Tree, Celastrus, Mushroom and Hardwood farming patches.",
    "release": "Early 2027 (poll result pending)",
-   "evidence": "Jagex's 21 Dec post lists the Diving Expansion for January 2027, so patch details are the next trigger. Irit seed is still not listed. https://mypvm.com/blog/osrs-roadmap-november-2026-to-autumn-2027",
+   "evidence": "Jagex's Deep Sea Diving blog confirms an underwater Farming cave with spirit tree, celastrus, mushroom and hardwood patches. Wiki lists the expansion for January 2027. https://secure.runescape.com/m=news/deep-sea-diving-expansion?oldschool=1 ; https://oldschool.runescape.wiki/w/Upcoming_updates",
    "mechanism": "Extra patches mean extra seed demand per player. Spirit and celastrus seeds are rare, so they are most sensitive. Mahogany is secondary.",
    "direction": "up",
    "substitutes": "Players can skip the patches, and existing patches already supply the produce.",
@@ -33,11 +33,6 @@
     }
    ],
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Underwater Spirit Tree, Celastrus, Mushroom and Hardwood patches remain in the Deep Sea Diving plan. Release is still early 2027 with no firm date."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -92,10 +87,15 @@
      "date": "2026-12-30",
      "verdict": "update",
      "reason": "Patch list unchanged, but Jagex's 21 Dec roadmap post places the Diving Expansion in January 2027, so patch details are the next trigger."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "update",
+     "reason": "Patch list is now confirmed: spirit tree, celastrus, mushroom and hardwood. Release is January 2027. Seed names still need checking against the wiki."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2026-12-30"
+   "last_reviewed": "2026-12-31"
   },
   {
    "title": "Underwater jewellery production floods bars and jewellery",
@@ -130,13 +130,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Silver and gold rocks and the jewellery courier are confirmed. The poll passed and release is early 2027. Mining rates are still unannounced."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -191,6 +186,11 @@
      "date": "2026-12-30",
      "verdict": "update",
      "reason": "Release timing now tied to January 2027 by the 21 Dec post. Mining rates are still unannounced, so it stays low confidence."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Jewellery activity is still confirmed only for January 2027. Gold rates, the mermaid courier fee and jewellery XP remain undecided, so this stays Watch."
     }
    ]
   },
@@ -241,13 +241,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining are confirmed in the blog. The poll passed. Respawn and yield numbers are still missing."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -302,6 +297,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Precious gem rocks at 65 Mining are still the proposal; release timing unchanged."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Precious gem rocks at 65 Mining are confirmed for sapphire, emerald, ruby and diamond. Respawn and yield are still unannounced, so the thesis stands at medium confidence."
     }
    ]
   },
@@ -309,7 +309,7 @@
    "title": "Gasworks and Robust Flask v6 consume sand and high-tier logs",
    "trigger": "Chosen Commander post-quest poll blog, with the poll opening next week",
    "release": "Early 2027, if the poll passes",
-   "evidence": "Roadmap source says the Gasworks uses buckets of sand and a machine; Chosen Commander is due early 2027. Robust Flask inputs unconfirmed. https://bald.gg/blog/osrs-roadmap-2026-2027-runefest",
+   "evidence": "Unconfirmed: The Gasworks is confirmed in Chosen Commander content (early 2027). Its bucket of sand input and Robust Flask inputs still need a wiki or Jagex source. https://oldschool.runescape.wiki/w/Upcoming_updates",
    "mechanism": "Gasworks turns buckets of sand into XP and GP. The flask uses sand and premium logs, so demand rises modestly after release. Sand supply is very elastic.",
    "direction": "up",
    "items": [
@@ -322,7 +322,7 @@
     }
    ],
    "substitutes": "Sand comes from free daily deliveries and ordinary glassblowing. Rosewood logs also satisfy the log requirement.",
-   "confidence": "medium",
+   "confidence": "low",
    "action": "Watch",
    "action_detail": "Wait for poll results and consumption rates. Don't buy before the Gasworks passes. Consider logs only if per-player use is large.",
    "exit_plan": "Sell into the first-week spike after launch.",
@@ -331,13 +331,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Gasworks and Robust Flask v6 are still confirmed for The Chosen Commander. Poll 290 results remain unpublished, so the sand and log demand is still unproven."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -392,6 +387,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Gasworks is confirmed as Chosen Commander content, but the sand and flask inputs remain unconfirmed."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "update",
+     "reason": "Gasworks is confirmed as Chosen Commander skilling content, but the sand and flask inputs were not verified this scan. Downgraded to low and reworded as unconfirmed."
     }
    ]
   },
@@ -421,13 +421,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Tumeken's shadow rework is still slated for Jan/Feb 2027 with buffs and nerfs. Specific changes remain unannounced."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -482,6 +477,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "No new Tumeken's shadow detail found; rework still expected in early 2027."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Tumeken's shadow rework is still expected in Jan/Feb 2027 with no detail yet. Nothing new this scan, so the thesis stays on watch."
     }
    ]
   },
@@ -525,13 +525,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining are confirmed. The poll passed and the release is still pending, so the supply-up call holds."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -586,6 +581,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Exotic gem rock poll passed and the item list is unchanged; rates still unannounced."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks at 75 Mining are confirmed for opal, jade and red topaz. The avoid-holding view stands until rates are published."
     }
    ]
   },
@@ -615,13 +615,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "keep",
-     "reason": "The true Soul Altar needing 90 Runecraft for soul runes is still listed as passed for Spring 2027. The Menaphos release date is unchanged."
-    },
     {
      "date": "2026-12-20",
      "verdict": "keep",
@@ -676,6 +671,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Soul rune route at 90 Runecraft is still tied to the spring 2027 Menaphos release; no new detail."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Menaphos and the true Soul Altar are still listed as passed, with soul runes gated at 90 Runecraft. No new rate data this scan."
     }
    ]
   },
@@ -709,13 +709,8 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
-    {
-     "date": "2026-12-19",
-     "verdict": "update",
-     "reason": "The wiki and press confirm the Diamond Dragon proposes Prismatic amulet and Tome of wind for elemental spell users. The Elemental amulet combination is not confirmed."
-    },
     {
      "date": "2026-12-20",
      "verdict": "update",
@@ -770,6 +765,11 @@
      "date": "2026-12-30",
      "verdict": "update",
      "reason": "Merged the duplicate Elemental amulet idea (i90) into this one. The Prismatic amulet is still only a proposed Diamond Dragon reward."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Prismatic amulet is still a proposed Diamond Dragon reward. Its trade status and the Elemental amulet recipe remain unverified, so it stays on watch."
     }
    ]
   },
@@ -777,7 +777,7 @@
    "title": "Christmas 2026 event floods partyhats and crackers",
    "trigger": "Christmas event 'A Change of Claus' hands every completing account noted rares",
    "release": "Live since 16 Dec 2026; ends 13 Jan 2027",
-   "evidence": "Event live from 16 Dec 2026; most sites say it ends 13 Jan 2027, though one wiki lists 3 Jan. Wiki lists noted partyhats, Santa hats and Christmas crackers as rewards. https://oldschool.runescape.wiki/w/2026_Christmas_event",
+   "evidence": "Christmas 2026 runs 16 Dec to 13 Jan 2027. Completion grants 12 partyhats, 2 Santa hats and 2 noted crackers. New accounts under 24 hours of playtime get tradeable rewards later. https://oldschool.runescape.wiki ; https://osrsnews.com/osrs-christmas-event-2026/",
    "mechanism": "Every finisher adds noted rares to supply, and some will be sold. Supply keeps growing until Jan 13.",
    "direction": "down",
    "items": [
@@ -820,7 +820,7 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-20",
@@ -876,6 +876,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Christmas event still live with the same reward list; no new price data checked."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "update",
+     "reason": "Event end date and reward counts are now confirmed across guides. Partyhats, Santa hats and crackers are supply-added. Sell pressure is still live."
     }
    ]
   },
@@ -884,8 +889,8 @@
    "trigger": "The Chosen Commander quest release",
    "release": "January 2027 (Early 2027 schedule)",
    "evidence": "Wiki says Zanik's crossbow fires bolts up to runite, unlike the Dorgeshuun crossbow. RuneFest summit confirms it as a quest reward. Trade status unchecked. https://oldschool.runescape.wiki/w/Zanik's_Modified_Crossbow",
-   "mechanism": "A stronger reward crossbow could reduce demand for the older Dorgeshuun crossbow if both are tradeable.",
-   "direction": "down",
+   "mechanism": "Zanik's crossbow reportedly fires runite bolts, so runite bolt demand could rise while the Dorgeshuun crossbow loses relevance. Price rise is for bolts, not the crossbow.",
+   "direction": "up",
    "items": [
     {
      "name": "Dorgeshuun crossbow",
@@ -912,7 +917,7 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-22",
@@ -958,6 +963,11 @@
      "date": "2026-12-30",
      "verdict": "update",
      "reason": "Wiki confirms Zanik's crossbow fires bolts up to runite, and RuneFest summit confirms it is a quest reward. Trade status still unchecked."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "update",
+     "reason": "Zanik's crossbow ammo is runite-capable, so the effect on bolts is demand-up, not price-down. The crossbow itself is the substitute loser."
     }
    ]
   },
@@ -987,7 +997,7 @@
    "id": "i84",
    "status": "open",
    "first_seen": "2026-12-25",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-25",
@@ -1018,6 +1028,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Gem dragons remain a confirmed mid-game Varlamore addition; drop tables still unpublished."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Sapphire, emerald and ruby dragons are confirmed for mid-game Varlamore. Drop rates are still unknown, and dragon bones have many existing sources."
     }
    ]
   },
@@ -1047,7 +1062,7 @@
    "id": "i85",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-27",
@@ -1068,6 +1083,11 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Blog still proposes Hexwood staff as a Slayer's staff upgrade; reward poll not yet run."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Hexwood staff and Slayer's staff upgrade are listed as proposed rewards. Drop rates and any tradeable consumption of Slayer's staff are still unconfirmed."
     }
    ]
   },
@@ -1104,7 +1124,7 @@
    "id": "i86",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-27",
@@ -1125,9 +1145,73 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Underwater hardwood patch still listed, with tree types unconfirmed."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "keep",
+     "reason": "Underwater hardwood patch is confirmed. Which hardwood trees it grows remains unannounced, so the log thesis stays low confidence."
     }
    ]
   },
+  {
+   "title": "Salarin rework adds nature and law rune supply",
+   "trigger": "Dungeons of Gielinor blog says Salarin's drop table will be reworked to add herbs, seeds, and law and nature runes",
+   "release": "Spring 2027 (Dungeons of Gielinor)",
+   "evidence": "Wiki confirms the Salarin rework drop table will add herbs and seeds alongside law and nature runes, as a mid-game demi-boss. Spring 2027 target. https://oldschool.runescape.wiki/w/Upcoming_updates",
+   "mechanism": "A mid-game demi-boss rework adds steady nature rune supply. The current 1/128 rate is slow, so the effect is modest unless the new rate is high.",
+   "direction": "down",
+   "items": [
+    {
+     "name": "Nature rune",
+     "id": 561,
+     "limit": 18000,
+     "high_then": 142,
+     "low_then": 140
+    },
+    {
+     "name": "Law rune",
+     "id": 563,
+     "limit": 18000,
+     "high_then": 118,
+     "low_then": 118
+    }
+   ],
+   "substitutes": "Other nature rune sources such as Magic stall, king kurask, and cockatrice. Many alternative sources already exist, so the effect is limited.",
+   "confidence": "low",
+   "action": "Watch",
+   "action_detail": "Wait for the Salarin drop-rate blog. Only act if the new rune rate is clearly higher than the current 1/128.",
+   "exit_plan": "No position recommended until rates are known.",
+   "what_would_kill_it": "Rework keeps nature runes at the same rarity, or the change only affects herbs and seeds.",
+   "recheck_when": "Dungeons of Gielinor Salarin rework drop-table blog",
+   "id": "i89",
+   "status": "open",
+   "first_seen": "2026-12-28",
+   "last_reviewed": "2026-12-31",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "verdict": "new",
+     "reason": "First raised"
+    },
+    {
+     "date": "2026-12-29",
+     "verdict": "keep",
+     "reason": "Dec 17 blog confirms a Salarin rework with more herbs, seeds, law and nature runes, but drop rates remain unpublished."
+    },
+    {
+     "date": "2026-12-30",
+     "verdict": "update",
+     "reason": "Salarin rework's law rune drops are confirmed alongside nature runes, so the item list is widened."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "update",
+     "reason": "Salarin rework is now confirmed on the wiki with herbs, seeds, law runes and nature runes in the drop table. Timing is still spring 2027."
+    }
+   ]
+  }
+ ],
+ "dropped": [
   {
    "title": "Mining and Smithing Reforged could reprice ores and bars",
    "trigger": "Rework details blog",
@@ -1159,9 +1243,9 @@
    "what_would_kill_it": "The rework only adds a new activity or does not touch existing bars and ores.",
    "recheck_when": "Mining and Smithing Reforged blog",
    "id": "i87",
-   "status": "open",
+   "status": "dropped",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2026-12-30",
+   "last_reviewed": "2026-12-31",
    "history": [
     {
      "date": "2026-12-27",
@@ -1182,63 +1266,16 @@
      "date": "2026-12-30",
      "verdict": "keep",
      "reason": "Mining and Smithing Reforged still passed for Summer 2027 with no ore or bar detail."
-    }
-   ]
-  },
-  {
-   "title": "Salarin rework adds nature and law rune supply",
-   "trigger": "Dungeons of Gielinor blog says Salarin's drop table will be reworked to add herbs, seeds, and law and nature runes",
-   "release": "Spring 2027 (Dungeons of Gielinor)",
-   "evidence": "Jagex's 17 Dec Dungeons blog says the Salarin rework adds herbs, seeds, law runes and nature runes to the drop table. https://oldschool.runescape.wiki/w/Upcoming_updates",
-   "mechanism": "A mid-game demi-boss rework adds steady nature rune supply. The current 1/128 rate is slow, so the effect is modest unless the new rate is high.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Nature rune",
-     "id": 561,
-     "limit": 18000,
-     "high_then": 142,
-     "low_then": 140
     },
     {
-     "name": "Law rune",
-     "id": 563,
-     "limit": 18000,
-     "high_then": 118,
-     "low_then": 118
+     "date": "2026-12-31",
+     "verdict": "drop",
+     "reason": "No confirmed fact links the Summer 2027 Mining and Smithing rework to ore or bar demand. The thesis was speculative, so it is removed."
     }
    ],
-   "substitutes": "Other nature rune sources such as Magic stall, king kurask, and cockatrice. Many alternative sources already exist, so the effect is limited.",
-   "confidence": "low",
-   "action": "Watch",
-   "action_detail": "Wait for the Salarin drop-rate blog. Only act if the new rune rate is clearly higher than the current 1/128.",
-   "exit_plan": "No position recommended until rates are known.",
-   "what_would_kill_it": "Rework keeps nature runes at the same rarity, or the change only affects herbs and seeds.",
-   "recheck_when": "Dungeons of Gielinor Salarin rework drop-table blog",
-   "id": "i89",
-   "status": "open",
-   "first_seen": "2026-12-28",
-   "last_reviewed": "2026-12-30",
-   "history": [
-    {
-     "date": "2026-12-28",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-12-29",
-     "verdict": "keep",
-     "reason": "Dec 17 blog confirms a Salarin rework with more herbs, seeds, law and nature runes, but drop rates remain unpublished."
-    },
-    {
-     "date": "2026-12-30",
-     "verdict": "update",
-     "reason": "Salarin rework's law rune drops are confirmed alongside nature runes, so the item list is widened."
-    }
-   ]
-  }
- ],
- "dropped": [
+   "dropped_on": "2026-12-31",
+   "drop_reason": "No confirmed fact links the Summer 2027 Mining and Smithing rework to ore or bar demand. The thesis was speculative, so it is removed."
+  },
   {
    "title": "Campfire log upgrades lift higher-tier log demand",
    "trigger": "Chosen Commander post-quest poll: campfire sites upgraded with logs",
@@ -3762,53 +3799,6 @@
    ],
    "dropped_on": "2026-11-25",
    "drop_reason": "Duplicate of i2 with a weaker chain. It relies on a Super energy demand link that Jagex has not confirmed, so it is folded into i2's Stamina potion exposure."
-  },
-  {
-   "title": "Seed of growth early spike will fade",
-   "trigger": "A New Leaf quest released Nov 18 adds a 1/100 seed pack drop of tradeable, stackable seeds",
-   "release": "2026-11-18 (live)",
-   "evidence": "Seed of growth drops 1/100 from seed packs after A New Leaf, is tradeable and stackable, and teleports to the Farming Guild. https://oldschool.runescape.wiki/w/Seed_of_growth",
-   "mechanism": "New item with thin early supply. Every contract seed pack opened by quest finishers adds supply. Demand is only a convenience teleport.",
-   "direction": "down",
-   "items": [
-    {
-     "name": "Seed of growth",
-     "id": 34813,
-     "limit": null,
-     "high_then": 5010,
-     "low_then": 5000
-    }
-   ],
-   "substitutes": "Skills necklace, Farming cape, Farming Guild teleport options; many cheap alternatives.",
-   "confidence": "medium",
-   "action": "Avoid holding",
-   "action_detail": "Don't buy. If you hold any, sell into early-week scarcity prices as more players finish the quest.",
-   "exit_plan": "Re-evaluate if price stabilises well under early levels and volume stays low.",
-   "what_would_kill_it": "Jagex lowers the drop rate, or the seed gains a further use.",
-   "recheck_when": "Seed of growth price and volume over the next week",
-   "id": "i40",
-   "status": "dropped",
-   "first_seen": "2026-11-22",
-   "last_reviewed": "2026-11-24",
-   "history": [
-    {
-     "date": "2026-11-22",
-     "verdict": "new",
-     "reason": "First raised"
-    },
-    {
-     "date": "2026-11-23",
-     "verdict": "keep",
-     "reason": "No new information. Seed of growth thesis still rests on drop rates and price tracking."
-    },
-    {
-     "date": "2026-11-24",
-     "verdict": "drop",
-     "reason": "No announced content in this scan links to seed of growth. With no fresh catalyst, the thesis is stale and the spike is likely already priced in."
-    }
-   ],
-   "dropped_on": "2026-11-24",
-   "drop_reason": "No announced content in this scan links to seed of growth. With no fresh catalyst, the thesis is stale and the spike is likely already priced in."
   },
   {
    "title": "Abyssal rock slug may lift salt demand",
