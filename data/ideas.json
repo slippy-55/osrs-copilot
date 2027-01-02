@@ -131,11 +131,6 @@
    ],
    "history": [
     {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "Underwater farming patches remain in the Deep Sea Diving proposal with the Spirit Tree, Celastrus, Mushroom and Hardwood patches. No release date or seed-demand data has changed."
-    },
-    {
      "date": "2026-12-22",
      "verdict": "keep",
      "reason": "Wiki schedule still lists underwater farming patches under Early 2027 (January), with the poll passed. No new patch details yet, so the Watch stands."
@@ -189,10 +184,15 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Wiki and Jagex post still list the underwater farming patches (spirit tree, celastrus, mushroom, hardwood) for early 2027. Release date is still not locked."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Underwater Farming patches remain in the Deep Sea Diving proposal, which is still pre-release. Nothing new changes the thesis."
     }
    ],
    "recheck_when": "Deep Sea Diving release-date or patch details blog",
-   "last_reviewed": "2027-01-01"
+   "last_reviewed": "2027-01-02"
   },
   {
    "date": "2026-11-05T15:58+00:00",
@@ -314,13 +314,8 @@
    "id": "i14",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "Silver and gold rocks and the jewellery courier are still in the proposal. Mining rates remain unannounced, so the bar and ore supply thesis stays low confidence."
-    },
     {
      "date": "2026-12-22",
      "verdict": "update",
@@ -375,6 +370,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Jewellery production is still listed for January 2027. Gold rates and jewellery XP remain unannounced, so the supply effect is still unquantified."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Jewellery activity is still in the proposal. Gold rates and jewellery XP remain unannounced, so the thesis stays low confidence."
     }
    ]
   },
@@ -425,13 +425,8 @@
    "id": "i25",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "Precious gem rocks at 65 Mining still give uncut sapphires, emeralds, rubies and diamonds. Respawn and yield are still unannounced."
-    },
     {
      "date": "2026-12-22",
      "verdict": "keep",
@@ -486,6 +481,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Precious gem rocks (65 Mining) giving sapphire, emerald, ruby and diamond are in the Jagex blog, and the poll passed. Yield and respawn numbers are still missing."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Precious gem rock details (65 Mining, uncut sapphire, emerald, ruby, diamond) are unchanged. Respawn and yield are still unknown."
     }
    ]
   },
@@ -1097,13 +1097,8 @@
    "id": "i50",
    "status": "open",
    "first_seen": "2026-11-29",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "The Chosen Commander is still unreleased and Gasworks is still proposed. The poll 290 flask result has not appeared, so the thesis is unchanged."
-    },
     {
      "date": "2026-12-22",
      "verdict": "keep",
@@ -1158,6 +1153,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "The Gasworks is confirmed content, but its sand and log inputs are still unsourced. Stays Watch at low confidence."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Gasworks is confirmed in the Chosen Commander plan, but its sand and flask inputs are still unsourced."
     }
    ]
   },
@@ -1746,13 +1746,8 @@
    "id": "i59",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "No new Tumeken's shadow rework information was found this scan. The rework is still expected in early 2027, so the watch stays open."
-    },
     {
      "date": "2026-12-22",
      "verdict": "keep",
@@ -1807,6 +1802,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "No new Tumeken's shadow rework detail found. Direction and size still unknown, so it stays Watch."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "No new Tumeken's shadow rework detail found this scan. The blog is still expected in Jan/Feb 2027."
     }
    ]
   },
@@ -1974,13 +1974,8 @@
    "id": "i62",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "Exotic gem rocks at 75 Mining remain in the proposal, giving uncut opal, jade and red topaz. The rates are still unannounced."
-    },
     {
      "date": "2026-12-22",
      "verdict": "keep",
@@ -2035,6 +2030,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Wiki and blog still list exotic gem rocks (75 Mining) giving opal, jade and red topaz. Volume and rates are still unannounced."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Exotic gem rocks (75 Mining) remain proposed. Supply-up thesis still holds, though rates are unknown."
     }
    ]
   },
@@ -2398,13 +2398,8 @@
    "id": "i68",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "keep",
-     "reason": "Menaphos and the true Soul Altar remain on the spring 2027 schedule with soul runes at 90 Runecraft. No release date or Vault rates have been published."
-    },
     {
      "date": "2026-12-22",
      "verdict": "keep",
@@ -2459,6 +2454,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Wiki still says the true Soul Altar needs 90 Runecraft for soul runes, and Menaphos is passed for spring 2027. The 90 Runecraft gate limits supply, so the effect is uncertain."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Menaphos and the 90 Runecraft true Soul Altar are still listed for Spring 2027. No new rune-rate information."
     }
    ]
   },
@@ -2996,13 +2996,8 @@
    "id": "i78",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "update",
-     "reason": "The Dungeons blog confirms Prismatic amulet and Tome of wind as proposed Diamond Dragon rewards. The stat figures and Elemental amulet consumption are still unverified."
-    },
     {
      "date": "2026-12-22",
      "verdict": "update",
@@ -3057,6 +3052,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Prismatic amulet is still a proposed Diamond Dragon reward. The Elemental amulet recipe is still unconfirmed."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Prismatic amulet is a proposed Diamond Dragon reward in the 17 Dec blog, but the boss is pre-poll and drop rates are unknown."
     }
    ]
   },
@@ -3189,13 +3189,8 @@
    "id": "i80",
    "status": "open",
    "first_seen": "2026-12-20",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
-    {
-     "date": "2026-12-21",
-     "verdict": "update",
-     "reason": "The event is confirmed for 16 Dec 2026 to 13 Jan 2027, with partyhats, Santa hats and crackers as rewards. Wiki wording on partyhat count varies, so supply size is uncertain."
-    },
     {
      "date": "2026-12-22",
      "verdict": "update",
@@ -3250,6 +3245,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Christmas event is still running to mid-January, and partyhat and cracker rewards are unchanged. Supply effect on GE prices is not yet visible."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Christmas event partyhat and cracker supply is still the main driver. Sell-into-event thesis is unchanged."
     }
    ]
   },
@@ -3340,7 +3340,7 @@
    "id": "i82",
    "status": "open",
    "first_seen": "2026-12-22",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
     {
      "date": "2026-12-22",
@@ -3396,6 +3396,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "The Chosen Commander is confirmed for early 2027 with Zanik's crossbow as a reward. Its trade status is still unchecked."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Zanik's crossbow is still a Chosen Commander reward. Trade status and bolt use still need confirmation."
     }
    ]
   },
@@ -3477,7 +3482,7 @@
    "id": "i84",
    "status": "open",
    "first_seen": "2026-12-25",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
     {
      "date": "2026-12-25",
@@ -3518,6 +3523,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Sapphire, emerald and ruby dragons in Varlamore are still proposed as mid-game, with dragon bones and gems as drops. Drop rates are not yet published."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Sapphire, emerald and ruby dragons are confirmed for mid-game, and gem dragons are proposed as default Slayer tasks. Dragon bone supply effect unchanged."
     }
    ]
   },
@@ -3547,7 +3557,7 @@
    "id": "i85",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
     {
      "date": "2026-12-27",
@@ -3578,6 +3588,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Wiki lists Hexwood staff and icon as proposed King Horror drops. The Slayer's staff upgrade is still the key link, but drop rates are unpublished."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Dec 17 blog and wiki say King Horror's Hexwood staff upgrades the Slayer's staff. Drop rates are still unannounced."
     }
    ]
   },
@@ -3614,7 +3629,7 @@
    "id": "i86",
    "status": "open",
    "first_seen": "2026-12-27",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
     {
      "date": "2026-12-27",
@@ -3645,6 +3660,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Underwater hardwood patch is still confirmed. The hardwood tree types it grows remain unconfirmed."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Underwater hardwood patch is still listed, but which hardwood trees it grows is unconfirmed."
     }
    ]
   },
@@ -3797,7 +3817,7 @@
    "id": "i89",
    "status": "open",
    "first_seen": "2026-12-28",
-   "last_reviewed": "2027-01-01",
+   "last_reviewed": "2027-01-02",
    "history": [
     {
      "date": "2026-12-28",
@@ -3823,6 +3843,11 @@
      "date": "2027-01-01",
      "verdict": "keep",
      "reason": "Salarin rework still adds herbs and seeds alongside law and nature runes. Spring 2027 target unchanged."
+    },
+    {
+     "date": "2027-01-02",
+     "verdict": "keep",
+     "reason": "Salarin rework is confirmed with more herb and seed drops. Jagex is asking about lowering the Agility requirement, which could change access."
     }
    ]
   },
@@ -3869,5 +3894,5 @@
    "drop_reason": "Duplicate of i78 (Prismatic amulet and Elemental amulet). Merged into i78 to keep the list clean."
   }
  ],
- "updated": "2027-01-01T11:39+00:00"
+ "updated": "2027-01-02T07:31+00:00"
 }
